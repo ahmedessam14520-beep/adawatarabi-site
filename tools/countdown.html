@@ -1,0 +1,2622 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-M3WC9DXK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta name="description" content="كام يوم فاضل على رمضان أو عيد ميلادك أو الامتحان أو السفر؟ عد تنازلي حي باليوم والساعة والدقيقة." />
+<meta name="robots" content="index, follow" />
+<meta name="google-site-verification" content="yCNlwBaqDsOvUiB537TnHIDE5NGLlzYcf2dB6Ad_LFw" />
+<link rel="canonical" href="https://adawatarabi.dpdns.org/tools/countdown.html" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ar_EG" />
+<meta property="og:site_name" content="أدوات عربي" />
+<meta property="og:title" content="أدوات وحاسبات مجانية عربي" />
+<meta property="og:description" content="قروض وتقسيط، زكاة، ذهب، ادخار، راتب صافي، تاريخ هجري، حمل، سعرات وأكتر — حاسبات مجانية بالعربي من غير تسجيل، والنتيجة فورًا." />
+<meta property="og:url" content="https://adawatarabi.dpdns.org/" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" href="data:," />
+<title>عد تنازلي لأي تاريخ — أدوات عربي</title>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","name":"أدوات عربي","url":"https://adawatarabi.dpdns.org/","inLanguage":"ar","description":"أدوات وحاسبات مجانية بالعربي من غير تسجيل."},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"هل الأدوات مجانية فعلًا؟","acceptedAnswer":{"@type":"Answer","text":"أيوه، كل الأدوات والحاسبات على الموقع مجانية بالكامل ومن غير حدود استخدام ومن غير تسجيل."}},
+{"@type":"Question","name":"هل بياناتي آمنة؟ الأرقام اللي بدخلها بتروح فين؟","acceptedAnswer":{"@type":"Answer","text":"كل الحسابات بتتم داخل متصفحك على جهازك. الأرقام والنصوص اللي بتدخلها مش بتتبعت لأي خادم ومش بتتخزن عندنا."}},
+{"@type":"Question","name":"نتائج حاسبة القرض والزكاة دقيقة؟","acceptedAnswer":{"@type":"Answer","text":"الحاسبات بتستخدم المعادلات القياسية المعروفة، لكن النتائج تقديرية للإرشاد العام، وشروط القروض الفعلية بتختلف من بنك للتاني."}},
+{"@type":"Question","name":"ضريبة القيمة المضافة كام في مصر؟","acceptedAnswer":{"@type":"Answer","text":"النسبة العامة لضريبة القيمة المضافة في مصر 14%، وبعض السلع والخدمات لها نسب مختلفة أو إعفاءات. حاسبة الضريبة على الموقع بتضيف الضريبة على سعر أو تستخرجها من سعر شامل بأي نسبة."}},
+{"@type":"Question","name":"إزاي أعمل رابط واتساب لشغلي؟","acceptedAnswer":{"@type":"Answer","text":"من مولد رابط واتساب على الموقع: دخّل رقمك واختار الدولة واكتب رسالة جاهزة، وهيتولد رابط wa.me تقدر تحطه في صفحتك أو تعمل منه QR للطباعة."}},
+{"@type":"Question","name":"أقدر أشارك رابط أداة معينة مع حد؟","acceptedAnswer":{"@type":"Answer","text":"أيوه، كل أداة ليها رابط خاص بيها، انسخه من شريط العنوان وابعته لأي حد وهيفتح على الأداة مباشرة."}}
+]}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<style>
+:root{
+  --bg:#f3f6f6; --surface:#ffffff; --surface2:#eaf1f0; --ink:#14201e; --muted:#5b6b68;
+  --line:#dce6e3; --brand:#0b6e5d; --brand-ink:#ffffff; --brand-soft:#e0f0ec;
+  --accent:#e8a13a; --accent-soft:#fdf0dc; --danger:#c0392b; --ok:#0b6e5d;
+  --shadow:0 10px 30px rgba(11,60,50,.08); --radius:16px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e1514; --surface:#17211f; --surface2:#1e2b28; --ink:#eef5f3; --muted:#9db3ae;
+    --line:#2a3a36; --brand:#2bb79b; --brand-ink:#06231c; --brand-soft:#17352f;
+    --accent:#f0b45c; --accent-soft:#3a2c14; --danger:#ff8a7a; --ok:#2bb79b;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"IBM Plex Sans Arabic",system-ui,"Segoe UI",Tahoma,sans-serif;
+  line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+a{color:var(--brand)}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;gap:14px;padding:10px 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.15rem;background:none;border:0;padding:4px 0;min-height:40px}
+.logo-mark{width:38px;height:38px;border-radius:11px;background:var(--brand);color:var(--brand-ink);
+  display:grid;place-items:center;flex:none}
+.logo small{display:block;font-size:.72rem;color:var(--muted);font-weight:500;line-height:1.2}
+nav{margin-inline-start:auto;display:flex;gap:4px;flex-wrap:wrap}
+nav button{background:none;border:0;padding:9px 12px;border-radius:10px;font-weight:600;color:var(--muted);min-height:40px}
+nav button:hover{background:var(--surface2);color:var(--ink)}
+
+/* hero */
+.hero{padding:38px 0 8px;text-align:center}
+.hero h1{font-size:clamp(1.7rem,5vw,2.7rem);line-height:1.3;margin:0 0 10px;font-weight:700}
+.hero h1 .hl{color:var(--brand)}
+.hero p{color:var(--muted);max-width:640px;margin:0 auto 22px;font-size:1.05rem}
+.searchbar{max-width:620px;margin:0 auto;display:flex;align-items:center;gap:8px;background:var(--surface);
+  border:1.5px solid var(--line);border-radius:14px;padding:6px 14px;box-shadow:var(--shadow)}
+.searchbar:focus-within{border-color:var(--brand)}
+.searchbar input{flex:1;border:0;background:none;outline:none;min-height:42px;font-size:1rem;min-width:0}
+.searchbar svg{flex:none;color:var(--muted)}
+.hero-stats{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:20px 0 6px}
+.hero-stats span{background:var(--surface);border:1px solid var(--line);border-radius:999px;
+  padding:6px 16px;font-weight:600;font-size:.92rem}
+.hero-stats b{color:var(--brand)}
+
+/* ad slots */
+.ad{margin:22px auto;border:1.5px dashed var(--line);border-radius:var(--radius);background:var(--surface);
+  text-align:center;padding:20px 14px;color:var(--muted);position:relative;max-width:100%}
+.ad .ad-tag{position:absolute;top:8px;inset-inline-start:12px;font-size:.7rem;letter-spacing:.04em;
+  background:var(--surface2);border-radius:6px;padding:1px 8px;font-weight:600}
+.ad .ad-title{font-weight:700;color:var(--ink);font-size:1rem;margin-top:6px}
+.ad .ad-sub{font-size:.88rem}
+.ad.leaderboard{min-height:110px;display:flex;flex-direction:column;justify-content:center}
+.ad.rect{min-height:250px;display:flex;flex-direction:column;justify-content:center}
+
+/* categories + grid */
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:26px 0 18px}
+.chip{border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 18px;
+  font-weight:600;min-height:40px;color:var(--muted)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;padding-bottom:8px}
+@media(max-width:560px){.grid{grid-template-columns:1fr 1fr;gap:10px}}
+@media(max-width:380px){.grid{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;
+  text-align:start;width:100%;transition:border-color .15s,transform .15s;display:block}
+.card:hover{border-color:var(--brand);transform:translateY(-2px)}
+.card .ic{width:46px;height:46px;border-radius:13px;background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;margin-bottom:12px}
+.card:nth-child(3n) .ic{background:var(--accent-soft);color:var(--accent)}
+.card h3{margin:0 0 5px;font-size:1.05rem}
+.card p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.55}
+.card .cat{display:inline-block;margin-top:12px;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:var(--brand-soft);border-radius:999px;padding:2px 10px}
+.empty{text-align:center;color:var(--muted);padding:40px 0;display:none}
+
+/* sections */
+section.block{padding:34px 0 6px}
+section.block h2{font-size:1.45rem;margin:0 0 6px}
+section.block .lead{color:var(--muted);margin:0 0 18px;max-width:700px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.panel p{margin:0 0 12px}
+.panel p:last-child{margin-bottom:0}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px 18px;margin-bottom:10px}
+.faq summary{font-weight:700;cursor:pointer;padding:12px 0;min-height:40px}
+.faq details p{color:var(--muted);margin:0 0 14px}
+
+/* tool view */
+#toolView{display:none;padding:26px 0 10px}
+.back-btn{background:var(--surface);border:1.5px solid var(--line);border-radius:11px;padding:9px 18px;
+  font-weight:700;min-height:42px}
+.back-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tool-head{display:flex;gap:16px;align-items:flex-start;margin:20px 0 6px}
+.tool-head .ic{width:58px;height:58px;border-radius:16px;background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;flex:none}
+.tool-head h1{margin:0;font-size:clamp(1.4rem,4vw,2rem);line-height:1.35}
+.tool-head p{margin:4px 0 0;color:var(--muted)}
+.tool-layout{display:grid;grid-template-columns:1fr 300px;gap:18px;align-items:start;margin-top:18px}
+@media(max-width:860px){.tool-layout{grid-template-columns:1fr}}
+.tool-main{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+.tool-side .ad{margin-top:0}
+.howto{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+.howto h2{font-size:1.1rem;margin:0 0 8px}
+.howto p,.howto li{color:var(--muted)}
+.howto ul{margin:0;padding-inline-start:20px}
+.related{margin-top:26px}
+.related h2{font-size:1.2rem}
+
+/* forms */
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.fields{grid-template-columns:1fr}}
+.field label{display:block;font-weight:600;margin-bottom:6px;font-size:.95rem}
+.field .hint{font-size:.8rem;color:var(--muted);font-weight:400}
+.field input,.field select,.field textarea{width:100%;border:1.5px solid var(--line);border-radius:11px;
+  background:var(--bg);padding:11px 14px;min-height:48px;outline:none}
+.field textarea{min-height:150px;resize:vertical;line-height:1.7}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--brand)}
+.full{grid-column:1/-1}
+.toggle-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.toggle{border:1.5px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 16px;
+  font-weight:600;min-height:40px;color:var(--muted)}
+.toggle[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
+.btn{background:var(--brand);color:var(--brand-ink);border:0;border-radius:11px;padding:12px 26px;
+  font-weight:700;min-height:48px;font-size:1rem}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:var(--surface2);color:var(--ink)}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+
+.result{margin-top:20px;background:var(--brand-soft);border:1px solid var(--line);border-radius:14px;padding:18px}
+.result .big{font-size:clamp(1.5rem,5vw,2.1rem);font-weight:700;color:var(--brand);line-height:1.35;word-break:break-word}
+.result .big-label{font-weight:600;color:var(--muted);font-size:.92rem}
+.result-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:14px}
+.result-grid .cell{background:var(--surface);border-radius:11px;padding:12px 14px}
+.result-grid .cell .v{font-weight:700;font-size:1.12rem}
+.result-grid .cell .k{color:var(--muted);font-size:.83rem}
+.result .note{color:var(--muted);font-size:.9rem;margin-top:12px}
+.copy-btn{margin-top:14px;background:var(--surface);border:1.5px solid var(--line);border-radius:10px;
+  padding:9px 18px;font-weight:700;min-height:42px}
+.copy-btn:hover{border-color:var(--brand);color:var(--brand)}
+.bar{height:14px;border-radius:999px;background:var(--surface);overflow:hidden;display:flex;margin-top:14px;border:1px solid var(--line)}
+.bar i{display:block;height:100%}
+.bar .a{background:var(--brand)} .bar .b{background:var(--accent)}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-top:8px}
+.legend i{width:11px;height:11px;border-radius:3px;display:inline-block;margin-inline-end:5px}
+#qrBox{display:grid;place-items:center;padding:18px;background:#fff;border-radius:14px;margin-top:16px;min-height:220px}
+#qrBox img,#qrBox canvas{max-width:100%}
+.pass-out{font-family:ui-monospace,Menlo,Consolas,monospace;direction:ltr;text-align:center;
+  font-size:1.15rem;word-break:break-all;background:var(--surface);border-radius:11px;padding:14px;margin-top:12px}
+input[type=range]{accent-color:var(--brand);width:100%;min-height:40px}
+
+.pop-links{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:14px auto 0;max-width:760px}
+.pop-links span{color:var(--muted);font-weight:600;padding:8px 2px}
+.pop-link{border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 16px;
+  font-weight:600;min-height:40px;color:var(--brand)}
+.pop-link:hover{border-color:var(--brand)}
+.guides details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px 18px;margin-bottom:10px}
+.guides summary{font-weight:700;cursor:pointer;padding:14px 0;min-height:40px;font-size:1.05rem}
+.guides details p,.guides details li{color:var(--muted)}
+.guides details p{margin:0 0 12px}
+.guides details ul{margin:0 0 12px;padding-inline-start:20px}
+.guide-link{background:var(--brand-soft);color:var(--brand);border:0;border-radius:10px;
+  padding:9px 18px;font-weight:700;min-height:42px;margin-bottom:16px}
+footer{border-top:1px solid var(--line);margin-top:44px;padding:28px 0 36px;color:var(--muted);font-size:.92rem}
+footer .tool-links{display:flex;gap:4px 16px;flex-wrap:wrap;max-width:520px}
+footer .tool-links a{color:var(--muted);font-weight:600;text-decoration:none;padding:6px 0}
+footer .tool-links a:hover{color:var(--brand)}
+footer .cols{display:flex;gap:26px;flex-wrap:wrap;justify-content:space-between}
+footer button{background:none;border:0;color:var(--muted);font-weight:600;padding:8px 4px;min-height:38px}
+footer button:hover{color:var(--brand)}
+.toast{position:fixed;bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  inset-inline:0;margin:auto;width:fit-content;max-width:90vw;background:var(--ink);color:var(--bg);
+  border-radius:12px;padding:11px 22px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .25s;z-index:99}
+.toast.show{opacity:1}
+:root[data-theme="dark"]{
+  --bg:#0e1514; --surface:#17211f; --surface2:#1e2b28; --ink:#eef5f3; --muted:#9db3ae;
+  --line:#2a3a36; --brand:#2bb79b; --brand-ink:#06231c; --brand-soft:#17352f;
+  --accent:#f0b45c; --accent-soft:#3a2c14; --danger:#ff8a7a; --ok:#2bb79b;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+:root[data-theme="light"]{
+  --bg:#f3f6f6; --surface:#ffffff; --surface2:#eaf1f0; --ink:#14201e; --muted:#5b6b68;
+  --line:#dce6e3; --brand:#0b6e5d; --brand-ink:#ffffff; --brand-soft:#e0f0ec;
+  --accent:#e8a13a; --accent-soft:#fdf0dc; --danger:#c0392b; --ok:#0b6e5d;
+  --shadow:0 10px 30px rgba(11,60,50,.08);
+}
+.theme-btn{background:var(--surface);border:1.5px solid var(--line);border-radius:999px;
+  width:42px;height:42px;display:grid;place-items:center;color:var(--muted);flex:none}
+.theme-btn:hover{border-color:var(--brand);color:var(--brand)}
+.card{position:relative}
+.badge-new{position:absolute;top:14px;inset-inline-end:14px;background:var(--accent);
+  color:#231600;font-size:.72rem;font-weight:700;border-radius:999px;padding:2px 10px}
+.whats-new{margin:18px auto 0;max-width:820px;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:var(--radius);padding:16px 20px;text-align:center}
+.whats-new strong{color:var(--brand)}
+.whats-new .row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:10px}
+@media print{header,footer,.ad,.chips,.pop-links,.whats-new,.back-btn,.related,.tool-side{display:none!important}}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <button class="logo" data-nav="home" aria-label="الرئيسية">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><line x1="8.5" y1="7" x2="15.5" y2="7"/><circle cx="8.7" cy="12" r=".6" fill="currentColor"/><circle cx="12" cy="12" r=".6" fill="currentColor"/><circle cx="15.3" cy="12" r=".6" fill="currentColor"/><circle cx="8.7" cy="16" r=".6" fill="currentColor"/><circle cx="12" cy="16" r=".6" fill="currentColor"/><circle cx="15.3" cy="16" r=".6" fill="currentColor"/></svg>
+      </span>
+      <span>أدوات عربي<small>حاسبات مجانية من غير تسجيل</small></span>
+    </button>
+    <nav aria-label="التنقل">
+      <button data-nav="home">الرئيسية</button>
+      <button data-nav="tools">الأدوات</button>
+      <button data-nav="guides">أدلة ونصائح</button>
+      <button data-nav="faq">أسئلة شائعة</button>
+      <button data-nav="privacy">الخصوصية</button>
+    </nav>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="تبديل الوضع الليلي والنهاري">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ===== HOME ===== -->
+  <div id="homeView">
+    <div class="hero">
+      <h1>كل الحاسبات اللي تحتاجها،<br><span class="hl">مجانية وبالعربي</span></h1>
+      <p>قروض وتقسيط، زكاة، ذهب، ضريبة قيمة مضافة، رابط واتساب لشغلك، تبويض وحمل، ادخار، راتب وأوفر تايم، تاريخ هجري، عمر، سعرات وأكتر — النتيجة بتظهر فورًا وانت بتكتب، ومن غير ما تعمل حساب.</p>
+      <div class="searchbar">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.5" y2="16.5"/></svg>
+        <input id="searchInput" type="search" placeholder="دوّر على أداة… مثال: قرض، زكاة، عمر" aria-label="البحث عن أداة">
+      </div>
+      <div class="hero-stats">
+        <span><b id="toolCount">—</b> أداة مجانية</span>
+        <span>من غير <b>تسجيل</b></span>
+        <span>النتيجة <b>فورًا</b></span>
+        <span>بياناتك <b>مش بتتخزن</b></span>
+      </div>
+      <div class="pop-links">
+        <span>الأكثر استخدامًا:</span>
+        <button class="pop-link" type="button" data-tool="loan">حاسبة القرض</button>
+        <button class="pop-link" type="button" data-tool="zakat">حاسبة الزكاة</button>
+        <button class="pop-link" type="button" data-tool="gold">سعر الذهب والمصنعية</button>
+        <button class="pop-link" type="button" data-tool="age">حاسبة العمر</button>
+        <button class="pop-link" type="button" data-tool="hijri">التاريخ الهجري</button>
+        <button class="pop-link" type="button" data-tool="pregnancy">حاسبة الحمل</button>
+        <button class="pop-link" type="button" data-tool="vat">ضريبة القيمة المضافة</button>
+        <button class="pop-link" type="button" data-tool="whatsapp">رابط واتساب</button>
+      </div>
+    </div>
+
+    <div class="whats-new">
+      <strong>جديد:</strong> ضفنا 14 أداة — ضريبة القيمة المضافة، مولد رابط واتساب، حاسبة التبويض، الأوفر تايم، نهاية الخدمة، استهلاك الكهرباء، الدهان، مؤقت بومودورو، قرعة اختيار فائز وأكتر. دور على علامة «جديد» في البطاقات.
+      <div class="row">
+        <button class="pop-link" type="button" data-tool="vat">حاسبة الضريبة</button>
+        <button class="pop-link" type="button" data-tool="whatsapp">رابط واتساب</button>
+        <button class="pop-link" type="button" data-tool="ovulation">حاسبة التبويض</button>
+        <button class="pop-link" type="button" data-tool="timer">مؤقت بومودورو</button>
+        <button class="pop-link" type="button" data-tool="random">قرعة الفائز</button>
+      </div>
+    </div>
+
+    <div class="ad leaderboard" role="complementary" aria-label="مساحة إعلانية">
+      <span class="ad-tag">إعلان</span>
+      <div class="ad-title">مساحة إعلانية</div>
+      <div class="ad-sub">مكان مخصص لإعلانات Google AdSense بعد اعتماد الموقع</div>
+    </div>
+
+    <div class="chips" id="catChips" role="group" aria-label="تصنيفات الأدوات"></div>
+    <div class="grid" id="toolGrid"></div>
+    <p class="empty" id="emptyMsg">مفيش أداة مطابقة لبحثك. جرّب كلمة تانية زي «قرض» أو «نسبة».</p>
+
+    <div class="ad leaderboard" role="complementary" aria-label="مساحة إعلانية">
+      <span class="ad-tag">إعلان</span>
+      <div class="ad-title">مساحة إعلانية</div>
+      <div class="ad-sub">مكان مخصص لإعلانات Google AdSense بعد اعتماد الموقع</div>
+    </div>
+
+    <section class="block" id="about">
+      <h2>عن الموقع</h2>
+      <p class="lead">ليه عملنا «أدوات عربي»؟</p>
+      <div class="panel">
+        <p>كل يوم بنحتاج نحسب حاجة بسرعة: قسط قرض، زكاة مال، نسبة خصم، أو حتى عمرنا بالظبط بالأيام. أغلب المواقع اللي بتقدم الحاسبات دي بالإنجليزي أو مليانة تعقيد، فعملنا مكان واحد بسيط بالعربي يجمع أهم الأدوات والحاسبات اللي الناس بتدور عليها، وتشتغل فورًا من الموبايل أو الكمبيوتر.</p>
+        <p>كل الأدوات مجانية بالكامل ومن غير تسجيل، والحسابات بتتم داخل متصفحك مباشرة — يعني الأرقام اللي بتدخلها مش بتتبعت لأي خادم ومش بتتخزن عندنا. الموقع بيكبر باستمرار، وكل فترة بنضيف أدوات جديدة بناءً على اللي الناس بتحتاجه فعلًا.</p>
+      </div>
+    </section>
+
+    <section class="block guides" id="guides">
+      <h2>أدلة ونصائح</h2>
+      <p class="lead">شرح بسيط لأهم الحاجات اللي بنحسبها كل يوم، عشان الرقم اللي يطلعلك يبقى له معنى وتقدر تقرر صح.</p>
+
+      <details>
+        <summary>قبل ما تاخد قرض أو تشتري بالتقسيط: قارن التكلفة الكاملة مش القسط بس</summary>
+        <p>أكبر غلطة في عروض التقسيط إن العين بتروح للقسط الشهري الصغير، وتنسى تسأل: هدفع كام في المجمل؟ قسط صغير على مدة طويلة ممكن يكلفك فايدة أضعاف قسط أكبر على مدة أقصر. الرقم اللي يهمك فعلًا هو <strong>إجمالي المدفوع</strong> و<strong>إجمالي الفايدة</strong>، ودول اللي حاسبتنا بتطلعهم جنب القسط.</p>
+        <ul>
+          <li>اسأل عن المصاريف الإدارية والتأمين على الحياة، دول بيضافوا فوق الفايدة.</li>
+          <li>اسأل: الفايدة متناقصة ولا ثابتة (مقطوعة)؟ الفايدة الثابتة بنفس النسبة المعلنة أغلى بكتير من المتناقصة.</li>
+          <li>لو فيه مقدم، دخّله في الحاسبة عشان تعرف المبلغ الممول الحقيقي.</li>
+          <li>قاعدة عملية: مجموع أقساطك الشهرية ميعديش حوالي 40% من دخلك الشهري عشان متخنقش نفسك.</li>
+        </ul>
+        <button class="guide-link" type="button" data-tool="loan">جرّب حاسبة القرض والتقسيط</button>
+      </details>
+
+      <details>
+        <summary>زكاة المال خطوة بخطوة: النصاب والسنة والـ 2.5%</summary>
+        <p>زكاة المال 2.5% من مالك اللي وصل للنصاب وعدى عليه سنة هجرية كاملة (الحول). النصاب هو ما يعادل قيمة 85 جرام دهب عيار 21 بسعر النهاردة، فلو مالك أقل من كده فلا زكاة واجبة عليه.</p>
+        <ul>
+          <li>اجمع: الكاش، فلوس الحسابات البنكية، قيمة الدهب، والبضاعة المعدة للبيع بسعر بيعها.</li>
+          <li>اخصم الديون المستحقة عليك اللي هتسددها من المال ده.</li>
+          <li>لو الناتج وصل للنصاب، الزكاة = الناتج × 2.5%.</li>
+          <li>حدد يوم ثابت في السنة الهجرية لحساب زكاتك كل سنة، ولو مالك زاد في النص متستناش — الأبسط تحسب على الكل في اليوم ده.</li>
+        </ul>
+        <p>دي القواعد العامة، والحالات الخاصة زي دهب الزينة والأسهم والعقارات المؤجرة يُسأل عنها أهل العلم.</p>
+        <button class="guide-link" type="button" data-tool="zakat">جرّب حاسبة زكاة المال والذهب</button>
+      </details>
+
+      <details>
+        <summary>الذهب والمصنعية: ليه سعر الشراء غير سعر البيع؟</summary>
+        <p>لما تشتري دهب بتدفع حاجتين: قيمة الدهب نفسه (الوزن × سعر الجرام) + المصنعية، وهي أجرة تصنيع القطعة وبتختلف من محل للتاني ومن قطعة للتانية. ولما تيجي تبيع، المحل بيحسبلك قيمة الدهب بس، والمصنعية بتروح عليك — وعشان كده السبايك والجنيهات مصنعيتها قليلة ومناسبة للادخار، والمشغولات مصنعيتها أعلى لأنها للزينة.</p>
+        <ul>
+          <li>اسأل دايمًا: المصنعية كام على الجرام؟ وقارن بين أكتر من محل.</li>
+          <li>اتأكد من الوزن والعيار مكتوبين في الفاتورة، وخد فاتورة مختومة.</li>
+          <li>سعر الجرام بيتغير خلال اليوم، فاسأل عن السعر لحظة الشراء بالظبط.</li>
+        </ul>
+        <button class="guide-link" type="button" data-tool="gold">جرّب حاسبة سعر الذهب والمصنعية</button>
+      </details>
+
+      <details>
+        <summary>تسعير منتجك: الفرق بين هامش الربح ونسبة الزيادة على التكلفة</summary>
+        <p>ناس كتير بتتلخبط بين الرقمين دول وبتسعّر غلط. لو منتج تكلفته 100 وبعته بـ 130، فانت زوّدت 30% على التكلفة، لكن هامش ربحك من سعر البيع 23% بس (30 ÷ 130). الفرق بيبان أكتر كل ما النسبة تكبر: زيادة 100% على التكلفة معناها هامش 50% من سعر البيع.</p>
+        <ul>
+          <li>حط في التكلفة كل حاجة: الخامة، الشحن، التغليف، عمولة المنصة، ونسبة مرتجعات متوقعة.</li>
+          <li>لو بتعمل خصومات وعروض، سعّر من الأول بهامش يستحمل الخصم من غير ما تخسر.</li>
+          <li>راجع هامشك كل فترة، لأن تكلفة الخامات والشحن بتتغير.</li>
+        </ul>
+        <button class="guide-link" type="button" data-tool="profit">جرّب حاسبة هامش الربح والتسعير</button>
+      </details>
+
+      <details>
+        <summary>الادخار والفائدة المركبة: ابدأ بدري ولو بمبلغ صغير</summary>
+        <p>قوة الفائدة المركبة إن الفايدة نفسها بتكسب فايدة، فالوقت أهم من حجم المبلغ. مبلغ صغير ثابت كل شهر من بدري ممكن يعدّي مبلغ كبير يبدأ متأخر. عشان كده أهم سؤال مش «هدّخر كام؟» لكن «هبدأ إمتى؟».</p>
+        <ul>
+          <li>خلّي الادخار أول الشهر مش آخره: حوّل مبلغ ثابت أول ما المرتب ينزل.</li>
+          <li>ابنِ صندوق طوارئ يغطي 3–6 شهور مصاريف قبل أي استثمار.</li>
+          <li>قارن بين الشهادات والودائع بالعائد الفعلي ومدة الربط وغرامة الكسر، مش بالنسبة المعلنة بس.</li>
+          <li>خلي بالك من التضخم: العائد الحقيقي = العائد المعلن ناقص نسبة التضخم تقريبًا.</li>
+        </ul>
+        <button class="guide-link" type="button" data-tool="savings">جرّب حاسبة الادخار والفائدة المركبة</button>
+      </details>
+
+      <details>
+        <summary>كلمات سر قوية: الطول أهم من التعقيد</summary>
+        <p>كلمة سر طويلة من حروف وأرقام ورموز أصعب بكتير في الكسر من كلمة قصيرة معقدة. خليك في 16 حرف أو أكتر للحسابات المهمة (الإيميل والبنوك)، ومتستخدمش نفس كلمة السر في موقعين، لأن تسريب موقع واحد بيفتح الباقي.</p>
+        <ul>
+          <li>فعّل التحقق بخطوتين (2FA) في كل حساب يسمح بيه.</li>
+          <li>استخدم مدير كلمات سر بدل ما تحفظ أو تكتب في نوتة.</li>
+          <li>ابعد عن تاريخ ميلادك ورقم موبايلك واسمك في كلمة السر.</li>
+        </ul>
+        <button class="guide-link" type="button" data-tool="password">جرّب مولد كلمات السر القوية</button>
+      </details>
+
+      <details>
+        <summary>ضريبة القيمة المضافة: إزاي تحسب السعر الشامل وتستخرج الضريبة من الفاتورة؟</summary>
+        <p>النسبة العامة في مصر 14%. لو سعر المنتج قبل الضريبة 1000 جنيه، فالضريبة 140 والسعر الشامل 1140. والعكس أصعب شوية: لو معاك فاتورة بـ 1140 شاملة الضريبة وعايز تعرف الضريبة اللي جواها، متضربش 1140 في 14% (هتطلع 159.6 وده غلط)، الصح تقسم على 1.14 الأول عشان توصل للسعر قبل الضريبة (1000)، والفرق هو الضريبة (140).</p>
+        <ul>
+          <li>إضافة ضريبة: السعر × 1.14.</li>
+          <li>استخراج ضريبة: السعر الشامل ÷ 1.14 = السعر قبل الضريبة.</li>
+          <li>بعض السلع والخدمات لها نسب مختلفة أو إعفاءات، فراجع محاسبك في الحالات الخاصة.</li>
+        </ul>
+        <button class="guide-link" type="button" data-tool="vat">جرّب حاسبة ضريبة القيمة المضافة</button>
+      </details>
+
+      <details>
+        <summary>عندك محل أو صفحة بيع؟ رابط واتساب واحد يختصر خطوات كتير على العميل</summary>
+        <p>كل خطوة زيادة بين العميل وبينك بتخسرك بيعة: يشوف الرقم، يحفظه، يفتح واتساب، يدور على الاسم، يكتب الرسالة. رابط <span dir="ltr">wa.me</span> بيختصر ده كله في دوسة واحدة، ولو ضفت رسالة جاهزة زي «أهلًا، عايز أستفسر عن سعر…» العميل بيبعت على طول.</p>
+        <ul>
+          <li>حط الرابط في بايو إنستجرام وفيسبوك وفي وصف فيديوهاتك.</li>
+          <li>اعمل منه QR واطبعها على المنيو أو الكاشير أو كيس التغليف.</li>
+          <li>جرّب الرابط بنفسك قبل ما تنشره، واتأكد إن الرقم وكود الدولة صح.</li>
+        </ul>
+        <button class="guide-link" type="button" data-tool="whatsapp">اعمل رابط واتساب لشغلك</button>
+      </details>
+
+      <details>
+        <summary>فاتورة الكهرباء عالية؟ اعرف مين بياكل الكهربا في البيت</summary>
+        <p>الاستهلاك بيتحسب بالكيلووات ساعة: جهاز 1000 وات شغال ساعة يستهلك كيلووات ساعة واحدة. التكييف والسخان الكهربائي والفرن هم عادة أكبر مستهلكين، مش اللمبات والتلاجة زي ما ناس كتير فاكرة.</p>
+        <ul>
+          <li>ظبط التكييف على 24–25 بدل 20، الفرق في الاستهلاك كبير والراحة قريبة.</li>
+          <li>السخان: شغّله قبل الاستخدام بنص ساعة واطفيه، بدل ما يفضل شغال طول اليوم.</li>
+          <li>احسب تكلفة كل جهاز بالحاسبة، ورتّب أولويات الترشيد على الأعلى تكلفة.</li>
+        </ul>
+        <button class="guide-link" type="button" data-tool="electricity">جرّب حاسبة استهلاك الكهرباء</button>
+      </details>
+    </section>
+
+    <section class="block faq" id="faq">
+      <h2>أسئلة شائعة</h2>
+      <p class="lead">إجابات سريعة عن أكتر حاجات بتتسأل.</p>
+      <details>
+        <summary>هل الأدوات مجانية فعلًا؟</summary>
+        <p>أيوه، كل الأدوات والحاسبات على الموقع مجانية بالكامل ومن غير حدود استخدام ومن غير تسجيل. الموقع بيغطي تكاليفه من الإعلانات اللي بتظهر في المساحات المخصصة لها.</p>
+      </details>
+      <details>
+        <summary>هل بياناتي آمنة؟ الأرقام اللي بدخلها بتروح فين؟</summary>
+        <p>كل الحسابات بتتم داخل متصفحك على جهازك. الأرقام والنصوص اللي بتدخلها مش بتتبعت لأي خادم ومش بتتخزن عندنا، وبتختفي بمجرد ما تقفل الصفحة.</p>
+      </details>
+      <details>
+        <summary>نتائج حاسبة القرض والزكاة دقيقة؟</summary>
+        <p>الحاسبات بتستخدم المعادلات القياسية المعروفة، لكن النتائج تقديرية للإرشاد العام. شروط القروض الفعلية بتختلف من بنك للتاني (رسوم إدارية، تأمين، طريقة حساب الفايدة)، وفي الزكاة يُفضّل مراجعة أهل العلم في الحالات الخاصة.</p>
+      </details>
+      <details>
+        <summary>أقدر أستخدم الموقع من الموبايل؟</summary>
+        <p>أيوه، الموقع مصمم يشتغل على الموبايل والتابلت والكمبيوتر بنفس السهولة، وكل أداة بتفتح في صفحة خاصة بيها تقدر تحفظها في المفضلة أو تبعت رابطها لأي حد.</p>
+      </details>
+      <details>
+        <summary>عايز أداة مش موجودة، أطلبها إزاي؟</summary>
+        <p>بنضيف أدوات جديدة باستمرار حسب طلبات الزوار واحتياجاتهم. لو فيه حاسبة أو أداة بتدور عليها ومش لاقيها، تابع الموقع لأن قائمة الأدوات بتتحدث أول بأول.</p>
+      </details>
+      <details>
+        <summary>ليه سعر الذهب وسعر الصرف بدخّله بنفسي؟</summary>
+        <p>لأن أسعار الذهب والعملات بتتغير خلال اليوم ومن مكان للتاني، فالأدق إنك تدخّل السعر اللي هتتعامل بيه فعلًا من المحل أو البنك أو شركة الصرافة، والحاسبة تعملك الحساب عليه فورًا. كده النتيجة مطابقة للسعر اللي قدامك مش لسعر قديم.</p>
+      </details>
+      <details>
+        <summary>أقدر أشارك رابط أداة معينة مع حد؟</summary>
+        <p>أيوه، كل أداة ليها رابط خاص بيها بيظهر في شريط العنوان وانت فاتحها. انسخه وابعته لأي حد، وهيفتح على نفس الأداة مباشرة. وتقدر كمان تحفظه في المفضلة عشان ترجعله بسرعة.</p>
+      </details>
+      <details>
+        <summary>هل نتائج الحاسبات الصحية بديل عن الدكتور؟</summary>
+        <p>لا. حاسبات مؤشر كتلة الجسم والسعرات والحمل أرقام إرشادية مبنية على معادلات عامة، ومش تشخيص ولا خطة علاج. موعد الولادة التقديري مثلًا ممكن يختلف عن حساب الطبيب بالسونار، وأي قرار صحي مهم يُراجع فيه مختص.</p>
+      </details>
+      <details>
+        <summary>ضريبة القيمة المضافة كام في مصر؟</summary>
+        <p>النسبة العامة 14%، وبعض السلع والخدمات لها نسب مختلفة أو إعفاءات. حاسبة الضريبة عندنا بتضيف الضريبة على سعر، أو تستخرجها من سعر شامل، بأي نسبة تدخّلها.</p>
+      </details>
+      <details>
+        <summary>إزاي أعمل رابط واتساب لشغلي؟</summary>
+        <p>من أداة «مولد رابط واتساب مباشر»: دخّل رقمك واختار الدولة واكتب رسالة جاهزة لو حابب، وهيتولد رابط wa.me تنسخه وتحطه في صفحتك، أو تعمل منه QR تطبعها في المحل.</p>
+      </details>
+      <details>
+        <summary>الموقع بيشتغل من غير إنترنت؟</summary>
+        <p>محتاج إنترنت عشان الصفحة تتحمّل، لكن بعد ما تفتح، كل الحسابات بتتم على جهازك. يعني تقدر تستخدم الأدوات وانت فاتح الصفحة حتى لو النت قطع بعد التحميل.</p>
+      </details>
+    </section>
+
+    <section class="block" id="privacy">
+      <h2>سياسة الخصوصية</h2>
+      <p class="lead">باختصار: مش بنجمع بياناتك.</p>
+      <div class="panel">
+        <p><strong>البيانات اللي بتدخلها في الأدوات:</strong> كل الحسابات بتتم محليًا داخل متصفحك. لا نستقبل ولا نخزّن أي أرقام أو نصوص تدخلها في أي أداة على الموقع.</p>
+        <p><strong>ملفات تعريف الارتباط (Cookies):</strong> الموقع نفسه لا يستخدم ملفات تعريف ارتباط لتتبعك. عند تفعيل الإعلانات، قد تستخدم شبكات الإعلانات مثل Google AdSense ملفات تعريف ارتباط لعرض إعلانات مناسبة لاهتماماتك وقياس أدائها، وفقًا لسياسات الخصوصية الخاصة بها. يمكنك التحكم في إعدادات الإعلانات المخصصة من حسابك في Google في أي وقت.</p>
+        <p><strong>إحصاءات الزيارة:</strong> قد نستخدم أدوات إحصاءات مجمعة (مثل عدد الزيارات والصفحات الأكثر استخدامًا) لفهم كيفية استخدام الموقع وتحسينه، دون تحديد هوية أي زائر.</p>
+        <p><strong>روابط خارجية:</strong> قد يحتوي الموقع على روابط لمواقع أخرى لا نتحكم في محتواها أو سياسات الخصوصية الخاصة بها.</p>
+        <p>باستخدامك الموقع فأنت توافق على سياسة الخصوصية هذه. قد نحدّث السياسة من وقت لآخر، وسيتم نشر أي تغيير على هذه الصفحة.</p>
+      </div>
+    </section>
+
+    <section class="block" id="terms">
+      <h2>شروط الاستخدام</h2>
+      <p class="lead">استخدامك للموقع معناه موافقتك على الشروط دي.</p>
+      <div class="panel">
+        <p><strong>طبيعة الأدوات:</strong> الأدوات والحاسبات على «أدوات عربي» مقدمة مجانًا لأغراض إرشادية وتعليمية عامة، ونتائجها تقديرية مبنية على الأرقام التي تدخلها وعلى معادلات قياسية معروفة.</p>
+        <p><strong>ليست استشارة مهنية:</strong> لا تُعد النتائج استشارة مالية أو مصرفية أو طبية أو شرعية. قبل أي قرار مالي (قرض، استثمار، زكاة في حالة خاصة) أو صحي، راجع الجهة المختصة أو مختصًا مؤهلًا، وتأكد من الشروط والأرقام الرسمية من مصدرها.</p>
+        <p><strong>الأسعار المتغيرة:</strong> أسعار الذهب والعملات والفوائد تتغير باستمرار وتختلف من جهة لأخرى؛ الأرقام التي تدخلها بنفسك هي أساس الحساب، ولا نضمن مطابقتها لأي سعر سوقي لحظي.</p>
+        <p><strong>المسؤولية:</strong> نبذل جهدنا لدقة المعادلات، لكننا لا نتحمل مسؤولية أي قرار أو خسارة تنتج عن الاعتماد على نتائج الأدوات دون التحقق من مصدر رسمي.</p>
+        <p><strong>الاستخدام المقبول:</strong> يُستخدم الموقع للأغراض الشخصية المشروعة، ولا يجوز إساءة استخدامه أو محاولة تعطيله أو نسخ محتواه تجاريًا دون إذن.</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- ===== TOOL ===== -->
+  <div id="toolView">
+    <button class="back-btn" id="backBtn">→ كل الأدوات</button>
+    <div class="tool-head">
+      <span class="ic" id="toolIcon" aria-hidden="true"></span>
+      <div>
+        <h1 id="toolTitle"></h1>
+        <p id="toolDesc"></p>
+      </div>
+    </div>
+    <div class="tool-layout">
+      <div>
+        <div class="tool-main" id="toolBody"></div>
+        <div class="ad leaderboard" role="complementary" aria-label="مساحة إعلانية">
+          <span class="ad-tag">إعلان</span>
+          <div class="ad-title">مساحة إعلانية</div>
+          <div class="ad-sub">مكان مخصص لإعلانات Google AdSense بعد اعتماد الموقع</div>
+        </div>
+        <div class="howto" id="toolHowto"></div>
+      </div>
+      <aside class="tool-side">
+        <div class="ad rect" role="complementary" aria-label="مساحة إعلانية">
+          <span class="ad-tag">إعلان</span>
+          <div class="ad-title">مساحة إعلانية</div>
+          <div class="ad-sub">مكان مخصص لإعلانات Google AdSense بعد اعتماد الموقع</div>
+        </div>
+        <div class="howto" style="margin-top:0">
+          <h2>أدوات تانية ممكن تحتاجها</h2>
+          <ul id="sideLinks" style="list-style:none;padding:0;margin:0"></ul>
+        </div>
+      </aside>
+    </div>
+    <div class="related">
+      <h2>أدوات مشابهة</h2>
+      <div class="grid" id="relatedGrid"></div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap cols">
+    <div>
+      <strong style="color:var(--ink)">أدوات عربي</strong><br>
+      حاسبات وأدوات مجانية بالعربي، من غير تسجيل.
+    </div>
+    <div>
+      <button data-nav="home">الرئيسية</button>
+      <button data-nav="tools">كل الأدوات</button>
+      <button data-nav="guides">أدلة ونصائح</button>
+      <button data-nav="faq">أسئلة شائعة</button>
+      <button data-nav="privacy">سياسة الخصوصية</button>
+      <button data-nav="terms">شروط الاستخدام</button>
+    </div>
+    <div class="tool-links">
+      <a href="#loan">حاسبة القرض والتقسيط</a>
+      <a href="#zakat">حاسبة الزكاة</a>
+      <a href="#gold">حاسبة سعر الذهب</a>
+      <a href="#savings">حاسبة الادخار</a>
+      <a href="#salary">حاسبة الراتب الصافي</a>
+      <a href="#hijri">محول التاريخ الهجري</a>
+      <a href="#pregnancy">حاسبة الحمل</a>
+      <a href="#age">حاسبة العمر</a>
+      <a href="#percent">حاسبة النسبة المئوية</a>
+      <a href="#calories">حاسبة السعرات</a>
+      <a href="#qr">مولد رمز QR</a>
+      <a href="#password">مولد كلمات السر</a>
+      <a href="#vat">حاسبة ضريبة القيمة المضافة</a>
+      <a href="#whatsapp">مولد رابط واتساب</a>
+      <a href="#ovulation">حاسبة التبويض</a>
+      <a href="#overtime">حاسبة الأوفر تايم</a>
+      <a href="#end-service">مكافأة نهاية الخدمة</a>
+      <a href="#electricity">حاسبة استهلاك الكهرباء</a>
+      <a href="#timer">مؤقت بومودورو</a>
+      <a href="#random">قرعة اختيار فائز</a>
+    </div>
+    <div>النتائج تقديرية للإرشاد العام،<br>وراجع الجهة المختصة في القرارات المالية والصحية.</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+/* ---------- helpers ---------- */
+function $(s, r){ return (r||document).querySelector(s); }
+function $$(s, r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); }
+function num(v){ var n = parseFloat(String(v).replace(/,/g,"")); return isNaN(n) ? 0 : n; }
+function fmt(n, d){
+  if(!isFinite(n)) return "—";
+  d = (d===undefined) ? (Math.abs(n) >= 1000 ? 0 : 2) : d;
+  return n.toLocaleString("en-US",{minimumFractionDigits:d, maximumFractionDigits:d});
+}
+function toast(msg){
+  var t = $("#toast"); t.textContent = msg; t.classList.add("show");
+  clearTimeout(t._h); t._h = setTimeout(function(){ t.classList.remove("show"); }, 2200);
+}
+function copyText(text){
+  function done(){ toast("اتنسخت ✓"); }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done, function(){ fallback(); });
+  } else fallback();
+  function fallback(){
+    var ta = document.createElement("textarea"); ta.value = text;
+    ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand("copy"); done(); }catch(e){ toast("النسخ مش متاح هنا"); }
+    document.body.removeChild(ta);
+  }
+}
+function field(id, label, val, opts){
+  opts = opts || {};
+  return '<div class="field'+(opts.full?" full":"")+'"><label for="'+id+'">'+label+
+    (opts.hint?' <span class="hint">'+opts.hint+'</span>':"")+'</label>'+
+    '<input id="'+id+'" type="'+(opts.type||"number")+'" inputmode="'+(opts.type==="date"?"":"decimal")+
+    '" value="'+(val===undefined?"":val)+'" placeholder="'+(opts.ph||"")+'" '+(opts.step?'step="'+opts.step+'"':"")+
+    ' '+(opts.min!==undefined?'min="'+opts.min+'"':"")+'></div>';
+}
+function resultBox(id){
+  return '<div class="result" id="'+id+'" aria-live="polite"></div>';
+}
+function renderResult(el, bigLabel, big, cells, note, copyStr){
+  var html = '<div class="big-label">'+bigLabel+'</div><div class="big">'+big+'</div>';
+  if(cells && cells.length){
+    html += '<div class="result-grid">' + cells.map(function(c){
+      return '<div class="cell"><div class="v">'+c[1]+'</div><div class="k">'+c[0]+'</div></div>';
+    }).join("") + '</div>';
+  }
+  if(note) html += '<p class="note">'+note+'</p>';
+  if(copyStr) html += '<button class="copy-btn" type="button">نسخ النتيجة</button>';
+  el.innerHTML = html;
+  var b = $(".copy-btn", el);
+  if(b) b.addEventListener("click", function(){ copyText(copyStr); });
+}
+function onInput(root, fn){
+  $$("input,select,textarea", root).forEach(function(i){
+    i.addEventListener("input", fn); i.addEventListener("change", fn);
+  });
+  fn();
+}
+function toggles(root, name, options, active, onChange){
+  var wrap = document.createElement("div"); wrap.className = "toggle-row"; wrap.setAttribute("role","group");
+  var state = { value: active };
+  options.forEach(function(o){
+    var b = document.createElement("button"); b.type = "button"; b.className = "toggle";
+    b.textContent = o[1]; b.setAttribute("aria-pressed", o[0]===active ? "true" : "false");
+    b.addEventListener("click", function(){
+      state.value = o[0];
+      $$(".toggle", wrap).forEach(function(x){ x.setAttribute("aria-pressed","false"); });
+      b.setAttribute("aria-pressed","true"); onChange(o[0]);
+    });
+    wrap.appendChild(b);
+  });
+  root.insertBefore(wrap, root.firstChild);
+  return state;
+}
+
+/* ---------- icons ---------- */
+var ICONS = {
+  loan:'<path d="M3 21h18M5 21V10m4.5 11V10M14.5 21V10M19 21V10M2.5 10 12 3l9.5 7z"/>',
+  zakat:'<circle cx="12" cy="12" r="9"/><path d="M12 6.5v11M15 8.6c-.7-1-1.7-1.4-3-1.4-1.8 0-3 .9-3 2.2 0 3 6 1.6 6 4.1 0 1.3-1.3 2.2-3 2.2-1.3 0-2.4-.5-3.1-1.5"/>',
+  percent:'<path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.6"/><circle cx="17" cy="17" r="2.6"/>',
+  age:'<rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/><circle cx="12" cy="15.5" r="2.4"/>',
+  bmi:'<path d="M12 20.5S4 15.5 4 9.8A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 8 2.8c0 5.7-8 10.7-8 10.7z"/><path d="M6.5 12h3l1.5-2.5 2 4 1.5-1.5h3"/>',
+  calories:'<path d="M12 3c1 3-2 4.5-2 7a4 4 0 0 0 8 0c0-1.5-.7-2.6-1.5-3.8C15.6 8 15 9 14 9.5 14.6 7 13.6 4.6 12 3z"/><path d="M7.5 13.5A5.5 5.5 0 1 0 12 20.5a5.5 5.5 0 0 0 4.5-7"/>',
+  discount:'<path d="M3.5 12.5v-9h9L21 12l-8.5 8.5z"/><circle cx="8" cy="8" r="1.8"/>',
+  profit:'<path d="M4 20V9M10 20V4M16 20v-8M22 20H2"/><path d="m4 6 5-3 4 3 6-4"/>',
+  units:'<path d="M4 7h13M13.5 3.5 17 7l-3.5 3.5M20 17H7M10.5 13.5 7 17l3.5 3.5"/>',
+  date:'<rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4M7.5 14h3M7.5 17.5h6"/>',
+  words:'<path d="M5 6V4h14v2M12 4v16M9 20h6"/>',
+  password:'<rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.6"/>',
+  qr:'<rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><path d="M13.5 13.5h3v3h-3zM20.5 13.5v.01M13.5 20.5v.01M17.5 17.5h3v3h-3z"/>',
+  tafqeet:'<path d="M6 3h9l4 4v14H6z"/><path d="M14.5 3v4.5H19M9 12h6M9 15.5h6"/>',
+  bill:'<path d="M6 3h12v18l-2-1.5L14 21l-2-1.5L10 21l-2-1.5L6 21z"/><path d="M9 8h6M9 12h6"/>',
+  currency:'<circle cx="9" cy="9" r="6"/><path d="M14.5 5.2A6 6 0 1 1 9 15M9 6.2v5.6M11 7.4c-.5-.6-1.2-.9-2-.9-1.2 0-2 .6-2 1.5 0 2 4 1.1 4 2.7 0 .9-.9 1.5-2 1.5-.8 0-1.6-.3-2.1-1"/>',
+  gold:'<path d="M8 9h8l2.5 5H5.5z"/><path d="M10.5 4h3l2 5h-7z"/><path d="M3 20h18"/>',
+  savings:'<path d="M4 10a8 6.5 0 1 0 16 0 8 6.5 0 1 0-16 0z"/><path d="M9 5.5c1-1.2 5-1.2 6 0M7 20l-1 2M17 20l1 2"/><circle cx="16.5" cy="9.5" r=".7" fill="currentColor"/>',
+  salary:'<rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h4"/>',
+  hijri:'<path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/><path d="M17.5 4l.6 1.7L19.8 6.3l-1.7.6-.6 1.7-.6-1.7-1.7-.6 1.7-.6z"/>',
+  pregnancy:'<circle cx="13" cy="4.5" r="2"/><path d="M13 8c-2.5 0-4 2-4 4.5 0 1.8 1 3.3 2.5 4L10.5 21M13 8c2.8.3 4.5 2.3 4.5 5 0 2-1.2 3.6-3 4.2l1 3.8M9.5 12.5H6"/>',
+  sleep:'<path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6M3 18h18M3 21v-3M21 21v-3"/><path d="M6 10V8.5A1.5 1.5 0 0 1 7.5 7h4A1.5 1.5 0 0 1 13 8.5V10"/>',
+  grades:'<path d="M2.5 9.5 12 5l9.5 4.5L12 14z"/><path d="M6.5 11.5V16c0 1.7 2.5 3 5.5 3s5.5-1.3 5.5-3v-4.5M21.5 9.5V15"/>',
+  fuel:'<path d="M5 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h14M15 9h2.5A1.5 1.5 0 0 1 19 10.5V16a2 2 0 0 0 4 0V9.8a2 2 0 0 0-.6-1.4L20 6"/><rect x="7.5" y="6" width="5" height="4" rx=".8"/>',
+  numbers:'<path d="M5 20V9l-2.5 2M11 20V9L8.5 11M14.5 20l3-11 3 11M15.8 16h5.4"/>',
+  geometry:'<circle cx="8.5" cy="15.5" r="5.5"/><path d="M14 3.5 21 20H10z"/>',
+  vat:'<path d="M6 3h12v18l-2-1.5L14 21l-2-1.5L10 21l-2-1.5L6 21z"/><path d="M15 8 9 14"/><circle cx="9.2" cy="8.2" r="1.1"/><circle cx="14.8" cy="13.8" r="1.1"/>',
+  whatsapp:'<path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-2-2.5-1-1 .8a6.5 6.5 0 0 1-1.8-1.8l.8-1-1-2.5z"/>',
+  ovulation:'<circle cx="12" cy="12" r="3.2"/><path d="M12 3.5c1.2 1.8 1.2 3.7 0 5.3-1.2-1.6-1.2-3.5 0-5.3zM12 20.5c-1.2-1.8-1.2-3.7 0-5.3 1.2 1.6 1.2 3.5 0 5.3zM3.5 12c1.8-1.2 3.7-1.2 5.3 0-1.6 1.2-3.5 1.2-5.3 0zM20.5 12c-1.8 1.2-3.7 1.2-5.3 0 1.6-1.2 3.5-1.2 5.3 0z"/>',
+  ideal:'<path d="M6 8a6 6 0 0 1 12 0l1.5 11a2 2 0 0 1-2 2.3h-11A2 2 0 0 1 4.5 19z"/><path d="M12 8l2.5-2.5"/><circle cx="12" cy="8" r="1"/>',
+  overtime:'<circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2.5h6"/>',
+  briefcase:'<rect x="3" y="7.5" width="18" height="12" rx="2.5"/><path d="M9 7.5V6a3 3 0 0 1 3-3v0a3 3 0 0 1 3 3v1.5M3 13h18"/>',
+  paint:'<rect x="3" y="3.5" width="14" height="6" rx="1.5"/><path d="M17 6.5h2.5v5H12v3M10.5 14.5h3V21h-3z"/>',
+  bolt:'<path d="M13 2.5 4.5 13.5H11L9.5 21.5 19 10h-6.5z"/>',
+  dice:'<rect x="3.5" y="3.5" width="17" height="17" rx="4"/><circle cx="8.5" cy="8.5" r="1.3" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.3" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.3" fill="currentColor"/><circle cx="8.5" cy="15.5" r="1.3" fill="currentColor"/>',
+  timer:'<circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5M12 2.5v3.5"/>',
+  fraction:'<path d="M5 12h14"/><circle cx="12" cy="6.5" r="1.4" fill="currentColor"/><circle cx="12" cy="17.5" r="1.4" fill="currentColor"/>',
+  sizes:'<path d="M3 16.5V8a1.5 1.5 0 0 1 3 0v3l4-1c2.8 2.6 5.5 3.8 8.5 4.4A2.6 2.6 0 0 1 21 17v1.5H3z"/><path d="M3 21h18"/>',
+  color:'<path d="M12 3.5a8.5 8.5 0 1 0 0 17c1.4 0 2-1 1.6-2.2-.3-1 .4-1.8 1.5-1.8H17a4.5 4.5 0 0 0 4.5-4.5C21.5 7 17.2 3.5 12 3.5z"/><circle cx="7.5" cy="10" r="1.2" fill="currentColor"/><circle cx="11" cy="7" r="1.2" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.2" fill="currentColor"/>',
+  countdown:'<path d="M6 3h12M6 21h12M7.5 3c0 5 4.5 5.5 4.5 9s-4.5 4-4.5 9M16.5 3c0 5-4.5 5.5-4.5 9s4.5 4 4.5 9"/>'
+};
+function icon(name, size){
+  size = size || 26;
+  return '<svg width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(ICONS[name]||"")+'</svg>';
+}
+
+/* ---------- tafqeet (Arabic number to words) ---------- */
+function tafqeet(n){
+  n = Math.floor(Math.abs(n));
+  if(n === 0) return "صفر";
+  var ones = ["","واحد","اثنان","ثلاثة","أربعة","خمسة","ستة","سبعة","ثمانية","تسعة","عشرة",
+              "أحد عشر","اثنا عشر","ثلاثة عشر","أربعة عشر","خمسة عشر","ستة عشر","سبعة عشر","ثمانية عشر","تسعة عشر"];
+  var tens = ["","","عشرون","ثلاثون","أربعون","خمسون","ستون","سبعون","ثمانون","تسعون"];
+  var hunds = ["","مائة","مائتان","ثلاثمائة","أربعمائة","خمسمائة","ستمائة","سبعمائة","ثمانمائة","تسعمائة"];
+  function under1000(x){
+    var parts = [], h = Math.floor(x/100), r = x % 100;
+    if(h) parts.push(hunds[h]);
+    if(r){
+      if(r < 20) parts.push(ones[r]);
+      else{
+        var o = r % 10, t = Math.floor(r/10);
+        parts.push(o ? ones[o] + " و" + tens[t] : tens[t]);
+      }
+    }
+    return parts.join(" و");
+  }
+  var scales = [
+    [1e9, "مليار", "ملياران", "مليارات"],
+    [1e6, "مليون", "مليونان", "ملايين"],
+    [1e3, "ألف", "ألفان", "آلاف"]
+  ];
+  var out = [];
+  scales.forEach(function(s){
+    var q = Math.floor(n / s[0]);
+    if(q){
+      if(q === 1) out.push(s[1]);
+      else if(q === 2) out.push(s[2]);
+      else if(q <= 10) out.push(under1000(q) + " " + s[3]);
+      else out.push(under1000(q) + " " + s[1]);
+      n = n % s[0];
+    }
+  });
+  if(n) out.push(under1000(n));
+  return out.join(" و");
+}
+
+/* ---------- tools ---------- */
+var CATS = ["الكل","فلوس وتجارة","رياضيات","صحة","حياة يومية","تعليم","نصوص وأدوات"];
+var TOOLS = [];
+
+TOOLS.push({
+  id:"loan", icon:"loan", cat:"فلوس وتجارة",
+  title:"حاسبة القرض والتقسيط",
+  desc:"اعرف القسط الشهري وإجمالي الفايدة قبل ما تاخد قرض أو تشتري بالتقسيط.",
+  keywords:"قرض تقسيط قسط بنك فايدة تمويل",
+  howto:"<p>دخّل مبلغ القرض ونسبة الفايدة السنوية ومدة السداد، وهتعرف:</p><ul><li>القسط الشهري الثابت</li><li>إجمالي اللي هتدفعه لحد آخر قسط</li><li>إجمالي الفايدة لوحدها</li></ul><p>الحساب على أساس فايدة متناقصة (نظام البنوك المعتاد). الأرقام تقديرية، لأن البنك ممكن يضيف رسوم إدارية وتأمين على الحياة.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("lnAmt","مبلغ القرض (جنيه)",100000)+
+      field("lnRate","الفايدة السنوية %",22,{step:"0.1"})+
+      field("lnYears","مدة السداد (سنين)",5,{step:"0.5"})+
+      field("lnDown","مقدم مدفوع (جنيه) — اختياري",0)+
+      '</div>'+resultBox("lnRes");
+    var res = $("#lnRes", el);
+    onInput(el, function(){
+      var P = Math.max(0, num($("#lnAmt",el).value) - num($("#lnDown",el).value));
+      var r = num($("#lnRate",el).value)/100/12;
+      var n = Math.round(num($("#lnYears",el).value)*12);
+      if(P<=0 || n<=0){ renderResult(res,"القسط الشهري","—",[],"دخّل مبلغ القرض ومدة السداد عشان نحسب."); return; }
+      var pmt = r>0 ? P*r/(1-Math.pow(1+r,-n)) : P/n;
+      var total = pmt*n, interest = total-P;
+      var pShare = total>0 ? (P/total*100) : 100;
+      renderResult(res,"القسط الشهري",fmt(pmt)+" جنيه",
+        [["عدد الأقساط",fmt(n,0)+" قسط"],["إجمالي المدفوع",fmt(total)+" جنيه"],
+         ["إجمالي الفايدة",fmt(interest)+" جنيه"],["المبلغ الممول",fmt(P)+" جنيه"]],
+        "", "القسط الشهري: "+fmt(pmt)+" جنيه — إجمالي المدفوع: "+fmt(total)+" جنيه — الفايدة: "+fmt(interest)+" جنيه");
+      res.insertAdjacentHTML("beforeend",
+        '<div class="bar"><i class="a" style="width:'+pShare+'%"></i><i class="b" style="width:'+(100-pShare)+'%"></i></div>'+
+        '<div class="legend"><span><i style="background:var(--brand)"></i>أصل القرض '+fmt(pShare,1)+'%</span>'+
+        '<span><i style="background:var(--accent)"></i>الفايدة '+fmt(100-pShare,1)+'%</span></div>'+
+        '<p class="note">تقديري بفايدة متناقصة، من غير رسوم إدارية أو تأمين. قارن بين أكتر من بنك قبل التوقيع.</p>');
+    });
+  }
+});
+
+TOOLS.push({
+  id:"zakat", icon:"zakat", cat:"فلوس وتجارة",
+  title:"حاسبة زكاة المال والذهب",
+  desc:"احسب زكاة فلوسك ودهبك (2.5%) واعرف وصلت للنصاب ولا لسه.",
+  keywords:"زكاة مال ذهب نصاب صدقة",
+  howto:"<p>الزكاة 2.5% من المال اللي عدى عليه سنة هجرية ووصل للنصاب، والنصاب ما يعادل 85 جرام دهب عيار 21.</p><ul><li>دخّل فلوسك (كاش + حسابات بنكية + بضاعة تجارية)</li><li>دخّل وزن الدهب اللي عندك وسعر الجرام النهاردة</li><li>اخصم الديون المستحقة عليك</li></ul><p>دي حاسبة إرشادية، والحالات الخاصة (دهب الزينة، الأسهم، العقارات) يُسأل عنها أهل العلم.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("zkCash","فلوس وبضاعة تجارية (جنيه)",0)+
+      field("zkGold","دهب عندك (جرام)",0)+
+      field("zkPrice","سعر جرام الدهب عيار 21 النهاردة (جنيه)", "", {ph:"مثال: 3500"})+
+      field("zkDebt","ديون عليك تخصمها (جنيه)",0)+
+      '</div>'+resultBox("zkRes");
+    var res = $("#zkRes", el);
+    onInput(el, function(){
+      var price = num($("#zkPrice",el).value);
+      var goldVal = num($("#zkGold",el).value)*price;
+      var total = num($("#zkCash",el).value) + goldVal - num($("#zkDebt",el).value);
+      if(total<=0){ renderResult(res,"قيمة الزكاة","—",[],"دخّل فلوسك أو دهبك عشان نحسب الزكاة."); return; }
+      var nisab = 85*price, zakat = total*0.025;
+      var cells = [["إجمالي المال الخاضع للزكاة",fmt(total)+" جنيه"]];
+      if(price>0) cells.push(["النصاب (85 جرام دهب)",fmt(nisab)+" جنيه"]);
+      if(goldVal>0) cells.push(["قيمة الدهب",fmt(goldVal)+" جنيه"]);
+      if(price>0 && total<nisab){
+        renderResult(res,"النتيجة","لسه موصلتش للنصاب",cells,
+          "مالك أقل من النصاب، فلا زكاة واجبة عليه حاليًا. لو عدى عليه سنة ووصل للنصاب تبقى الزكاة "+fmt(zakat)+" جنيه.",
+          "إجمالي المال: "+fmt(total)+" جنيه — أقل من النصاب ("+fmt(nisab)+" جنيه)");
+      }else{
+        renderResult(res,"قيمة الزكاة (2.5%)",fmt(zakat)+" جنيه",cells,
+          price>0 ? "مالك وصل للنصاب. الزكاة مستحقة لو عدى على المال سنة هجرية كاملة." :
+                    "دخّل سعر جرام الدهب النهاردة عشان نتأكد إن مالك وصل للنصاب.",
+          "قيمة الزكاة: "+fmt(zakat)+" جنيه من إجمالي "+fmt(total)+" جنيه");
+      }
+    });
+  }
+});
+
+TOOLS.push({
+  id:"discount", icon:"discount", cat:"فلوس وتجارة",
+  title:"حاسبة الخصم والضريبة",
+  desc:"السعر بعد الخصم، وقيمة التوفير، والسعر شامل ضريبة القيمة المضافة.",
+  keywords:"خصم تخفيض ضريبة قيمة مضافة سعر عرض",
+  howto:"<p>دخّل السعر الأصلي ونسبة الخصم، ولو عايز تضيف ضريبة قيمة مضافة (14% في مصر) سيبها زي ما هي أو غيّرها.</p><p>مفيدة وانت بتشتري في العروض عشان تعرف التوفير الحقيقي، ولأصحاب المحلات في تسعير المنتجات.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("dsPrice","السعر الأصلي (جنيه)",1000)+
+      field("dsOff","نسبة الخصم %",20,{step:"0.5"})+
+      field("dsVat","ضريبة القيمة المضافة %",14,{step:"0.5"})+
+      field("dsQty","الكمية",1)+
+      '</div>'+resultBox("dsRes");
+    var res = $("#dsRes", el);
+    onInput(el, function(){
+      var price = num($("#dsPrice",el).value), off = num($("#dsOff",el).value);
+      var vat = num($("#dsVat",el).value), qty = Math.max(1, num($("#dsQty",el).value)||1);
+      var after = price*(1-off/100), saved = price-after;
+      var withVat = after*(1+vat/100);
+      renderResult(res,"السعر بعد الخصم (للقطعة)",fmt(after)+" جنيه",
+        [["التوفير في القطعة",fmt(saved)+" جنيه"],
+         ["شامل الضريبة (للقطعة)",fmt(withVat)+" جنيه"],
+         ["الإجمالي بعد الخصم × "+fmt(qty,0),fmt(after*qty)+" جنيه"],
+         ["الإجمالي شامل الضريبة",fmt(withVat*qty)+" جنيه"]],
+        "", "السعر بعد الخصم: "+fmt(after)+" جنيه — التوفير: "+fmt(saved)+" جنيه — شامل الضريبة: "+fmt(withVat)+" جنيه");
+    });
+  }
+});
+
+TOOLS.push({
+  id:"profit", icon:"profit", cat:"فلوس وتجارة",
+  title:"حاسبة هامش الربح والتسعير",
+  desc:"لأصحاب المحلات والمتاجر: سعّر منتجك واعرف ربحك ونسبة هامشك.",
+  keywords:"ربح هامش تسعير متجر محل تكلفة بيع تجارة",
+  howto:"<p>وضعين: يا تدخّل التكلفة ونسبة الربح اللي عايزها ونطلعلك سعر البيع، يا تدخّل التكلفة وسعر البيع الحالي ونحسبلك الربح والهامش.</p><p>افتكر تضيف على التكلفة الشحن والتغليف وعمولة المنصة لو بتبيع أونلاين.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("pfCost","تكلفة المنتج (جنيه)",100)+
+      field("pfVal","نسبة الربح المطلوبة %",30,{step:"0.5"})+
+      field("pfQty","عدد القطع (اختياري)",1)+
+      '</div>'+resultBox("pfRes");
+    var res = $("#pfRes", el), mode = {value:"margin"};
+    var label = $("#pfVal", el).closest(".field").querySelector("label");
+    function calc(){
+      var cost = num($("#pfCost",el).value), v = num($("#pfVal",el).value);
+      var qty = Math.max(1, num($("#pfQty",el).value)||1);
+      if(cost<=0){ renderResult(res,"سعر البيع","—",[],"دخّل تكلفة المنتج."); return; }
+      var price, profit;
+      if(mode.value==="margin"){ price = cost*(1+v/100); profit = price-cost; }
+      else { price = v; profit = price-cost; }
+      var marginOnPrice = price>0 ? profit/price*100 : 0;
+      var markup = cost>0 ? profit/cost*100 : 0;
+      renderResult(res, mode.value==="margin" ? "سعر البيع المقترح" : "ربحك في القطعة",
+        fmt(mode.value==="margin" ? price : profit)+" جنيه",
+        [["الربح في القطعة",fmt(profit)+" جنيه"],
+         ["هامش الربح من سعر البيع",fmt(marginOnPrice,1)+"%"],
+         ["نسبة الزيادة على التكلفة",fmt(markup,1)+"%"],
+         ["إجمالي ربح "+fmt(qty,0)+" قطعة",fmt(profit*qty)+" جنيه"]],
+        profit<0 ? "خلي بالك: سعر البيع أقل من التكلفة، كده بتخسر." : "",
+        "سعر البيع: "+fmt(price)+" جنيه — الربح: "+fmt(profit)+" جنيه — الهامش: "+fmt(marginOnPrice,1)+"%");
+    }
+    toggles(el, "pfMode", [["margin","عايز نسبة ربح"],["price","عندي سعر بيع"]], "margin", function(v){
+      mode.value = v;
+      label.textContent = v==="margin" ? "نسبة الربح المطلوبة %" : "سعر البيع (جنيه)";
+      $("#pfVal",el).value = v==="margin" ? 30 : 130;
+      calc();
+    });
+    onInput(el, calc);
+  }
+});
+
+TOOLS.push({
+  id:"currency", icon:"currency", cat:"فلوس وتجارة",
+  title:"محول العملات",
+  desc:"حوّل بين أي عملتين بسعر الصرف اللي تدخّله من البنك أو الصرافة.",
+  keywords:"عملات دولار يورو ريال تحويل سعر صرف جنيه",
+  howto:"<p>أسعار الصرف بتتغير كل يوم، فدخّل السعر الحالي من البنك أو شركة الصرافة اللي هتتعامل معاها، وبعدين دخّل المبلغ وهتلاقي التحويل في الاتجاهين.</p><p>مثال: لو الدولار بـ 50 جنيه، دخّل سعر الصرف 50 والمبلغ بالدولار، هيطلعلك بالمصري والعكس.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("cuAmt","المبلغ",100)+
+      field("cuRate","سعر الصرف (1 من العملة الأولى = كام من التانية؟)", "", {ph:"مثال: 50", step:"0.0001"})+
+      '<div class="field"><label for="cuFrom">العملة الأولى</label><input id="cuFrom" type="text" value="دولار"></div>'+
+      '<div class="field"><label for="cuTo">العملة التانية</label><input id="cuTo" type="text" value="جنيه مصري"></div>'+
+      '</div>'+resultBox("cuRes");
+    var res = $("#cuRes", el);
+    onInput(el, function(){
+      var amt = num($("#cuAmt",el).value), rate = num($("#cuRate",el).value);
+      var from = $("#cuFrom",el).value || "العملة الأولى", to = $("#cuTo",el).value || "العملة التانية";
+      if(rate<=0){ renderResult(res,"النتيجة","—",[],"دخّل سعر الصرف الحالي عشان نحوّل. هتلاقيه في البنك أو شركة الصرافة."); return; }
+      renderResult(res, fmt(amt)+" "+from+" =", fmt(amt*rate)+" "+to,
+        [[fmt(amt)+" "+to+" =", fmt(amt/rate,4)+" "+from],
+         ["1 "+from, fmt(rate,4)+" "+to],
+         ["1 "+to, fmt(1/rate,6)+" "+from]],
+        "بسعر صرف "+fmt(rate,4)+" اللي دخلته. السعر الفعلي عند التنفيذ ممكن يختلف حسب البنك أو الصرافة.",
+        fmt(amt)+" "+from+" = "+fmt(amt*rate)+" "+to);
+    });
+  }
+});
+
+TOOLS.push({
+  id:"tafqeet", icon:"tafqeet", cat:"فلوس وتجارة",
+  title:"تفقيط الأرقام بالحروف",
+  desc:"حوّل أي رقم لمبلغ مكتوب بالحروف العربية للشيكات والعقود والإيصالات.",
+  keywords:"تفقيط ارقام حروف شيك عقد مبلغ كتابة",
+  howto:"<p>دخّل الرقم واسم العملة، وهتلاقي المبلغ مكتوب بالحروف جاهز للنسخ في الشيكات والعقود والإيصالات.</p><p>راجع الصياغة قبل الاعتماد الرسمي، لأن بعض الجهات ليها صيغة مفضلة (مثل «فقط … لا غير»).</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("tfNum","الرقم",12500)+
+      '<div class="field"><label for="tfCur">العملة</label><input id="tfCur" type="text" value="جنيه مصري"></div>'+
+      '</div>'+resultBox("tfRes");
+    var res = $("#tfRes", el);
+    onInput(el, function(){
+      var n = Math.floor(Math.abs(num($("#tfNum",el).value)));
+      var cur = $("#tfCur",el).value.trim();
+      var words = "فقط " + tafqeet(n) + (cur ? " " + cur : "") + " لا غير";
+      renderResult(res,"المبلغ بالحروف",words,
+        [["الرقم",fmt(n,0)]],
+        "", words);
+    });
+  }
+});
+
+TOOLS.push({
+  id:"percent", icon:"percent", cat:"رياضيات",
+  title:"حاسبة النسبة المئوية",
+  desc:"كام % من رقم؟ ورقم يمثل كام % من رقم تاني؟ ونسبة الزيادة والنقصان.",
+  keywords:"نسبة مئوية percent زيادة نقصان",
+  howto:"<p>تلات حسابات في مكان واحد:</p><ul><li><strong>نسبة من رقم:</strong> 15% من 2000 = كام؟</li><li><strong>رقم من رقم:</strong> 300 يمثل كام % من 2000؟</li><li><strong>التغير:</strong> السعر زاد من 200 لـ 250، الزيادة كام %؟</li></ul>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("pcA","النسبة %",15,{step:"0.1"})+
+      field("pcB","من الرقم",2000)+
+      '</div>'+resultBox("pcRes");
+    var res = $("#pcRes", el), mode = {value:"of"};
+    var la = $("#pcA",el).closest(".field").querySelector("label");
+    var lb = $("#pcB",el).closest(".field").querySelector("label");
+    function calc(){
+      var a = num($("#pcA",el).value), b = num($("#pcB",el).value);
+      if(mode.value==="of"){
+        renderResult(res, fmt(a,2)+"% من "+fmt(b)+" =", fmt(a/100*b),
+          [["الباقي بعد خصم النسبة",fmt(b-a/100*b)],["الرقم بعد إضافة النسبة",fmt(b+a/100*b)]],
+          "", fmt(a,2)+"% من "+fmt(b)+" = "+fmt(a/100*b));
+      }else if(mode.value==="is"){
+        var p = b!==0 ? a/b*100 : 0;
+        renderResult(res, fmt(a)+" يمثل من "+fmt(b), fmt(p,2)+"%",
+          [["الفرق بين الرقمين",fmt(b-a)]],
+          b===0 ? "الرقم التاني مينفعش يكون صفر." : "",
+          fmt(a)+" يمثل "+fmt(p,2)+"% من "+fmt(b));
+      }else{
+        var ch = a!==0 ? (b-a)/Math.abs(a)*100 : 0;
+        renderResult(res,"نسبة التغير", (ch>=0?"+":"")+fmt(ch,2)+"%",
+          [["الفرق",fmt(b-a)],["القيمة القديمة",fmt(a)],["القيمة الجديدة",fmt(b)]],
+          a===0 ? "القيمة القديمة مينفعش تكون صفر." : (ch>=0?"زيادة":"نقصان")+" بنسبة "+fmt(Math.abs(ch),2)+"%",
+          "التغير من "+fmt(a)+" إلى "+fmt(b)+" = "+fmt(ch,2)+"%");
+      }
+    }
+    toggles(el,"pcMode",[["of","نسبة من رقم"],["is","رقم يمثل كام %"],["change","نسبة الزيادة / النقصان"]],"of",function(v){
+      mode.value=v;
+      if(v==="of"){ la.textContent="النسبة %"; lb.textContent="من الرقم"; $("#pcA",el).value=15; $("#pcB",el).value=2000; }
+      if(v==="is"){ la.textContent="الرقم"; lb.textContent="من إجمالي"; $("#pcA",el).value=300; $("#pcB",el).value=2000; }
+      if(v==="change"){ la.textContent="القيمة القديمة"; lb.textContent="القيمة الجديدة"; $("#pcA",el).value=200; $("#pcB",el).value=250; }
+      calc();
+    });
+    onInput(el, calc);
+  }
+});
+
+TOOLS.push({
+  id:"age", icon:"age", cat:"حياة يومية",
+  title:"حاسبة العمر",
+  desc:"عمرك بالسنين والشهور والأيام، ويوم ميلادك كان يوم إيه، وفاضل كام على عيد ميلادك.",
+  keywords:"عمر سن تاريخ ميلاد عيد ميلاد كم عمري",
+  howto:"<p>دخّل تاريخ ميلادك وهتعرف عمرك بالظبط بالسنين والشهور والأيام، وإجمالي أيام وساعات عمرك، واليوم اللي اتولدت فيه، وفاضل كام يوم على عيد ميلادك الجاي.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("agBirth","تاريخ ميلادك","",{type:"date"})+
+      field("agAt","احسب العمر في تاريخ (اختياري)", "", {type:"date", hint:"سيبه فاضي لليوم"})+
+      '</div>'+resultBox("agRes");
+    var res = $("#agRes", el);
+    onInput(el, function(){
+      var bv = $("#agBirth",el).value;
+      if(!bv){ renderResult(res,"عمرك","—",[],"اختار تاريخ ميلادك."); return; }
+      var birth = new Date(bv+"T00:00:00");
+      var atV = $("#agAt",el).value;
+      var at = atV ? new Date(atV+"T00:00:00") : new Date();
+      at.setHours(0,0,0,0);
+      if(birth > at){ renderResult(res,"عمرك","—",[],"تاريخ الميلاد بعد تاريخ الحساب، راجع التواريخ."); return; }
+      var y = at.getFullYear()-birth.getFullYear();
+      var m = at.getMonth()-birth.getMonth();
+      var d = at.getDate()-birth.getDate();
+      if(d<0){ m--; var prev = new Date(at.getFullYear(), at.getMonth(), 0); d += prev.getDate(); }
+      if(m<0){ y--; m += 12; }
+      var totalDays = Math.floor((at-birth)/86400000);
+      var days = ["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
+      var next = new Date(at.getFullYear(), birth.getMonth(), birth.getDate());
+      if(next < at) next = new Date(at.getFullYear()+1, birth.getMonth(), birth.getDate());
+      var toNext = Math.round((next-at)/86400000);
+      renderResult(res,"عمرك",
+        fmt(y,0)+" سنة و"+fmt(m,0)+" شهر و"+fmt(d,0)+" يوم",
+        [["إجمالي الأيام",fmt(totalDays,0)+" يوم"],
+         ["إجمالي الساعات",fmt(totalDays*24,0)+" ساعة"],
+         ["اتولدت يوم",days[birth.getDay()]],
+         ["عيد ميلادك الجاي", toNext===0 ? "النهاردة 🎉" : "بعد "+fmt(toNext,0)+" يوم"]],
+        "", "عمري "+y+" سنة و"+m+" شهر و"+d+" يوم ("+fmt(totalDays,0)+" يوم)");
+    });
+  }
+});
+
+TOOLS.push({
+  id:"date-diff", icon:"date", cat:"حياة يومية",
+  title:"حاسبة الفرق بين تاريخين",
+  desc:"كام يوم بين تاريخين؟ أو تاريخ بعد عدد أيام معين من النهاردة.",
+  keywords:"فرق تاريخ ايام بين تاريخين موعد",
+  howto:"<p>اختار تاريخين وهتعرف الفرق بينهم بالأيام والأسابيع والشهور التقريبية. أو استخدم وضع «إضافة أيام» عشان تعرف تاريخ بعد عدد أيام من تاريخ معين — مفيد للمواعيد وفترات السماح.</p>",
+  render:function(el){
+    var today = new Date(); var iso = today.toISOString().slice(0,10);
+    el.innerHTML = '<div class="fields">'+
+      field("dtFrom","من تاريخ",iso,{type:"date"})+
+      field("dtTo","إلى تاريخ","",{type:"date"})+
+      field("dtAdd","أو: أضف عدد أيام",30)+
+      '</div>'+resultBox("dtRes");
+    var res = $("#dtRes", el);
+    onInput(el, function(){
+      var f = $("#dtFrom",el).value, t = $("#dtTo",el).value;
+      if(!f){ renderResult(res,"الفرق","—",[],"اختار تاريخ البداية."); return; }
+      var from = new Date(f+"T00:00:00");
+      var cells = [];
+      var add = num($("#dtAdd",el).value);
+      var target = new Date(from.getTime() + add*86400000);
+      var fmtDate = function(x){ return x.toLocaleDateString("ar-EG",{weekday:"long",year:"numeric",month:"long",day:"numeric"}); };
+      cells.push(["بعد "+fmt(add,0)+" يوم من تاريخ البداية", fmtDate(target)]);
+      if(t){
+        var to = new Date(t+"T00:00:00");
+        var diff = Math.round((to-from)/86400000);
+        renderResult(res,"الفرق بين التاريخين",fmt(Math.abs(diff),0)+" يوم",
+          [["بالأسابيع",fmt(Math.abs(diff)/7,1)+" أسبوع"],
+           ["بالشهور (تقريبي)",fmt(Math.abs(diff)/30.44,1)+" شهر"],
+           ["بالسنين (تقريبي)",fmt(Math.abs(diff)/365.25,2)+" سنة"]].concat(cells),
+          diff<0 ? "تاريخ النهاية قبل تاريخ البداية." : "",
+          "الفرق بين التاريخين: "+fmt(Math.abs(diff),0)+" يوم");
+      }else{
+        renderResult(res,"التاريخ الناتج",fmtDate(target),cells,
+          "اختار «إلى تاريخ» كمان لو عايز الفرق بين تاريخين.",
+          fmtDate(target));
+      }
+    });
+  }
+});
+
+TOOLS.push({
+  id:"bill", icon:"bill", cat:"حياة يومية",
+  title:"حاسبة قسمة الفاتورة والبقشيش",
+  desc:"اقسم فاتورة المطعم أو أي مبلغ على عدد الأفراد مع إضافة البقشيش.",
+  keywords:"فاتورة بقشيش قسمة مطعم تيبس",
+  howto:"<p>دخّل إجمالي الفاتورة وعدد الأفراد ونسبة البقشيش، وهتعرف كل واحد هيدفع كام بالظبط.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("blTotal","إجمالي الفاتورة (جنيه)",600)+
+      field("blPeople","عدد الأفراد",4)+
+      field("blTip","البقشيش %",10,{step:"1"})+
+      '</div>'+resultBox("blRes");
+    var res = $("#blRes", el);
+    onInput(el, function(){
+      var total = num($("#blTotal",el).value);
+      var people = Math.max(1, Math.round(num($("#blPeople",el).value)||1));
+      var tip = total*num($("#blTip",el).value)/100;
+      var grand = total+tip;
+      renderResult(res,"كل فرد يدفع",fmt(grand/people)+" جنيه",
+        [["الإجمالي بالبقشيش",fmt(grand)+" جنيه"],["قيمة البقشيش",fmt(tip)+" جنيه"],
+         ["نصيب الفرد من غير بقشيش",fmt(total/people)+" جنيه"]],
+        "", "كل فرد يدفع "+fmt(grand/people)+" جنيه (الإجمالي بالبقشيش "+fmt(grand)+" جنيه على "+people+" أفراد)");
+    });
+  }
+});
+
+TOOLS.push({
+  id:"bmi", icon:"bmi", cat:"صحة",
+  title:"حاسبة مؤشر كتلة الجسم BMI",
+  desc:"اعرف مؤشر كتلة جسمك وتصنيف وزنك والوزن الصحي المناسب لطولك.",
+  keywords:"bmi مؤشر كتلة جسم وزن طول سمنة نحافة",
+  howto:"<p>مؤشر كتلة الجسم = الوزن بالكيلو ÷ (الطول بالمتر)². التصنيف للبالغين: أقل من 18.5 نحافة، 18.5–24.9 طبيعي، 25–29.9 وزن زايد، 30 فأكثر سمنة.</p><p>المؤشر إرشادي ومبيفرقش بين العضلات والدهون، فالرياضيين ممكن يطلعوا فوق الطبيعي وهم بصحة كويسة.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("bmW","وزنك (كيلو)",75,{step:"0.1"})+
+      field("bmH","طولك (سم)",172)+
+      '</div>'+resultBox("bmRes");
+    var res = $("#bmRes", el);
+    onInput(el, function(){
+      var w = num($("#bmW",el).value), h = num($("#bmH",el).value)/100;
+      if(w<=0||h<=0){ renderResult(res,"مؤشر كتلة الجسم","—",[],"دخّل وزنك وطولك."); return; }
+      var bmi = w/(h*h);
+      var cat = bmi<18.5 ? "نحافة" : bmi<25 ? "وزن طبيعي ✓" : bmi<30 ? "وزن زايد" : bmi<35 ? "سمنة درجة أولى" : bmi<40 ? "سمنة درجة تانية" : "سمنة مفرطة";
+      var lo = 18.5*h*h, hi = 24.9*h*h;
+      renderResult(res,"مؤشر كتلة جسمك (BMI)",fmt(bmi,1)+" — "+cat,
+        [["الوزن الصحي لطولك",fmt(lo,1)+" – "+fmt(hi,1)+" كيلو"],
+         ["الفرق عن أقرب حد صحي", (w<lo? "محتاج تزيد "+fmt(lo-w,1)+" كيلو" : w>hi? "محتاج تنقص "+fmt(w-hi,1)+" كيلو" : "انت في النطاق الصحي ✓")]],
+        "إرشادي للبالغين. لو عندك حالة صحية خاصة، استشير طبيب أو أخصائي تغذية.",
+        "مؤشر كتلة الجسم: "+fmt(bmi,1)+" ("+cat+") — الوزن الصحي: "+fmt(lo,1)+"–"+fmt(hi,1)+" كيلو");
+      var pct = Math.min(100, Math.max(0,(bmi-14)/(42-14)*100));
+      res.insertAdjacentHTML("beforeend",
+        '<div class="bar" style="background:linear-gradient(to left,#4aa3df 0 16%,#2bb79b 16% 39%,#e8a13a 39% 57%,#d9534f 57% 100%);border:0;position:relative;overflow:visible">'+
+        '<i style="position:absolute;top:-4px;inset-inline-start:calc('+pct+'% - 3px);width:6px;height:22px;background:var(--ink);border-radius:3px"></i></div>'+
+        '<div class="legend"><span>نحافة</span><span>طبيعي</span><span>وزن زايد</span><span>سمنة</span></div>');
+    });
+  }
+});
+
+TOOLS.push({
+  id:"calories", icon:"calories", cat:"صحة",
+  title:"حاسبة السعرات الحرارية اليومية",
+  desc:"سعراتك اليومية للحفاظ على وزنك أو التخسيس أو الزيادة حسب نشاطك.",
+  keywords:"سعرات حرارية دايت تخسيس تغذية tdee bmr",
+  howto:"<p>بنحسب معدل الحرق الأساسي (BMR) بمعادلة Mifflin-St Jeor، وبعدين نضربه في معامل نشاطك اليومي عشان نطلع احتياجك الكلي (TDEE).</p><ul><li>للتخسيس: انقص حوالي 500 سعرة من احتياجك</li><li>لزيادة الوزن/العضلات: زوّد 300–500 سعرة</li></ul><p>أرقام تقديرية للبداية، وتتظبط حسب استجابة جسمك.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("clAge","العمر (سنة)",28)+
+      field("clW","الوزن (كيلو)",75,{step:"0.1"})+
+      field("clH","الطول (سم)",172)+
+      '<div class="field"><label for="clAct">نشاطك اليومي</label><select id="clAct">'+
+        '<option value="1.2">قليل الحركة (شغل مكتبي)</option>'+
+        '<option value="1.375">نشاط خفيف (رياضة 1–3 أيام/أسبوع)</option>'+
+        '<option value="1.55" selected>نشاط متوسط (رياضة 3–5 أيام/أسبوع)</option>'+
+        '<option value="1.725">نشاط عالي (رياضة 6–7 أيام/أسبوع)</option>'+
+        '<option value="1.9">نشاط شديد (شغل بدني + رياضة)</option>'+
+      '</select></div></div>'+resultBox("clRes");
+    var res = $("#clRes", el), sex = {value:"m"};
+    function calc(){
+      var age=num($("#clAge",el).value), w=num($("#clW",el).value), h=num($("#clH",el).value);
+      var act=parseFloat($("#clAct",el).value);
+      if(age<=0||w<=0||h<=0){ renderResult(res,"سعراتك اليومية","—",[],"دخّل عمرك ووزنك وطولك."); return; }
+      var bmr = 10*w + 6.25*h - 5*age + (sex.value==="m" ? 5 : -161);
+      var tdee = bmr*act;
+      renderResult(res,"سعرات الحفاظ على الوزن",fmt(tdee,0)+" سعرة / يوم",
+        [["للتخسيس (نقص ~0.5 كيلو/أسبوع)",fmt(tdee-500,0)+" سعرة"],
+         ["لزيادة الوزن",fmt(tdee+400,0)+" سعرة"],
+         ["معدل الحرق الأساسي BMR",fmt(bmr,0)+" سعرة"],
+         ["بروتين مقترح",fmt(w*1.8,0)+" جرام / يوم"]],
+        "تقديري. متقلش عن 1200 سعرة (سيدات) أو 1500 (رجالة) من غير إشراف طبي.",
+        "سعرات الحفاظ: "+fmt(tdee,0)+" — للتخسيس: "+fmt(tdee-500,0)+" — للزيادة: "+fmt(tdee+400,0));
+    }
+    toggles(el,"clSex",[["m","رجل"],["f","سيدة"]],"m",function(v){ sex.value=v; calc(); });
+    onInput(el, calc);
+  }
+});
+
+var UNIT_SETS = {
+  length:{label:"طول", base:"متر", units:[["مم",0.001],["سم",0.01],["متر",1],["كم",1000],["بوصة (إنش)",0.0254],["قدم",0.3048],["ياردة",0.9144],["ميل",1609.344]]},
+  weight:{label:"وزن", base:"كيلو", units:[["جرام",0.001],["كيلو",1],["طن",1000],["رطل (باوند)",0.453592],["أوقية",0.0283495]]},
+  area:{label:"مساحة", base:"متر مربع", units:[["سم²",0.0001],["متر مربع",1],["فدان",4200],["هكتار",10000],["كم²",1000000],["قدم مربع",0.092903]]},
+  volume:{label:"حجم وسوائل", base:"لتر", units:[["مللي لتر",0.001],["لتر",1],["متر مكعب",1000],["جالون أمريكي",3.78541],["كوب",0.236588]]},
+  temp:{label:"حرارة", base:"درجة مئوية", units:[["درجة مئوية",1],["فهرنهايت",1],["كلفن",1]]},
+  speed:{label:"سرعة", base:"كم/ساعة", units:[["متر/ثانية",3.6],["كم/ساعة",1],["ميل/ساعة",1.60934],["عقدة",1.852]]},
+  data:{label:"بيانات", base:"ميجابايت", units:[["كيلوبايت",0.001],["ميجابايت",1],["جيجابايت",1000],["تيرابايت",1000000]]}
+};
+TOOLS.push({
+  id:"units", icon:"units", cat:"رياضيات",
+  title:"محول الوحدات",
+  desc:"حوّل بين الطول والوزن والمساحة والحرارة والسرعة والبيانات فورًا.",
+  keywords:"تحويل وحدات طول وزن مساحة فدان حرارة فهرنهايت",
+  howto:"<p>اختار نوع الوحدة، ودخّل القيمة والوحدة اللي بتحوّل منها، وهتلاقي النتيجة بكل الوحدات التانية مرة واحدة — بما فيها الفدان والبوصة والرطل والفهرنهايت.</p>",
+  render:function(el){
+    var catOpts = Object.keys(UNIT_SETS).map(function(k){
+      return '<option value="'+k+'">'+UNIT_SETS[k].label+'</option>';
+    }).join("");
+    el.innerHTML = '<div class="fields">'+
+      '<div class="field"><label for="unCat">نوع الوحدة</label><select id="unCat">'+catOpts+'</select></div>'+
+      field("unVal","القيمة",1,{step:"any"})+
+      '<div class="field full"><label for="unFrom">من وحدة</label><select id="unFrom"></select></div>'+
+      '</div>'+resultBox("unRes");
+    var res = $("#unRes", el);
+    function fillFrom(){
+      var set = UNIT_SETS[$("#unCat",el).value];
+      $("#unFrom",el).innerHTML = set.units.map(function(u,i){
+        return '<option value="'+i+'">'+u[0]+'</option>';
+      }).join("");
+      var def = set.units.findIndex(function(u){ return u[0]===set.base; });
+      $("#unFrom",el).value = def>=0 ? def : 0;
+    }
+    function calc(){
+      var key = $("#unCat",el).value, set = UNIT_SETS[key];
+      var v = num($("#unVal",el).value), from = set.units[parseInt($("#unFrom",el).value,10)||0];
+      var cells, big, copyLines = [];
+      if(key==="temp"){
+        var c = from[0]==="درجة مئوية" ? v : from[0]==="فهرنهايت" ? (v-32)*5/9 : v-273.15;
+        var vals = [["درجة مئوية",c],["فهرنهايت",c*9/5+32],["كلفن",c+273.15]];
+        cells = vals.filter(function(x){ return x[0]!==from[0]; })
+          .map(function(x){ copyLines.push(x[0]+": "+fmt(x[1],2)); return [x[0],fmt(x[1],2)]; });
+        big = fmt(v,2)+" "+from[0];
+      }else{
+        var baseVal = v*from[1];
+        cells = set.units.filter(function(u){ return u[0]!==from[0]; }).map(function(u){
+          var out = baseVal/u[1];
+          copyLines.push(u[0]+": "+fmt(out, Math.abs(out)<1?6:4));
+          return [u[0], fmt(out, Math.abs(out)<1?6:4)];
+        });
+        big = fmt(v,4)+" "+from[0];
+      }
+      renderResult(res,"التحويل من",big,cells,"",big+" = "+copyLines.join(" | "));
+    }
+    $("#unCat",el).addEventListener("change", function(){ fillFrom(); calc(); });
+    fillFrom();
+    onInput(el, calc);
+  }
+});
+
+TOOLS.push({
+  id:"words", icon:"words", cat:"نصوص وأدوات",
+  title:"عداد الكلمات والحروف",
+  desc:"عدّ كلمات وحروف وجمل أي نص، واحسب وقت قراءته، ونضّف المسافات الزيادة.",
+  keywords:"عداد كلمات حروف نص كتابة مقال",
+  howto:"<p>الصق أي نص وهتعرف عدد الكلمات والحروف (بمسافات ومن غير) والجمل والفقرات ووقت القراءة التقريبي. مفيد للكُتّاب والطلبة وأي حد بيكتب محتوى بحد أقصى للكلمات.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields"><div class="field full">'+
+      '<label for="wdText">النص</label>'+
+      '<textarea id="wdText" placeholder="الصق النص هنا…"></textarea></div></div>'+
+      '<div class="btn-row">'+
+        '<button class="btn ghost" type="button" id="wdClean">تنضيف المسافات الزيادة</button>'+
+        '<button class="btn ghost" type="button" id="wdClear">مسح النص</button>'+
+      '</div>'+resultBox("wdRes");
+    var res = $("#wdRes", el), ta = $("#wdText", el);
+    function calc(){
+      var t = ta.value;
+      var words = (t.trim().match(/\S+/g) || []).length;
+      var chars = t.length;
+      var noSpaces = t.replace(/\s/g,"").length;
+      var sentences = (t.match(/[.!؟?。]+/g) || []).length;
+      var lines = t ? t.split(/\n/).filter(function(l){ return l.trim(); }).length : 0;
+      var readMin = words/180;
+      renderResult(res,"عدد الكلمات",fmt(words,0)+" كلمة",
+        [["الحروف (بمسافات)",fmt(chars,0)],
+         ["الحروف (من غير مسافات)",fmt(noSpaces,0)],
+         ["الجمل",fmt(sentences,0)],
+         ["الفقرات / الأسطر",fmt(lines,0)],
+         ["وقت القراءة", readMin<1 ? "أقل من دقيقة" : fmt(readMin,1)+" دقيقة"],
+         ["متوسط طول الكلمة", words? fmt(noSpaces/words,1)+" حرف" : "—"]],
+        "", words+" كلمة — "+chars+" حرف");
+    }
+    $("#wdClean",el).addEventListener("click",function(){
+      ta.value = ta.value.replace(/[ \t]+/g," ").replace(/\n{3,}/g,"\n\n").trim();
+      calc(); toast("اتنضف النص ✓");
+    });
+    $("#wdClear",el).addEventListener("click",function(){ ta.value=""; calc(); ta.focus(); });
+    onInput(el, calc);
+  }
+});
+
+TOOLS.push({
+  id:"password", icon:"password", cat:"نصوص وأدوات",
+  title:"مولد كلمات سر قوية",
+  desc:"ولّد كلمة سر عشوائية قوية بطول وأنواع حروف تختارها، من غير ما تتبعت لأي مكان.",
+  keywords:"كلمة سر باسورد password قوية امان",
+  howto:"<p>كلمة السر بتتولد عشوائيًا داخل متصفحك باستخدام مولّد أرقام آمن، ومش بتتبعت ولا بتتخزن في أي مكان. اختار طول 16 حرف أو أكتر لحساباتك المهمة، ومتستخدمش نفس كلمة السر في أكتر من موقع.</p>",
+  render:function(el){
+    el.innerHTML =
+      '<div class="field"><label for="pwLen">طول كلمة السر: <span id="pwLenVal">16</span> حرف</label>'+
+      '<input id="pwLen" type="range" min="6" max="40" value="16"></div>'+
+      '<div id="pwToggles"></div>'+
+      '<div class="btn-row"><button class="btn" type="button" id="pwGen">ولّد كلمة سر جديدة</button></div>'+
+      resultBox("pwRes");
+    var res = $("#pwRes", el);
+    var opts = {lower:true, upper:true, digits:true, symbols:true};
+    var wrap = $("#pwToggles", el);
+    [["lower","حروف صغيرة a-z"],["upper","حروف كبيرة A-Z"],["digits","أرقام 0-9"],["symbols","رموز !@#$"]].forEach(function(o){
+      var b = document.createElement("button"); b.type="button"; b.className="toggle";
+      b.textContent = o[1]; b.setAttribute("aria-pressed","true");
+      b.addEventListener("click", function(){
+        opts[o[0]] = !opts[o[0]];
+        b.setAttribute("aria-pressed", opts[o[0]] ? "true" : "false");
+        gen();
+      });
+      wrap.appendChild(b);
+    });
+    wrap.className = "toggle-row"; wrap.style.marginTop = "10px";
+    function gen(){
+      var len = parseInt($("#pwLen",el).value,10);
+      $("#pwLenVal",el).textContent = len;
+      var pool = "";
+      if(opts.lower) pool += "abcdefghijkmnpqrstuvwxyz";
+      if(opts.upper) pool += "ABCDEFGHJKLMNPQRSTUVWXYZ";
+      if(opts.digits) pool += "23456789";
+      if(opts.symbols) pool += "!@#$%^&*()-_=+[]{}?";
+      if(!pool){ renderResult(res,"كلمة السر","—",[],"فعّل نوع حروف واحد على الأقل."); return; }
+      var arr = new Uint32Array(len);
+      (window.crypto || window.msCrypto).getRandomValues(arr);
+      var pw = "";
+      for(var i=0;i<len;i++) pw += pool[arr[i] % pool.length];
+      var bits = Math.round(len * Math.log2(pool.length));
+      var strength = bits<45 ? "ضعيفة" : bits<70 ? "متوسطة" : bits<100 ? "قوية" : "قوية جدًا";
+      res.innerHTML = '<div class="big-label">كلمة السر ('+strength+' — '+bits+' بت)</div>'+
+        '<div class="pass-out">'+pw.replace(/</g,"&lt;")+'</div>'+
+        '<button class="copy-btn" type="button">نسخ كلمة السر</button>'+
+        '<p class="note">احفظها في مدير كلمات سر، ومتشاركهاش مع أي حد.</p>';
+      $(".copy-btn",res).addEventListener("click",function(){ copyText(pw); });
+    }
+    $("#pwGen",el).addEventListener("click",gen);
+    $("#pwLen",el).addEventListener("input",gen);
+    gen();
+  }
+});
+
+TOOLS.push({
+  id:"qr", icon:"qr", cat:"نصوص وأدوات",
+  title:"مولد رمز QR",
+  desc:"اعمل QR لأي رابط أو نص أو رقم واتساب، ونزّله صورة جاهزة للطباعة.",
+  keywords:"qr كيو ار باركود منيو رابط واتساب",
+  howto:"<p>حط أي رابط (موقع، منيو، صفحة سوشيال) أو نص، وهيتولد رمز QR تقدر تنزّله صورة وتطبعه. مفيد للمحلات والمطاعم: حط رابط المنيو أو رقم الواتساب على الترابيزات والواجهة.</p><p>لرابط واتساب مباشر اكتبه بالشكل: https://wa.me/2010xxxxxxxx</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields"><div class="field full">'+
+      '<label for="qrText">الرابط أو النص</label>'+
+      '<input id="qrText" type="text" value="https://wa.me/201000000000" placeholder="https://example.com"></div></div>'+
+      '<div class="btn-row">'+
+        '<button class="btn" type="button" id="qrGen">اعمل الـ QR</button>'+
+        '<button class="btn ghost" type="button" id="qrDl">تنزيل الصورة</button>'+
+      '</div><div id="qrBox" aria-live="polite"></div>';
+    var box = $("#qrBox", el);
+    function gen(){
+      var text = $("#qrText",el).value.trim();
+      box.innerHTML = "";
+      if(!text){ box.textContent = "اكتب رابط أو نص الأول."; return; }
+      if(typeof QRCode === "undefined"){
+        box.textContent = "مكتبة الـ QR لسه بتحمّل، استنى ثانية وجرّب تاني.";
+        return;
+      }
+      new QRCode(box, {text:text, width:240, height:240, correctLevel:QRCode.CorrectLevel.M});
+    }
+    $("#qrGen",el).addEventListener("click",gen);
+    $("#qrText",el).addEventListener("input",gen);
+    $("#qrDl",el).addEventListener("click",function(){
+      var canvas = $("canvas", box), img = $("img", box);
+      var url = canvas ? canvas.toDataURL("image/png") : (img ? img.src : null);
+      if(!url){ toast("اعمل الـ QR الأول"); return; }
+      var a = document.createElement("a"); a.href = url; a.download = "qr-code.png";
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      toast("اتنزلت الصورة ✓");
+    });
+    gen();
+  }
+});
+
+TOOLS.push({
+  id:"gold", icon:"gold", cat:"فلوس وتجارة",
+  title:"حاسبة سعر الذهب والمصنعية",
+  desc:"احسب سعر قطعة الذهب بالمصنعية، وقيمتها لو بعتها، لأي عيار ووزن.",
+  keywords:"ذهب دهب سعر جرام مصنعية عيار 21 18 24 سبيكة جنيه ذهب",
+  howto:"<p>دخّل سعر جرام عيار 21 النهاردة من المحل، ووزن القطعة وعيارها والمصنعية على الجرام، وهتعرف سعر الشراء كامل وقيمة الدهب لوحده (وهي تقريبًا اللي هتاخده لو بعت).</p><ul><li>المصنعية بتختلف من محل للتاني، فاسأل عنها وقارن.</li><li>السبايك والجنيهات مصنعيتها أقل من المشغولات، فأنسب للادخار.</li><li>اتأكد الوزن والعيار مكتوبين في فاتورة مختومة.</li></ul>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("gdPrice","سعر جرام عيار 21 النهاردة (جنيه)","",{ph:"مثال: 3500"})+
+      field("gdWeight","وزن القطعة (جرام)",10,{step:"0.01"})+
+      '<div class="field"><label for="gdKarat">العيار</label><select id="gdKarat">'+
+        '<option value="24">عيار 24</option><option value="22">عيار 22</option>'+
+        '<option value="21" selected>عيار 21</option><option value="18">عيار 18</option>'+
+        '<option value="14">عيار 14</option></select></div>'+
+      field("gdMaking","المصنعية على الجرام (جنيه)",150)+
+      '</div>'+resultBox("gdRes");
+    var res = $("#gdRes", el);
+    onInput(el, function(){
+      var p21 = num($("#gdPrice",el).value), w = num($("#gdWeight",el).value);
+      var karat = parseFloat($("#gdKarat",el).value), making = num($("#gdMaking",el).value);
+      if(p21<=0 || w<=0){ renderResult(res,"سعر الشراء","—",[],"دخّل سعر جرام عيار 21 النهاردة ووزن القطعة."); return; }
+      var gram = p21*karat/21;
+      var goldVal = gram*w, makingTotal = making*w, total = goldVal+makingTotal;
+      renderResult(res,"سعر الشراء بالمصنعية",fmt(total)+" جنيه",
+        [["سعر جرام عيار "+karat,fmt(gram)+" جنيه"],
+         ["قيمة الذهب بدون مصنعية",fmt(goldVal)+" جنيه"],
+         ["إجمالي المصنعية",fmt(makingTotal)+" جنيه"],
+         ["لو بعتها (تقريبي)",fmt(goldVal)+" جنيه"]],
+        "عند البيع المحل بيحسب قيمة الذهب بس غالبًا، والمصنعية مش بتترد. السعر الفعلي حسب سعر الجرام لحظة التعامل.",
+        "سعر الشراء: "+fmt(total)+" جنيه — قيمة الذهب: "+fmt(goldVal)+" جنيه — المصنعية: "+fmt(makingTotal)+" جنيه");
+    });
+  }
+});
+
+TOOLS.push({
+  id:"savings", icon:"savings", cat:"فلوس وتجارة",
+  title:"حاسبة الادخار والفائدة المركبة",
+  desc:"لو ادخرت مبلغ ثابت كل شهر بعائد معين، هتوصل لكام بعد كام سنة؟",
+  keywords:"ادخار فائدة مركبة شهادات بنكية وديعة عائد استثمار توفير",
+  howto:"<p>دخّل المبلغ اللي هتبدأ بيه، والإيداع الشهري، والعائد السنوي المتوقع، وعدد السنين. في وضع الفائدة المركبة العائد بيتراكم ويكسب عائد، وده اللي بيحصل لو بتعيد استثمار العائد. في وضع العائد البسيط (زي شهادة بعائد دوري بتسحبه) الفايدة بتتحسب من غير تراكم.</p><p>أرقام تقديرية قبل الضرائب والرسوم، والعائد الفعلي حسب شروط البنك أو جهة الاستثمار.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("svInit","مبلغ البداية (جنيه)",10000)+
+      field("svMonthly","إيداع شهري (جنيه)",1000)+
+      field("svRate","العائد السنوي %",20,{step:"0.1"})+
+      field("svYears","المدة (سنين)",5,{step:"0.5"})+
+      '</div>'+resultBox("svRes");
+    var res = $("#svRes", el), mode = {value:"compound"};
+    function calc(){
+      var init = num($("#svInit",el).value), mo = num($("#svMonthly",el).value);
+      var r = num($("#svRate",el).value)/100, months = Math.round(num($("#svYears",el).value)*12);
+      if(months<=0 || (init<=0 && mo<=0)){ renderResult(res,"المبلغ النهائي","—",[],"دخّل مبلغ البداية أو الإيداع الشهري والمدة."); return; }
+      var deposits = init + mo*months, final, interest;
+      if(mode.value==="compound"){
+        var mr = r/12;
+        final = mr>0 ? init*Math.pow(1+mr,months) + mo*((Math.pow(1+mr,months)-1)/mr)
+                     : deposits;
+      }else{
+        interest = init*r*(months/12) + mo*(r/12)*(months*(months-1)/2);
+        final = deposits + interest;
+      }
+      interest = final - deposits;
+      var dShare = final>0 ? deposits/final*100 : 100;
+      renderResult(res,"المبلغ النهائي بعد "+fmt(months/12,1)+" سنة",fmt(final)+" جنيه",
+        [["إجمالي إيداعاتك",fmt(deposits)+" جنيه"],
+         ["إجمالي العائد",fmt(interest)+" جنيه"],
+         ["العائد كنسبة من إيداعاتك", deposits>0? fmt(interest/deposits*100,1)+"%" : "—"]],
+        "", "المبلغ النهائي: "+fmt(final)+" جنيه — إيداعات: "+fmt(deposits)+" جنيه — عائد: "+fmt(interest)+" جنيه");
+      res.insertAdjacentHTML("beforeend",
+        '<div class="bar"><i class="a" style="width:'+dShare+'%"></i><i class="b" style="width:'+(100-dShare)+'%"></i></div>'+
+        '<div class="legend"><span><i style="background:var(--brand)"></i>إيداعاتك '+fmt(dShare,1)+'%</span>'+
+        '<span><i style="background:var(--accent)"></i>العائد '+fmt(100-dShare,1)+'%</span></div>'+
+        '<p class="note">تقديري قبل الضرائب والرسوم، ومش بيخصم أثر التضخم على القوة الشرائية.</p>');
+    }
+    toggles(el,"svMode",[["compound","فائدة مركبة (إعادة استثمار)"],["simple","عائد بسيط (بتسحبه)"]],"compound",function(v){
+      mode.value = v; calc();
+    });
+    onInput(el, calc);
+  }
+});
+
+TOOLS.push({
+  id:"salary", icon:"salary", cat:"فلوس وتجارة",
+  title:"حاسبة الراتب الصافي بعد الخصومات",
+  desc:"مرتبك الإجمالي هيبقى كام صافي بعد التأمينات والضرائب والخصومات؟",
+  keywords:"راتب مرتب صافي تأمينات ضرائب خصومات اجر",
+  howto:"<p>دخّل راتبك الشهري الإجمالي، ونسبة التأمينات والضرائب والخصومات اللي بتتخصم منك، وأي بدلات أو إضافات ثابتة، وهتعرف صافي اللي بيوصلك كل شهر وسنة.</p><p>النسب الافتراضية قابلة للتعديل لأنها بتختلف حسب جهة العمل وسقف أجر التأمين وشرائح الضريبة وحالتك، فراجع مفردات مرتبك وحط النسب الفعلية.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("slGross","الراتب الشهري الإجمالي (جنيه)",15000)+
+      field("slIns","التأمينات %",11,{step:"0.1",hint:"عدّلها حسب مفرداتك"})+
+      field("slTax","ضرائب وخصومات نسبية %",5,{step:"0.1"})+
+      field("slFixed","خصومات ثابتة (جنيه)",0)+
+      field("slAdd","بدلات وإضافات ثابتة (جنيه)",0)+
+      '</div>'+resultBox("slRes");
+    var res = $("#slRes", el);
+    onInput(el, function(){
+      var gross = num($("#slGross",el).value);
+      if(gross<=0){ renderResult(res,"الراتب الصافي","—",[],"دخّل راتبك الإجمالي."); return; }
+      var ins = gross*num($("#slIns",el).value)/100;
+      var tax = gross*num($("#slTax",el).value)/100;
+      var fixed = num($("#slFixed",el).value), add = num($("#slAdd",el).value);
+      var net = gross - ins - tax - fixed + add;
+      renderResult(res,"راتبك الصافي الشهري",fmt(net)+" جنيه",
+        [["التأمينات",fmt(ins)+" جنيه"],["الضرائب والخصومات النسبية",fmt(tax)+" جنيه"],
+         ["إجمالي الخصومات",fmt(ins+tax+fixed)+" جنيه"],
+         ["الصافي السنوي (12 شهر)",fmt(net*12)+" جنيه"]],
+        "تقديري بالنسب اللي دخلتها. الصافي الفعلي حسب مفردات المرتب وسقف التأمين وشرائح الضريبة عند جهة عملك.",
+        "الراتب الصافي: "+fmt(net)+" جنيه من إجمالي "+fmt(gross)+" جنيه");
+    });
+  }
+});
+
+TOOLS.push({
+  id:"hijri", icon:"hijri", cat:"حياة يومية",
+  title:"محول التاريخ الهجري والميلادي",
+  desc:"حوّل أي تاريخ ميلادي لهجري والعكس، واعرف تاريخ النهاردة بالهجري.",
+  keywords:"هجري ميلادي تحويل تاريخ تقويم ام القرى رمضان",
+  howto:"<p>اختار اتجاه التحويل ودخّل التاريخ، وهتلاقي المقابل له فورًا مع اسم اليوم. الحساب على تقويم أم القرى المستخدم رسميًا في السعودية، وقد يختلف يومًا واحدًا عن رؤية الهلال في بعض الدول في بداية الشهور.</p>",
+  render:function(el){
+    var today = new Date(); var iso = today.toISOString().slice(0,10);
+    el.innerHTML =
+      '<div id="hjGreg" class="fields">'+
+        field("hjDate","التاريخ الميلادي",iso,{type:"date"})+
+      '</div>'+
+      '<div id="hjHijri" class="fields" style="display:none">'+
+        field("hjDay","اليوم الهجري",1,{min:1})+
+        field("hjMonth","الشهر الهجري (1–12)",1,{min:1})+
+        field("hjYear","السنة الهجرية",1447)+
+      '</div>'+resultBox("hjRes");
+    var res = $("#hjRes", el), mode = {value:"g2h"};
+    var MONTHS = ["محرم","صفر","ربيع الأول","ربيع الآخر","جمادى الأولى","جمادى الآخرة",
+                  "رجب","شعبان","رمضان","شوال","ذو القعدة","ذو الحجة"];
+    var DAYS = ["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
+    function hijriParts(date){
+      try{
+        var parts = new Intl.DateTimeFormat("en-u-ca-islamic-umalqura",
+          {day:"numeric",month:"numeric",year:"numeric"}).formatToParts(date);
+        var o = {};
+        parts.forEach(function(p){ o[p.type] = parseInt(p.value,10); });
+        return o;
+      }catch(e){ return null; }
+    }
+    function calc(){
+      if(mode.value==="g2h"){
+        var v = $("#hjDate",el).value;
+        if(!v){ renderResult(res,"التاريخ الهجري","—",[],"اختار التاريخ الميلادي."); return; }
+        var d = new Date(v+"T12:00:00"), h = hijriParts(d);
+        if(!h || !h.year){ renderResult(res,"التاريخ الهجري","—",[],"المتصفح ده مش بيدعم التقويم الهجري."); return; }
+        var txt = h.day+" "+MONTHS[h.month-1]+" "+h.year+" هـ";
+        renderResult(res,"التاريخ الهجري المقابل",txt,
+          [["اليوم",DAYS[d.getDay()]],
+           ["الميلادي",d.toLocaleDateString("ar-EG",{day:"numeric",month:"long",year:"numeric"})]],
+          "بتقويم أم القرى، وقد يختلف يومًا عن رؤية الهلال المحلية.",
+          txt+" — "+DAYS[d.getDay()]);
+      }else{
+        var hd = Math.round(num($("#hjDay",el).value));
+        var hm = Math.round(num($("#hjMonth",el).value));
+        var hy = Math.round(num($("#hjYear",el).value));
+        if(hd<1||hd>30||hm<1||hm>12||hy<1){
+          renderResult(res,"التاريخ الميلادي","—",[],"دخّل يوم هجري من 1 لـ 30 وشهر من 1 لـ 12 وسنة صحيحة."); return;
+        }
+        var approxYear = Math.floor(hy*0.970224 + 621.577);
+        var start = new Date(approxYear,0,1,12,0,0);
+        var found = null;
+        for(var i=-60;i<500;i++){
+          var cand = new Date(start.getTime()+i*86400000);
+          var p = hijriParts(cand);
+          if(p && p.day===hd && p.month===hm && p.year===hy){ found = cand; break; }
+        }
+        if(!found){
+          renderResult(res,"التاريخ الميلادي","—",[],
+            "التاريخ ده مش موجود في التقويم (ممكن الشهر ده 29 يوم بس). راجع اليوم والشهر."); return;
+        }
+        var gtxt = found.toLocaleDateString("ar-EG",{day:"numeric",month:"long",year:"numeric"});
+        renderResult(res,"التاريخ الميلادي المقابل",gtxt,
+          [["اليوم",DAYS[found.getDay()]],
+           ["الهجري",hd+" "+MONTHS[hm-1]+" "+hy+" هـ"]],
+          "بتقويم أم القرى، وقد يختلف يومًا عن رؤية الهلال المحلية.",
+          hd+" "+MONTHS[hm-1]+" "+hy+" هـ = "+gtxt+" — "+DAYS[found.getDay()]);
+      }
+    }
+    toggles(el,"hjMode",[["g2h","ميلادي ← هجري"],["h2g","هجري ← ميلادي"]],"g2h",function(v){
+      mode.value = v;
+      $("#hjGreg",el).style.display = v==="g2h" ? "" : "none";
+      $("#hjHijri",el).style.display = v==="h2g" ? "" : "none";
+      if(v==="h2g"){
+        var h = hijriParts(new Date());
+        if(h && h.year){ $("#hjDay",el).value=h.day; $("#hjMonth",el).value=h.month; $("#hjYear",el).value=h.year; }
+      }
+      calc();
+    });
+    onInput(el, calc);
+  }
+});
+
+TOOLS.push({
+  id:"pregnancy", icon:"pregnancy", cat:"صحة",
+  title:"حاسبة الحمل وموعد الولادة",
+  desc:"اعرفي أسبوع الحمل الحالي وموعد الولادة المتوقع من تاريخ آخر دورة.",
+  keywords:"حمل ولادة موعد اسابيع الحمل حاسبة حمل جنين",
+  howto:"<p>الحساب الشائع بيبدأ من أول يوم في آخر دورة شهرية، وموعد الولادة المتوقع بعد 280 يوم (40 أسبوع) مع تعديل بسيط حسب طول دورتك لو مش 28 يوم.</p><p>الموعد تقديري، وحوالي 5% بس من الولادات بتحصل في اليوم المحسوب بالظبط. حساب الطبيب بالسونار في أول الحمل أدق، فاعتبري دي مرجع للمتابعة مش بديل عن متابعة الحمل.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("pgLmp","أول يوم في آخر دورة شهرية","",{type:"date"})+
+      field("pgCycle","طول الدورة المعتاد (يوم)",28,{hint:"غالبًا 28"})+
+      '</div>'+resultBox("pgRes");
+    var res = $("#pgRes", el);
+    onInput(el, function(){
+      var v = $("#pgLmp",el).value;
+      if(!v){ renderResult(res,"موعد الولادة المتوقع","—",[],"اختاري تاريخ أول يوم في آخر دورة."); return; }
+      var lmp = new Date(v+"T00:00:00");
+      var cycle = num($("#pgCycle",el).value) || 28;
+      var adjust = cycle - 28;
+      var today = new Date(); today.setHours(0,0,0,0);
+      var days = Math.floor((today-lmp)/86400000) - adjust;
+      if(days < 0){ renderResult(res,"موعد الولادة المتوقع","—",[],"التاريخ اللي دخلتيه في المستقبل، راجعيه."); return; }
+      var due = new Date(lmp.getTime() + (280+adjust)*86400000);
+      var weeks = Math.floor(days/7), remDays = days%7;
+      var tri = weeks<14 ? "الثلث الأول" : weeks<28 ? "الثلث التاني" : "الثلث التالت";
+      var left = Math.round((due-today)/86400000);
+      var fmtD = function(x){ return x.toLocaleDateString("ar-EG",{weekday:"long",day:"numeric",month:"long",year:"numeric"}); };
+      renderResult(res,"موعد الولادة المتوقع",fmtD(due),
+        [["أسبوع الحمل الحالي",fmt(weeks,0)+" أسبوع و"+fmt(remDays,0)+" يوم"],
+         ["مرحلة الحمل",tri],
+         ["المتبقي على الموعد", left>0 ? fmt(left,0)+" يوم" : left===0 ? "النهاردة" : "عدى الموعد بـ "+fmt(-left,0)+" يوم"],
+         ["تاريخ الحمل التقريبي",fmtD(new Date(lmp.getTime()+(14+adjust)*86400000))]],
+        weeks>42 ? "عديتي الأسبوع 42، المتابعة الطبية مهمة جدًا في المرحلة دي." :
+        "موعد تقديري من تاريخ آخر دورة، وحساب السونار عند الطبيب أدق.",
+        "موعد الولادة المتوقع: "+fmtD(due)+" — أسبوع الحمل: "+weeks+" أسبوع و"+remDays+" يوم");
+    });
+  }
+});
+
+TOOLS.push({
+  id:"sleep", icon:"sleep", cat:"صحة",
+  title:"حاسبة موعد النوم والاستيقاظ",
+  desc:"نام واصحى على نهاية دورة نوم كاملة (90 دقيقة) عشان تصحى فايق.",
+  keywords:"نوم استيقاظ دورات نوم صحيان منبه",
+  howto:"<p>النوم بيعدي في دورات حوالي 90 دقيقة، والصحيان في نهاية دورة أسهل وأنشط من الصحيان في نصها. اختار هتصحى إمتى وهنقولك تنام إمتى، أو هتنام إمتى وهنقولك تظبط المنبه على إمتى. بنحسب حوالي 14 دقيقة عشان تغفو.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("spTime","هتصحى الساعة","07:00",{type:"time"})+
+      '</div>'+resultBox("spRes");
+    var res = $("#spRes", el), mode = {value:"wake"};
+    var label = $("#spTime",el).closest(".field").querySelector("label");
+    function fmtTime(mins){
+      mins = ((mins % 1440) + 1440) % 1440;
+      var h = Math.floor(mins/60), m = mins%60;
+      var suffix = h<12 ? "صباحًا" : "مساءً";
+      var h12 = h%12; if(h12===0) h12 = 12;
+      return h12+":"+(m<10?"0":"")+m+" "+suffix;
+    }
+    function calc(){
+      var v = $("#spTime",el).value;
+      if(!v){ renderResult(res,"المواعيد المقترحة","—",[],"اختار الوقت."); return; }
+      var parts = v.split(":"), base = parseInt(parts[0],10)*60 + parseInt(parts[1],10);
+      var cycles = [6,5,4], cells = [], lines = [];
+      cycles.forEach(function(c){
+        var t = mode.value==="wake" ? base - c*90 - 14 : base + 14 + c*90;
+        var hours = c*1.5;
+        cells.push([(mode.value==="wake"?"نام الساعة":"اصحى الساعة")+" ("+fmt(hours,1)+" ساعة نوم)", fmtTime(t)]);
+        lines.push(fmtTime(t)+" ("+hours+" ساعة)");
+      });
+      renderResult(res, mode.value==="wake" ? "أفضل مواعيد للنوم" : "أفضل مواعيد للاستيقاظ",
+        fmtTime(mode.value==="wake" ? base-6*90-14 : base+14+6*90),
+        cells,
+        "الأول هو الأفضل (6 دورات = 9 ساعات). بنحسب 14 دقيقة عشان تغفو، والدورة 90 دقيقة تقريبًا.",
+        (mode.value==="wake"?"مواعيد النوم: ":"مواعيد الاستيقاظ: ")+lines.join(" | "));
+    }
+    toggles(el,"spMode",[["wake","هصحى الساعة…"],["sleep","هنام الساعة…"]],"wake",function(v){
+      mode.value = v;
+      label.textContent = v==="wake" ? "هتصحى الساعة" : "هتنام الساعة";
+      $("#spTime",el).value = v==="wake" ? "07:00" : "23:00";
+      calc();
+    });
+    onInput(el, calc);
+  }
+});
+
+TOOLS.push({
+  id:"grades", icon:"grades", cat:"تعليم",
+  title:"حاسبة النسبة المئوية للدرجات والمعدل التراكمي",
+  desc:"نتيجتك كام في المية وتقديرك إيه؟ ومعدلك التراكمي بعد فصل جديد؟",
+  keywords:"درجات نسبة مئوية نتيجة تقدير معدل تراكمي gpa شهادة مجموع",
+  howto:"<p>وضع النسبة: دخّل مجموعك والدرجة النهائية وهتعرف نسبتك وتقديرك التقريبي (امتياز من 85%، جيد جدًا من 75%، جيد من 65%، مقبول من 50% — وقد تختلف الحدود من جهة لأخرى).</p><p>وضع المعدل التراكمي: دخّل معدلك الحالي وساعاتك المنجزة ومعدل الفصل الجديد وساعاته، وهنحسب معدلك التراكمي الجديد.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("grA","مجموعك",425,{step:"0.5"})+
+      field("grB","الدرجة النهائية (من)",500,{step:"0.5"})+
+      field("grC","معدل الفصل الجديد",3.5,{step:"0.01"})+
+      field("grD","ساعات الفصل الجديد",15)+
+      '</div>'+resultBox("grRes");
+    var res = $("#grRes", el), mode = {value:"pct"};
+    var labels = ["grA","grB","grC","grD"].map(function(id){
+      return $("#"+id,el).closest(".field").querySelector("label");
+    });
+    function calc(){
+      var a=num($("#grA",el).value), b=num($("#grB",el).value);
+      var c=num($("#grC",el).value), d=num($("#grD",el).value);
+      if(mode.value==="pct"){
+        if(b<=0){ renderResult(res,"نسبتك المئوية","—",[],"دخّل الدرجة النهائية."); return; }
+        var p = a/b*100;
+        var grade = p>=85?"امتياز":p>=75?"جيد جدًا":p>=65?"جيد":p>=50?"مقبول":"ضعيف";
+        renderResult(res,"نسبتك المئوية",fmt(p,2)+"% — "+grade,
+          [["مجموعك",fmt(a,1)+" من "+fmt(b,1)],
+           ["ناقصك على الدرجة النهائية",fmt(Math.max(0,b-a),1)+" درجة"],
+           ["ناقصك على التقدير اللي بعده",
+             p>=85?"انت في أعلى تقدير ✓":
+             fmt(Math.ceil((p>=75?85:p>=65?75:p>=50?65:50)/100*b)-a,1)+" درجة"]],
+          "حدود التقدير تقريبية وبتختلف من جامعة ومدرسة للتانية.",
+          "النسبة: "+fmt(p,2)+"% — التقدير: "+grade+" ("+fmt(a,1)+" من "+fmt(b,1)+")");
+      }else{
+        if(b+d<=0){ renderResult(res,"معدلك التراكمي الجديد","—",[],"دخّل الساعات المنجزة وساعات الفصل."); return; }
+        var gpa = (a*b + c*d)/(b+d);
+        renderResult(res,"معدلك التراكمي الجديد",fmt(gpa,2),
+          [["معدلك قبل الفصل",fmt(a,2)],["إجمالي الساعات",fmt(b+d,0)+" ساعة"],
+           ["التغير",(gpa>=a?"+":"")+fmt(gpa-a,2)]],
+          gpa>=a ? "معدلك بيتحسن، كمّل." : "معدلك نزل شوية، الفصل الجاي فرصة تعوّض.",
+          "المعدل التراكمي الجديد: "+fmt(gpa,2));
+      }
+    }
+    toggles(el,"grMode",[["pct","نسبة الدرجات"],["gpa","المعدل التراكمي"]],"pct",function(v){
+      mode.value = v;
+      if(v==="pct"){
+        labels[0].textContent="مجموعك"; labels[1].textContent="الدرجة النهائية (من)";
+        $("#grA",el).value=425; $("#grB",el).value=500;
+        $("#grC",el).closest(".field").style.display="none";
+        $("#grD",el).closest(".field").style.display="none";
+      }else{
+        labels[0].textContent="معدلك التراكمي الحالي"; labels[1].textContent="ساعاتك المنجزة";
+        labels[2].textContent="معدل الفصل الجديد"; labels[3].textContent="ساعات الفصل الجديد";
+        $("#grA",el).value=3.2; $("#grB",el).value=90;
+        $("#grC",el).closest(".field").style.display="";
+        $("#grD",el).closest(".field").style.display="";
+      }
+      calc();
+    });
+    $("#grC",el).closest(".field").style.display="none";
+    $("#grD",el).closest(".field").style.display="none";
+    onInput(el, calc);
+  }
+});
+
+TOOLS.push({
+  id:"fuel", icon:"fuel", cat:"حياة يومية",
+  title:"حاسبة استهلاك البنزين وتكلفة الرحلة",
+  desc:"رحلتك هتستهلك كام لتر بنزين وتكلف كام، ونصيب كل راكب؟",
+  keywords:"بنزين استهلاك سيارة عربية رحلة وقود لتر سفر",
+  howto:"<p>دخّل مسافة الرحلة واستهلاك عربيتك وسعر لتر البنزين، وهتعرف عدد اللترات والتكلفة ونصيب كل راكب لو متقسمين. الاستهلاك المعتاد للعربيات الملاكي حوالين 7–10 لتر لكل 100 كم حسب العربية والسواقة والتكييف.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("fuDist","مسافة الرحلة (كم)",300)+
+      field("fuCons","الاستهلاك (لتر / 100 كم)",8,{step:"0.1"})+
+      field("fuPrice","سعر لتر البنزين (جنيه)","",{ph:"مثال: 20",step:"0.25"})+
+      field("fuPeople","عدد الركاب المتقسمين",1)+
+      '</div>'+resultBox("fuRes");
+    var res = $("#fuRes", el), mode = {value:"l100"};
+    var label = $("#fuCons",el).closest(".field").querySelector("label");
+    function calc(){
+      var dist = num($("#fuDist",el).value), cons = num($("#fuCons",el).value);
+      var price = num($("#fuPrice",el).value);
+      var people = Math.max(1, Math.round(num($("#fuPeople",el).value)||1));
+      if(dist<=0 || cons<=0){ renderResult(res,"تكلفة الرحلة","—",[],"دخّل المسافة والاستهلاك."); return; }
+      var liters = mode.value==="l100" ? dist*cons/100 : dist/cons;
+      var cost = liters*price;
+      var cells = [["البنزين المستهلك",fmt(liters,1)+" لتر"],
+                   ["التكلفة رايح جاي", price>0? fmt(cost*2)+" جنيه":"—"],
+                   ["تكلفة الكيلومتر", price>0? fmt(cost/dist,2)+" جنيه":"—"]];
+      if(people>1) cells.push(["نصيب كل راكب", price>0? fmt(cost/people)+" جنيه":"—"]);
+      renderResult(res,"تكلفة الرحلة",
+        price>0 ? fmt(cost)+" جنيه" : fmt(liters,1)+" لتر",
+        cells,
+        price>0 ? "" : "دخّل سعر لتر البنزين عشان نحسب التكلفة بالجنيه.",
+        "الرحلة "+fmt(dist,0)+" كم تستهلك "+fmt(liters,1)+" لتر"+
+          (price>0 ? " وتكلف "+fmt(cost)+" جنيه" : ""));
+    }
+    toggles(el,"fuMode",[["l100","لتر / 100 كم"],["kml","كم / لتر"]],"l100",function(v){
+      mode.value = v;
+      label.textContent = v==="l100" ? "الاستهلاك (لتر / 100 كم)" : "الاستهلاك (كم / لتر)";
+      $("#fuCons",el).value = v==="l100" ? 8 : 12.5;
+      calc();
+    });
+    onInput(el, calc);
+  }
+});
+
+TOOLS.push({
+  id:"numbers", icon:"numbers", cat:"نصوص وأدوات",
+  title:"محول الأرقام العربية والإنجليزية وإزالة التشكيل",
+  desc:"حوّل 123 إلى ١٢٣ والعكس، وشيل التشكيل من أي نص عربي بضغطة واحدة.",
+  keywords:"ارقام عربية انجليزية تحويل تشكيل نص ١٢٣",
+  howto:"<p>الصق أي نص أو أرقام، وهتلاقي نسخة بالأرقام العربية المشرقية (٠١٢٣) ونسخة بالأرقام الإنجليزية (0123) جاهزين للنسخ. وزر إزالة التشكيل بيشيل الحركات من النص العربي مع الحفاظ على الحروف.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields"><div class="field full">'+
+      '<label for="nmText">النص أو الأرقام</label>'+
+      '<textarea id="nmText" placeholder="مثال: السعر 1250 جنيه، أو ١٢٥٠"></textarea></div></div>'+
+      '<div class="btn-row"><button class="btn ghost" type="button" id="nmStrip">إزالة التشكيل من النص</button></div>'+
+      resultBox("nmRes");
+    var res = $("#nmRes", el), ta = $("#nmText", el);
+    var AR = "٠١٢٣٤٥٦٧٨٩", FA = "۰۱۲۳۴۵۶۷۸۹";
+    function toArabic(t){ return t.replace(/[0-9]/g,function(d){ return AR[+d]; }); }
+    function toWestern(t){
+      return t.replace(/[٠-٩]/g,function(d){ return String(AR.indexOf(d)); })
+              .replace(/[۰-۹]/g,function(d){ return String(FA.indexOf(d)); });
+    }
+    function calc(){
+      var t = ta.value;
+      if(!t.trim()){
+        res.innerHTML = '<div class="big-label">النتيجة</div><p class="note">اكتب أو الصق نص الأول.</p>';
+        return;
+      }
+      var ar = toArabic(toWestern(t)), en = toWestern(t);
+      res.innerHTML = '<div class="big-label">بالأرقام العربية (٠١٢٣)</div>'+
+        '<div class="pass-out" style="direction:rtl;text-align:start;font-family:inherit"></div>'+
+        '<button class="copy-btn" type="button" data-copy="ar">نسخ النسخة العربية</button>'+
+        '<div class="big-label" style="margin-top:16px">بالأرقام الإنجليزية (0123)</div>'+
+        '<div class="pass-out" style="direction:rtl;text-align:start;font-family:inherit"></div>'+
+        '<button class="copy-btn" type="button" data-copy="en">نسخ النسخة الإنجليزية</button>';
+      var outs = $$(".pass-out", res);
+      outs[0].textContent = ar; outs[1].textContent = en;
+      $$(".copy-btn", res).forEach(function(b){
+        b.addEventListener("click", function(){
+          copyText(b.getAttribute("data-copy")==="ar" ? ar : en);
+        });
+      });
+    }
+    $("#nmStrip",el).addEventListener("click",function(){
+      ta.value = ta.value.replace(/[\u064B-\u0652\u0670\u0640]/g,"");
+      calc(); toast("اتشال التشكيل ✓");
+    });
+    onInput(el, calc);
+  }
+});
+
+TOOLS.push({
+  id:"geometry", icon:"geometry", cat:"رياضيات",
+  title:"حاسبة مساحة ومحيط الأشكال الهندسية",
+  desc:"مساحة ومحيط المربع والمستطيل والمثلث والدائرة فورًا.",
+  keywords:"مساحة محيط مربع مستطيل مثلث دائرة هندسة قطر نصف قطر",
+  howto:"<p>اختار الشكل ودخّل أبعاده بنفس وحدة القياس (سم أو متر)، وهتلاقي المساحة والمحيط. مفيدة للطلبة، ولحساب مساحة أوضة أو سجادة أو قطعة أرض مستطيلة قبل الشراء.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      '<div class="field full"><label for="gmShape">الشكل</label><select id="gmShape">'+
+        '<option value="rect">مستطيل</option><option value="square">مربع</option>'+
+        '<option value="triangle">مثلث</option><option value="circle">دائرة</option>'+
+      '</select></div>'+
+      field("gmA","الطول",10,{step:"any"})+
+      field("gmB","العرض",6,{step:"any"})+
+      '</div>'+resultBox("gmRes");
+    var res = $("#gmRes", el);
+    var la = $("#gmA",el).closest(".field").querySelector("label");
+    var lb = $("#gmB",el).closest(".field").querySelector("label");
+    function syncLabels(){
+      var s = $("#gmShape",el).value;
+      var bField = $("#gmB",el).closest(".field");
+      if(s==="rect"){ la.textContent="الطول"; lb.textContent="العرض"; bField.style.display=""; }
+      if(s==="square"){ la.textContent="طول الضلع"; bField.style.display="none"; }
+      if(s==="triangle"){ la.textContent="القاعدة"; lb.textContent="الارتفاع"; bField.style.display=""; }
+      if(s==="circle"){ la.textContent="نصف القطر"; bField.style.display="none"; }
+    }
+    function calc(){
+      syncLabels();
+      var s = $("#gmShape",el).value;
+      var a = num($("#gmA",el).value), b = num($("#gmB",el).value);
+      if(a<=0 || ((s==="rect"||s==="triangle") && b<=0)){
+        renderResult(res,"المساحة","—",[],"دخّل أبعاد الشكل."); return;
+      }
+      var area, cells, name;
+      if(s==="rect"){ name="المستطيل"; area=a*b;
+        cells=[["المحيط",fmt(2*(a+b),2)],["القطر",fmt(Math.sqrt(a*a+b*b),2)]]; }
+      else if(s==="square"){ name="المربع"; area=a*a;
+        cells=[["المحيط",fmt(4*a,2)],["القطر",fmt(a*Math.SQRT2,2)]]; }
+      else if(s==="triangle"){ name="المثلث"; area=a*b/2;
+        cells=[["القاعدة",fmt(a,2)],["الارتفاع",fmt(b,2)]]; }
+      else { name="الدائرة"; area=Math.PI*a*a;
+        cells=[["المحيط",fmt(2*Math.PI*a,2)],["القطر",fmt(2*a,2)]]; }
+      renderResult(res,"مساحة "+name,fmt(area,2)+" وحدة مربعة",cells,
+        s==="triangle" ? "محيط المثلث بيحتاج أطوال الأضلاع التلاتة، فمش محسوب هنا." :
+        "لو الأبعاد بالمتر فالمساحة بالمتر المربع والمحيط بالمتر.",
+        "مساحة "+name+": "+fmt(area,2)+" وحدة مربعة");
+    }
+    onInput(el, calc);
+  }
+});
+
+
+/* ---------- new tools (40 total) ---------- */
+TOOLS.push({
+  id:"vat", icon:"vat", cat:"فلوس وتجارة", isNew:true,
+  title:"حاسبة ضريبة القيمة المضافة",
+  desc:"احسب السعر شامل الضريبة أو استخرج الضريبة من سعر شامل، بنسبة 14% أو أي نسبة.",
+  keywords:"ضريبة قيمة مضافة vat فاتورة شامل الضريبة 14%",
+  howto:"<p>النسبة العامة لضريبة القيمة المضافة في مصر 14%، وبعض السلع والخدمات لها نسب مختلفة أو إعفاءات، فاتأكد من النسبة اللي تنطبق على حالتك.</p><ul><li><strong>إضافة الضريبة:</strong> عندك سعر قبل الضريبة وعايز السعر النهائي للعميل.</li><li><strong>استخراج الضريبة:</strong> عندك سعر شامل وعايز تعرف الضريبة اللي جواه لوحدها عشان الفاتورة أو الإقرار.</li></ul>",
+  render:function(el){
+    var mode = { value:"add" };
+    el.innerHTML = '<div class="fields">'+
+      field("vtAmt","المبلغ (جنيه)",1000)+
+      field("vtRate","نسبة الضريبة %",14,{step:"0.1"})+
+      '</div>'+resultBox("vtRes");
+    var res = $("#vtRes", el);
+    function calc(){
+      var amt = num($("#vtAmt",el).value), r = num($("#vtRate",el).value)/100;
+      if(amt<=0){ renderResult(res,"النتيجة","—",[],"دخّل المبلغ عشان نحسب الضريبة."); return; }
+      if(mode.value==="add"){
+        var tax = amt*r, total = amt+tax;
+        renderResult(res,"السعر شامل الضريبة",fmt(total)+" جنيه",
+          [["السعر قبل الضريبة",fmt(amt)+" جنيه"],["قيمة الضريبة",fmt(tax)+" جنيه"]],
+          "","السعر شامل الضريبة: "+fmt(total)+" جنيه (الضريبة "+fmt(tax)+" جنيه)");
+      } else {
+        var base = amt/(1+r), tax2 = amt-base;
+        renderResult(res,"قيمة الضريبة داخل السعر",fmt(tax2)+" جنيه",
+          [["السعر قبل الضريبة",fmt(base)+" جنيه"],["السعر شامل الضريبة",fmt(amt)+" جنيه"]],
+          "","الضريبة: "+fmt(tax2)+" جنيه — قبل الضريبة: "+fmt(base)+" جنيه");
+      }
+    }
+    toggles(el,"vtMode",[["add","إضافة ضريبة على سعر"],["extract","استخراج ضريبة من سعر شامل"]],"add",function(v){ mode.value=v; calc(); });
+    onInput(el, calc);
+  }
+});
+
+TOOLS.push({
+  id:"whatsapp", icon:"whatsapp", cat:"نصوص وأدوات", isNew:true,
+  title:"مولد رابط واتساب مباشر",
+  desc:"اعمل رابط wa.me لرقمك برسالة جاهزة، حطه في صفحتك أو إعلانك والعميل يكلمك بدوسة واحدة.",
+  keywords:"واتساب رابط whatsapp wa.me رسالة جاهزة لينك واتس",
+  howto:"<p>دخّل رقم الموبايل واختار الدولة، واكتب الرسالة اللي تظهر جاهزة عند العميل (اختياري)، وهيتولد رابط شكله <span dir=\"ltr\">wa.me/2010…</span> تقدر تنسخه أو تعمل منه QR تطبعها في المحل.</p><p>مفيد لأصحاب المحلات والصفحات: حط الرابط في بايو إنستجرام أو فيسبوك أو على المنيو، والعميل يفتح محادثة معاك فورًا من غير ما يحفظ الرقم.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      '<div class="field"><label for="waCode">الدولة</label><select id="waCode">'+
+      '<option value="20">مصر +20</option><option value="966">السعودية +966</option>'+
+      '<option value="971">الإمارات +971</option><option value="965">الكويت +965</option>'+
+      '<option value="974">قطر +974</option><option value="962">الأردن +962</option>'+
+      '<option value="212">المغرب +212</option><option value="213">الجزائر +213</option>'+
+      '<option value="964">العراق +964</option><option value="970">فلسطين +970</option>'+
+      '</select></div>'+
+      field("waNum","رقم الموبايل", "", {type:"tel", ph:"مثال: 01001234567"})+
+      '<div class="field full"><label for="waMsg">رسالة جاهزة <span class="hint">(اختياري)</span></label>'+
+      '<input id="waMsg" type="text" placeholder="مثال: أهلًا، عايز أستفسر عن الأسعار"></div>'+
+      '</div><div class="btn-row">'+
+      '<button class="btn" type="button" id="waCopy">نسخ الرابط</button>'+
+      '<a class="btn ghost" id="waOpen" href="#" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center">تجربة الرابط</a>'+
+      '<button class="btn ghost" type="button" id="waQrBtn">اعمل QR للرابط</button></div>'+
+      resultBox("waRes")+'<div id="waQr" style="display:none"></div>';
+    var res = $("#waRes", el), link = "";
+    function calc(){
+      var digits = $("#waNum",el).value.replace(/[^0-9]/g,"").replace(/^0+/,"");
+      var msg = $("#waMsg",el).value.trim();
+      if(digits.length < 7){
+        link = "";
+        renderResult(res,"رابط الواتساب","—",[],"دخّل رقم موبايل صحيح عشان نولّد الرابط.");
+        return;
+      }
+      link = "https://wa.me/" + $("#waCode",el).value + digits + (msg ? "?text=" + encodeURIComponent(msg) : "");
+      $("#waOpen",el).href = link;
+      renderResult(res,"رابط الواتساب بتاعك",'<span dir="ltr" style="font-size:1.05rem">'+link+'</span>',[],
+        "انسخ الرابط وحطه في صفحتك أو إعلانك، أو اعمل منه QR واطبعها.");
+    }
+    $("#waCopy",el).addEventListener("click", function(){
+      if(link) copyText(link); else toast("دخّل الرقم الأول");
+    });
+    $("#waQrBtn",el).addEventListener("click", function(){
+      if(!link){ toast("دخّل الرقم الأول"); return; }
+      var box = $("#waQr",el);
+      box.style.cssText="display:grid;place-items:center;padding:18px;background:#fff;border-radius:14px;margin-top:16px"; box.innerHTML = "";
+      if(window.QRCode){ new QRCode(box, { text:link, width:220, height:220 }); }
+      else box.textContent = "مولد الـ QR مش متاح دلوقتي، انسخ الرابط بدلًا منه.";
+    });
+    onInput(el, calc);
+  }
+});
+
+TOOLS.push({
+  id:"ovulation", icon:"ovulation", cat:"صحة", isNew:true,
+  title:"حاسبة التبويض والدورة الشهرية",
+  desc:"اعرفي أيام التبويض والخصوبة وموعد الدورة الجاية من تاريخ آخر دورة.",
+  keywords:"تبويض دورة شهرية خصوبة حمل أيام التبويض",
+  howto:"<p>دخّلي أول يوم في آخر دورة وطول دورتك المعتاد (من أول يوم دورة لأول يوم اللي بعدها، غالبًا 28 يوم). التبويض بيحصل تقريبًا قبل الدورة الجاية بـ 14 يوم، وأيام الخصوبة الأعلى هي الخمسة أيام اللي قبل التبويض ويوم التبويض نفسه.</p><p>دي تقديرات إرشادية، ولو الدورة غير منتظمة أو فيه تأخر حمل يُفضّل مراجعة طبيبة نسا.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("ovLast","أول يوم في آخر دورة","",{type:"date"})+
+      field("ovCycle","طول الدورة (يوم)",28,{min:21})+
+      '</div>'+resultBox("ovRes");
+    var res = $("#ovRes", el), last = $("#ovLast",el);
+    var d0 = new Date(); d0.setDate(d0.getDate()-10);
+    last.value = d0.toISOString().slice(0,10);
+    function fmtDate(d){ return d.toLocaleDateString("ar-EG",{weekday:"long",day:"numeric",month:"long",year:"numeric"}); }
+    function calc(){
+      if(!last.value){ renderResult(res,"يوم التبويض المتوقع","—",[],"اختاري تاريخ أول يوم في آخر دورة."); return; }
+      var cycle = Math.min(40, Math.max(21, num($("#ovCycle",el).value) || 28));
+      var start = new Date(last.value+"T00:00:00");
+      var next = new Date(start); next.setDate(next.getDate()+cycle);
+      var ov = new Date(next); ov.setDate(ov.getDate()-14);
+      var fFrom = new Date(ov); fFrom.setDate(fFrom.getDate()-5);
+      var fTo = new Date(ov); fTo.setDate(fTo.getDate()+1);
+      var after = new Date(next); after.setDate(after.getDate()+cycle);
+      renderResult(res,"يوم التبويض المتوقع",fmtDate(ov),
+        [["أيام الخصوبة العالية",fmtDate(fFrom)+" ← "+fmtDate(fTo)],
+         ["موعد الدورة الجاية",fmtDate(next)],
+         ["الدورة اللي بعدها",fmtDate(after)]],
+        "تقدير إرشادي على أساس دورة منتظمة طولها "+fmt(cycle,0)+" يوم.",
+        "يوم التبويض المتوقع: "+fmtDate(ov)+" — الدورة الجاية: "+fmtDate(next));
+    }
+    onInput(el, calc);
+  }
+});
+
+TOOLS.push({
+  id:"ideal-weight", icon:"ideal", cat:"صحة", isNew:true,
+  title:"حاسبة الوزن المثالي والماء اليومي",
+  desc:"اعرف وزنك المثالي حسب طولك، ونطاق الوزن الصحي، وكمية المية اللي جسمك محتاجها يوميًا.",
+  keywords:"وزن مثالي طول ماء شرب الماء وزن صحي",
+  howto:"<p>الوزن المثالي هنا محسوب بمعادلة ديفاين الطبية، ونطاق الوزن الصحي من مؤشر كتلة الجسم بين 18.5 و24.9. كمية المية اليومية تقدير شائع: حوالي 35 مل لكل كيلو من وزن الجسم، وبتزيد مع الحر والمجهود والرياضة.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      '<div class="field"><label for="iwSex">النوع</label><select id="iwSex"><option value="m">رجل</option><option value="f">امرأة</option></select></div>'+
+      field("iwH","الطول (سم)",170)+
+      field("iwW","وزنك الحالي (كجم) — اختياري",70)+
+      '</div>'+resultBox("iwRes");
+    var res = $("#iwRes", el);
+    function calc(){
+      var h = num($("#iwH",el).value), w = num($("#iwW",el).value);
+      if(h<100 || h>230){ renderResult(res,"الوزن المثالي","—",[],"دخّل طولك بالسم."); return; }
+      var inchesOver = Math.max(0, h/2.54 - 60);
+      var ideal = ($("#iwSex",el).value==="m" ? 50 : 45.5) + 2.3*inchesOver;
+      var hm = h/100, lo = 18.5*hm*hm, hi = 24.9*hm*hm;
+      var waterBase = w>0 ? w : ideal;
+      var cells = [["نطاق الوزن الصحي",fmt(lo,1)+" – "+fmt(hi,1)+" كجم"],
+                   ["ماء يوميًا تقريبًا",fmt(waterBase*35/1000,1)+" لتر ("+fmt(waterBase*35/250,0)+" كوباية)"]];
+      if(w>0){
+        var diff = w-ideal;
+        cells.push(["الفرق عن الوزن المثالي", Math.abs(diff)<0.5 ? "انت عند الوزن المثالي" :
+          (diff>0 ? "زيادة "+fmt(diff,1)+" كجم" : "أقل بـ "+fmt(-diff,1)+" كجم")]);
+      }
+      renderResult(res,"الوزن المثالي لطولك",fmt(ideal,1)+" كجم",cells,
+        "أرقام إرشادية؛ الكتلة العضلية وبنية الجسم بتفرق من شخص للتاني.",
+        "الوزن المثالي: "+fmt(ideal,1)+" كجم — النطاق الصحي: "+fmt(lo,1)+"–"+fmt(hi,1)+" كجم");
+    }
+    onInput(el, calc);
+  }
+});
+
+TOOLS.push({
+  id:"overtime", icon:"overtime", cat:"فلوس وتجارة", isNew:true,
+  title:"حاسبة الأوفر تايم وساعات العمل الإضافية",
+  desc:"احسب أجر الساعة وقيمة ساعاتك الإضافية وإجمالي مرتبك بعد الأوفر تايم.",
+  keywords:"اوفر تايم ساعات إضافية مرتب أجر ساعة عمل إضافي",
+  howto:"<p>أجر الساعة = المرتب الشهري ÷ (أيام العمل في الشهر × ساعات اليوم). قيمة الأوفر تايم = أجر الساعة × معامل الساعة الإضافية × عدد الساعات. المعامل الشائع 1.5 (ساعة ونص) وبيوصل لـ 2 في أيام الراحة والأعياد حسب قانون العمل وعقدك، فراجع عقدك أو إدارة الموارد البشرية.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("otSal","المرتب الشهري (جنيه)",8000)+
+      field("otDays","أيام العمل في الشهر",26)+
+      field("otHours","ساعات العمل في اليوم",8)+
+      field("otExtra","ساعات أوفر تايم في الشهر",10)+
+      '<div class="field"><label for="otMult">معامل الساعة الإضافية</label><select id="otMult">'+
+      '<option value="1.25">1.25 (ساعة وربع)</option><option value="1.5" selected>1.5 (ساعة ونص)</option>'+
+      '<option value="2">2 (ضعف الأجر)</option></select></div>'+
+      '</div>'+resultBox("otRes");
+    var res = $("#otRes", el);
+    function calc(){
+      var sal=num($("#otSal",el).value), days=num($("#otDays",el).value),
+          hrs=num($("#otHours",el).value), extra=num($("#otExtra",el).value),
+          mult=num($("#otMult",el).value);
+      if(sal<=0||days<=0||hrs<=0){ renderResult(res,"قيمة الأوفر تايم","—",[],"دخّل المرتب وأيام وساعات العمل."); return; }
+      var hourly = sal/(days*hrs), otPay = hourly*mult*extra;
+      renderResult(res,"قيمة الأوفر تايم الشهر ده",fmt(otPay)+" جنيه",
+        [["أجر الساعة الأساسي",fmt(hourly,2)+" جنيه"],
+         ["أجر ساعة الأوفر تايم",fmt(hourly*mult,2)+" جنيه"],
+         ["إجمالي المرتب بالأوفر تايم",fmt(sal+otPay)+" جنيه"]],
+        "","الأوفر تايم: "+fmt(otPay)+" جنيه — الإجمالي: "+fmt(sal+otPay)+" جنيه");
+    }
+    onInput(el, calc);
+  }
+});
+
+TOOLS.push({
+  id:"end-service", icon:"briefcase", cat:"فلوس وتجارة", isNew:true,
+  title:"حاسبة مكافأة نهاية الخدمة",
+  desc:"تقدير مكافأة نهاية الخدمة حسب نظام العمل السعودي: نص شهر عن كل سنة من أول خمس سنين وشهر كامل بعدها.",
+  keywords:"نهاية خدمة مكافأة استقالة سعودية نظام العمل",
+  howto:"<p>حسب نظام العمل السعودي: المكافأة أجر نص شهر عن كل سنة من أول خمس سنوات، وأجر شهر كامل عن كل سنة بعدها، وتتحسب على آخر أجر. في الاستقالة: أقل من سنتين لا مكافأة، ومن سنتين لأقل من خمس تستحق الثلث، ومن خمس لأقل من عشر الثلثين، وعشر سنين فأكثر المكافأة كاملة.</p><p>ده تقدير إرشادي، والمبلغ النهائي بيخضع لعقدك وسبب انتهاء العلاقة وتصفية الإجازات وغيرها.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("esSal","آخر مرتب شهري (ريال)",6000)+
+      field("esYears","سنين الخدمة",7)+
+      field("esMonths","شهور إضافية",0)+
+      '<div class="field"><label for="esReason">سبب انتهاء الخدمة</label><select id="esReason">'+
+      '<option value="end">انتهاء عقد / فصل / تقاعد</option><option value="resign">استقالة</option></select></div>'+
+      '</div>'+resultBox("esRes");
+    var res = $("#esRes", el);
+    function calc(){
+      var sal=num($("#esSal",el).value);
+      var years=num($("#esYears",el).value)+num($("#esMonths",el).value)/12;
+      if(sal<=0||years<=0){ renderResult(res,"مكافأة نهاية الخدمة","—",[],"دخّل المرتب ومدة الخدمة."); return; }
+      var first = Math.min(years,5), rest = Math.max(0,years-5);
+      var full = sal*0.5*first + sal*rest;
+      var ratio = 1, ratioTxt = "المكافأة كاملة";
+      if($("#esReason",el).value==="resign"){
+        if(years<2){ ratio=0; ratioTxt="استقالة قبل سنتين: لا مكافأة"; }
+        else if(years<5){ ratio=1/3; ratioTxt="استقالة: ثلث المكافأة"; }
+        else if(years<10){ ratio=2/3; ratioTxt="استقالة: ثلثا المكافأة"; }
+        else ratioTxt="استقالة بعد عشر سنين: المكافأة كاملة";
+      }
+      renderResult(res,"مكافأة نهاية الخدمة التقديرية",fmt(full*ratio)+" ريال",
+        [["المكافأة قبل نسبة الاستقالة",fmt(full)+" ريال"],
+         ["الاستحقاق",ratioTxt],
+         ["مدة الخدمة",fmt(years,2)+" سنة"]],
+        "تقدير إرشادي حسب نظام العمل السعودي، من غير تصفية إجازات أو بدلات.",
+        "مكافأة نهاية الخدمة: "+fmt(full*ratio)+" ريال");
+    }
+    onInput(el, calc);
+  }
+});
+
+TOOLS.push({
+  id:"paint", icon:"paint", cat:"حياة يومية", isNew:true,
+  title:"حاسبة دهان الغرفة وكمية البوية",
+  desc:"اعرف مساحة الحيطان وكم لتر دهان تحتاج وتكلفته قبل ما تشتري.",
+  keywords:"دهان بوية مساحة غرفة حيطان لتر دهانات تشطيب",
+  howto:"<p>مساحة الحيطان = محيط الغرفة × الارتفاع، ناقص مساحة الأبواب والشبابيك. كمية الدهان = المساحة × عدد الأوش (الطبقات) ÷ معدل فرد اللتر المكتوب على العلبة (غالبًا من 8 لـ 12 متر مربع للتر في الوش الواحد).</p><p>زوّد حوالي 10% احتياطي للهدر والرتوش، ولو الحيطان جديدة أو لونها غامق ممكن تحتاج وش أساس (برايمر) الأول.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("ptL","طول الغرفة (متر)",4,{step:"0.1"})+
+      field("ptW","عرض الغرفة (متر)",3.5,{step:"0.1"})+
+      field("ptH","ارتفاع السقف (متر)",2.8,{step:"0.1"})+
+      field("ptOpen","مساحة أبواب وشبابيك تتخصم (م²)",4,{step:"0.5"})+
+      field("ptCoats","عدد الأوش (الطبقات)",2)+
+      field("ptCover","معدل فرد اللتر (م²/لتر)",10)+
+      field("ptPrice","سعر لتر الدهان (جنيه) — اختياري",0)+
+      '</div>'+resultBox("ptRes");
+    var res = $("#ptRes", el);
+    function calc(){
+      var L=num($("#ptL",el).value), W=num($("#ptW",el).value), H=num($("#ptH",el).value),
+          open=num($("#ptOpen",el).value), coats=Math.max(1,num($("#ptCoats",el).value)),
+          cover=num($("#ptCover",el).value), price=num($("#ptPrice",el).value);
+      if(L<=0||W<=0||H<=0||cover<=0){ renderResult(res,"كمية الدهان","—",[],"دخّل أبعاد الغرفة ومعدل الفرد."); return; }
+      var area = Math.max(0, 2*(L+W)*H - open);
+      var liters = area*coats/cover;
+      var cells = [["مساحة الحيطان الصافية",fmt(area,1)+" م²"],
+                   ["مع احتياطي 10%",fmt(liters*1.1,1)+" لتر"],
+                   ["مساحة الأرضية",fmt(L*W,1)+" م²"]];
+      if(price>0) cells.push(["تكلفة الدهان تقريبًا",fmt(liters*1.1*price)+" جنيه"]);
+      renderResult(res,"كمية الدهان المطلوبة",fmt(liters,1)+" لتر",cells,
+        "السقف مش محسوب؛ لو هتدهنه زوّد مساحة الأرضية ("+fmt(L*W,1)+" م²) على الحساب.",
+        "كمية الدهان: "+fmt(liters,1)+" لتر لمساحة "+fmt(area,1)+" م²");
+    }
+    onInput(el, calc);
+  }
+});
+
+TOOLS.push({
+  id:"electricity", icon:"bolt", cat:"حياة يومية", isNew:true,
+  title:"حاسبة استهلاك الكهرباء للأجهزة",
+  desc:"اعرف أي جهاز بياكل كهربا قد ايه: الاستهلاك بالكيلووات ساعة وتكلفته في الشهر والسنة.",
+  keywords:"كهرباء استهلاك فاتورة كيلووات وات تكييف جهاز",
+  howto:"<p>الاستهلاك (كيلووات ساعة) = قدرة الجهاز بالوات ÷ 1000 × ساعات التشغيل. دخّل سعر الكيلووات ساعة من فاتورتك (بيختلف حسب الشريحة)، وهتعرف تكلفة تشغيل الجهاز في اليوم والشهر والسنة.</p><p>أمثلة للقدرة: تكييف 1.5 حصان حوالي 1100–1500 وات، سخان كهربا 1500–2000، تلاجة 100–200، غسالة 500، لمبة ليد 9 وات.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("elW","قدرة الجهاز (وات)",1200)+
+      field("elH","ساعات التشغيل في اليوم",6,{step:"0.5"})+
+      field("elDays","أيام التشغيل في الشهر",30)+
+      field("elPrice","سعر الكيلووات ساعة (جنيه)","",{ph:"من فاتورتك، مثال: 1.5",step:"0.01"})+
+      '</div>'+resultBox("elRes");
+    var res = $("#elRes", el);
+    function calc(){
+      var w=num($("#elW",el).value), h=num($("#elH",el).value),
+          days=num($("#elDays",el).value)||30, price=num($("#elPrice",el).value);
+      if(w<=0||h<=0){ renderResult(res,"الاستهلاك الشهري","—",[],"دخّل قدرة الجهاز وساعات تشغيله."); return; }
+      var perDay = w/1000*h, perMonth = perDay*days;
+      var cells = [["استهلاك اليوم",fmt(perDay,2)+" كيلووات ساعة"],
+                   ["استهلاك السنة",fmt(perMonth*12,0)+" كيلووات ساعة"]];
+      if(price>0){
+        cells.push(["التكلفة في الشهر",fmt(perMonth*price)+" جنيه"]);
+        cells.push(["التكلفة في السنة",fmt(perMonth*12*price)+" جنيه"]);
+      }
+      renderResult(res,"الاستهلاك الشهري",fmt(perMonth,1)+" كيلووات ساعة",cells,
+        price>0 ? "" : "دخّل سعر الكيلووات ساعة من فاتورتك عشان نحسب التكلفة بالجنيه.",
+        "الاستهلاك الشهري: "+fmt(perMonth,1)+" كيلووات ساعة"+(price>0?" — التكلفة: "+fmt(perMonth*price)+" جنيه":""));
+    }
+    onInput(el, calc);
+  }
+});
+
+TOOLS.push({
+  id:"random", icon:"dice", cat:"نصوص وأدوات", isNew:true,
+  title:"مولد أرقام عشوائية وقرعة اختيار فائز",
+  desc:"أرقام عشوائية لأي غرض، أو قرعة عادلة تختار فائز من قائمة أسماء للمسابقات والسحوبات.",
+  keywords:"عشوائي قرعة سحب فائز مسابقة أرقام حظ اختيار",
+  howto:"<p><strong>الأرقام:</strong> حدد من كام لكام وعدد الأرقام، واختار لو عايزها من غير تكرار. <strong>القرعة:</strong> الصق أسماء المشتركين كل اسم في سطر، ودوس اختيار الفائز — الاسم بيتبدل بسرعة قدام الكل وبعدين يقف على الفائز، عشان السحب يبقى شفاف لو بتصوّره لايف.</p>",
+  render:function(el){
+    var mode = { value:"nums" };
+    el.innerHTML =
+      '<div id="rdNums"><div class="fields">'+
+      field("rdMin","من رقم",1)+field("rdMax","لحد رقم",100)+
+      field("rdCount","عدد الأرقام",5)+
+      '<div class="field"><label>التكرار</label><div class="toggle-row" style="margin:0">'+
+      '<button class="toggle" type="button" id="rdUnique" aria-pressed="true">من غير تكرار</button></div></div>'+
+      '</div><div class="btn-row"><button class="btn" type="button" id="rdGen">ولّد الأرقام</button></div></div>'+
+      '<div id="rdNames" style="display:none"><div class="fields"><div class="field full">'+
+      '<label for="rdList">الأسماء <span class="hint">(كل اسم في سطر)</span></label>'+
+      '<textarea id="rdList" placeholder="أحمد&#10;سارة&#10;محمود&#10;نور"></textarea></div></div>'+
+      '<div class="btn-row"><button class="btn" type="button" id="rdPick">اختار الفائز</button></div></div>'+
+      resultBox("rdRes");
+    var res = $("#rdRes", el), unique = true, spin = null;
+    $("#rdUnique",el).addEventListener("click", function(){
+      unique = !unique; this.setAttribute("aria-pressed", unique?"true":"false");
+    });
+    $("#rdGen",el).addEventListener("click", function(){
+      var lo=Math.floor(num($("#rdMin",el).value)), hi=Math.floor(num($("#rdMax",el).value)),
+          n=Math.max(1,Math.floor(num($("#rdCount",el).value)));
+      if(hi<lo){ var t=lo; lo=hi; hi=t; }
+      if(unique && n>hi-lo+1) n = hi-lo+1;
+      var out=[], seen={};
+      while(out.length<n){
+        var v = lo + Math.floor(Math.random()*(hi-lo+1));
+        if(unique && seen[v]) continue;
+        seen[v]=1; out.push(v);
+      }
+      renderResult(res,"الأرقام العشوائية",out.join(" ، "),[],
+        unique?"من غير تكرار، بين "+fmt(lo,0)+" و"+fmt(hi,0)+".":"",
+        out.join(", "));
+    });
+    $("#rdPick",el).addEventListener("click", function(){
+      var names = $("#rdList",el).value.split("\n").map(function(s){return s.trim();})
+        .filter(function(s){return s;});
+      if(names.length<2){ toast("دخّل اسمين على الأقل"); return; }
+      clearInterval(spin);
+      var ticks = 0;
+      spin = setInterval(function(){
+        var pick = names[Math.floor(Math.random()*names.length)];
+        renderResult(res,"جارٍ السحب…",pick,[],"");
+        if(++ticks>=24){
+          clearInterval(spin);
+          var winner = names[Math.floor(Math.random()*names.length)];
+          renderResult(res,"الفائز هو",winner,
+            [["عدد المشتركين",fmt(names.length,0)+" اسم"]],"مبروك للفائز!",
+            "الفائز: "+winner);
+        }
+      }, 90);
+      toolCleanup = function(){ clearInterval(spin); };
+    });
+    toggles(el,"rdMode",[["nums","أرقام عشوائية"],["names","قرعة أسماء"]],"nums",function(v){
+      mode.value=v;
+      $("#rdNums",el).style.display = v==="nums"?"block":"none";
+      $("#rdNames",el).style.display = v==="names"?"block":"none";
+      res.innerHTML = "";
+    });
+    renderResult(res,"الأرقام العشوائية","—",[],"حدد النطاق ودوس «ولّد الأرقام».");
+  }
+});
+
+TOOLS.push({
+  id:"timer", icon:"timer", cat:"حياة يومية", isNew:true,
+  title:"مؤقت بومودورو وساعة إيقاف",
+  desc:"ركّز 25 دقيقة وارتاح 5، أو شغّل ساعة الإيقاف للتمرين والمذاكرة — مع تنبيه صوتي لما الوقت يخلص.",
+  keywords:"مؤقت بومودورو تركيز مذاكرة ساعة إيقاف ستوب واتش منبه",
+  howto:"<p>تقنية بومودورو: اشتغل بتركيز كامل 25 دقيقة، وبعدها راحة 5 دقايق، وكرر. بعد أربع جولات خد راحة طويلة 15–30 دقيقة. اختار مدة جاهزة أو حدد دقايقك، ولما المؤقت يخلص هتسمع تنبيه.</p><p>ساعة الإيقاف بتعد لفوق، ومناسبة للتمرين وقياس وقت أي مهمة.</p>",
+  render:function(el){
+    var mode = { value:"pomo" }, total = 25*60, left = total, running = false,
+        intv = null, swStart = 0, swElapsed = 0, audio = null;
+    el.innerHTML =
+      '<div class="toggle-row" id="tmPresets">'+
+      [25,50,5,15].map(function(m){
+        return '<button class="toggle" type="button" data-min="'+m+'" aria-pressed="'+(m===25)+'">'+
+          (m===25?"تركيز 25 دقيقة":m===50?"تركيز 50 دقيقة":m===5?"راحة 5 دقايق":"راحة طويلة 15")+'</button>';
+      }).join("")+'</div>'+
+      '<div class="fields" id="tmCustom">'+field("tmMin","أو مدة مخصصة (دقيقة)","",{ph:"مثال: 40"})+'</div>'+
+      '<div class="result" style="text-align:center">'+
+      '<div class="big" id="tmClock" dir="ltr" style="font-variant-numeric:tabular-nums">25:00</div>'+
+      '<div class="bar" id="tmBarWrap"><i class="a" id="tmBar" style="width:0%"></i></div>'+
+      '<div class="btn-row" style="justify-content:center">'+
+      '<button class="btn" type="button" id="tmStart">ابدأ</button>'+
+      '<button class="btn ghost" type="button" id="tmReset">تصفير</button></div></div>';
+    var clock = $("#tmClock",el), bar = $("#tmBar",el), startBtn = $("#tmStart",el);
+    function fmtT(s){
+      s = Math.max(0, Math.round(s));
+      var h=Math.floor(s/3600), m=Math.floor(s%3600/60), sec=s%60;
+      function p(x){ return (x<10?"0":"")+x; }
+      return (h?h+":":"")+p(m)+":"+p(sec);
+    }
+    function draw(){
+      if(mode.value==="pomo"){
+        clock.textContent = fmtT(left);
+        bar.style.width = (total? (1-left/total)*100 : 0)+"%";
+      } else {
+        var cur = swElapsed + (running ? (Date.now()-swStart)/1000 : 0);
+        clock.textContent = fmtT(cur);
+        bar.style.width = ((cur%60)/60*100)+"%";
+      }
+    }
+    function beep(){
+      try{
+        audio = audio || new (window.AudioContext||window.webkitAudioContext)();
+        if(audio.state==="suspended") audio.resume();
+        [0,0.35,0.7].forEach(function(off){
+          var o=audio.createOscillator(), g=audio.createGain();
+          o.frequency.value=880; o.connect(g); g.connect(audio.destination);
+          g.gain.setValueAtTime(0.25, audio.currentTime+off);
+          g.gain.exponentialRampToValueAtTime(0.001, audio.currentTime+off+0.3);
+          o.start(audio.currentTime+off); o.stop(audio.currentTime+off+0.32);
+        });
+      }catch(e){}
+      if(navigator.vibrate) navigator.vibrate([200,100,200]);
+    }
+    function stop(){ running=false; clearInterval(intv); startBtn.textContent="ابدأ"; }
+    function tick(){
+      if(mode.value==="pomo"){
+        left -= 0.25;
+        if(left<=0){ left=0; draw(); stop(); beep(); toast("خلص الوقت! خد راحة"); return; }
+      }
+      draw();
+    }
+    startBtn.addEventListener("click", function(){
+      if(running){
+        if(mode.value==="sw") swElapsed += (Date.now()-swStart)/1000;
+        stop(); startBtn.textContent="كمّل"; draw(); return;
+      }
+      if(mode.value==="pomo" && left<=0) left = total;
+      running = true; startBtn.textContent = "إيقاف مؤقت";
+      if(mode.value==="sw") swStart = Date.now();
+      clearInterval(intv); intv = setInterval(tick, 250);
+    });
+    $("#tmReset",el).addEventListener("click", function(){
+      stop(); left = total; swElapsed = 0; draw();
+    });
+    $$("#tmPresets .toggle",el).forEach(function(b){
+      b.addEventListener("click", function(){
+        $$("#tmPresets .toggle",el).forEach(function(x){x.setAttribute("aria-pressed","false");});
+        b.setAttribute("aria-pressed","true");
+        total = num(b.getAttribute("data-min"))*60; left = total;
+        $("#tmMin",el).value = ""; stop(); draw();
+      });
+    });
+    $("#tmMin",el).addEventListener("input", function(){
+      var m = num(this.value);
+      if(m>0){ total = m*60; left = total; stop(); draw(); }
+    });
+    toggles(el,"tmMode",[["pomo","مؤقت بومودورو"],["sw","ساعة إيقاف"]],"pomo",function(v){
+      mode.value=v; stop(); left=total; swElapsed=0;
+      $("#tmPresets",el).style.display = v==="pomo"?"flex":"none";
+      $("#tmCustom",el).style.display = v==="pomo"?"grid":"none";
+      draw();
+    });
+    toolCleanup = function(){ clearInterval(intv); };
+    draw();
+  }
+});
+
+TOOLS.push({
+  id:"fraction", icon:"fraction", cat:"رياضيات", isNew:true,
+  title:"حاسبة الكسور",
+  desc:"اجمع واطرح واضرب واقسم الكسور، والنتيجة في أبسط صورة مع القيمة العشرية.",
+  keywords:"كسور كسر جمع طرح ضرب قسمة تبسيط بسط مقام",
+  howto:"<p>دخّل الكسرين (البسط فوق والمقام تحت) واختار العملية. النتيجة بتظهر مبسطة لأبسط صورة، ولو أكبر من واحد بتظهر كعدد كسري كمان، مع قيمتها العشرية.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("frA","بسط الكسر الأول",1)+field("frB","مقام الكسر الأول",2)+
+      '<div class="field full"><label for="frOp">العملية</label><select id="frOp">'+
+      '<option value="+">جمع +</option><option value="-">طرح −</option>'+
+      '<option value="*">ضرب ×</option><option value="/">قسمة ÷</option></select></div>'+
+      field("frC","بسط الكسر التاني",1)+field("frD","مقام الكسر التاني",3)+
+      '</div>'+resultBox("frRes");
+    var res = $("#frRes", el);
+    function gcd(a,b){ a=Math.abs(a); b=Math.abs(b); while(b){ var t=a%b; a=b; b=t; } return a||1; }
+    function calc(){
+      var a=num($("#frA",el).value), b=num($("#frB",el).value),
+          c=num($("#frC",el).value), d=num($("#frD",el).value), op=$("#frOp",el).value;
+      if(b===0||d===0||(op==="/"&&c===0)){
+        renderResult(res,"النتيجة","—",[],"المقام مينفعش يبقى صفر، وفي القسمة بسط الكسر التاني مينفعش يبقى صفر."); return;
+      }
+      var n, m;
+      if(op==="+"){ n=a*d+c*b; m=b*d; }
+      else if(op==="-"){ n=a*d-c*b; m=b*d; }
+      else if(op==="*"){ n=a*c; m=b*d; }
+      else { n=a*d; m=b*c; }
+      if(m<0){ n=-n; m=-m; }
+      var g=gcd(n,m); n/=g; m/=g;
+      var dec = n/m, whole = Math.trunc(n/m), rem = Math.abs(n)%m;
+      var mixed = (m!==1 && Math.abs(n)>m && rem!==0) ?
+        whole+" و "+rem+"/"+m : "—";
+      var main = m===1 ? fmt(n,0) : fmt(n,0)+"/"+fmt(m,0);
+      renderResult(res,"النتيجة في أبسط صورة",'<span dir="ltr">'+main+'</span>',
+        [["كعدد كسري",mixed],["القيمة العشرية",fmt(dec,4)],
+         ["النسبة المئوية",fmt(dec*100,2)+"%"]],
+        "",a+"/"+b+" "+op+" "+c+"/"+d+" = "+main);
+    }
+    onInput(el, calc);
+  }
+});
+
+TOOLS.push({
+  id:"sizes", icon:"sizes", cat:"حياة يومية", isNew:true,
+  title:"محول مقاسات الأحذية والملابس",
+  desc:"حوّل مقاس الحذاء بين الأوروبي والأمريكي والبريطاني والسنتيمتر، واعرف مقاسات الملابس بالسم.",
+  keywords:"مقاسات حذاء شوز ملابس مقاس أوروبي أمريكي تحويل",
+  howto:"<p>اختار مقاس الحذاء الأوروبي (اللي بنستخدمه في مصر غالبًا) وهتلاقي مقابله الأمريكي والبريطاني وطول القدم بالسم — مفيد لما تشتري أونلاين من مواقع أجنبية. المقاسات تقريبية وبتختلف حاجة بسيطة من ماركة للتانية، فلو رجلك بين مقاسين خد الأكبر.</p><p>مقاسات الملابس: S صدر 86–91 سم، M من 96–101، L من 106–111، XL من 116–121، XXL من 126–131 سم تقريبًا.</p>",
+  render:function(el){
+    var table = {
+      35:[22.1,"3.5","5","2.5"],36:[22.8,"4.5","6","3.5"],37:[23.5,"5.5","7","4.5"],
+      38:[24.1,"6","7.5","5"],39:[24.8,"7","8.5","6"],40:[25.4,"7.5","9","6.5"],
+      41:[26.0,"8.5","10","7.5"],42:[26.7,"9","10.5","8"],43:[27.3,"10","11.5","9"],
+      44:[28.0,"10.5","12","9.5"],45:[28.6,"11.5","—","10.5"],46:[29.2,"12.5","—","11.5"],
+      47:[29.8,"13","—","12.5"],48:[30.5,"14","—","13.5"]
+    };
+    var opts = Object.keys(table).map(function(k){
+      return '<option value="'+k+'"'+(k==="42"?" selected":"")+">EU "+k+"</option>";
+    }).join("");
+    el.innerHTML = '<div class="fields"><div class="field full">'+
+      '<label for="szEu">مقاس الحذاء الأوروبي (EU)</label><select id="szEu">'+opts+'</select></div></div>'+
+      resultBox("szRes");
+    var res = $("#szRes", el);
+    function calc(){
+      var eu = $("#szEu",el).value, r = table[eu];
+      renderResult(res,"طول القدم المناسب","حوالي "+fmt(r[0],1)+" سم",
+        [["أمريكي رجالي (US Men)",r[1]],["أمريكي حريمي (US Women)",r[2]],
+         ["بريطاني (UK)",r[3]],["أوروبي (EU)",eu]],
+        "قيس رجلك وانت واقف آخر اليوم، وزوّد نص سم لمساحة الصوابع.",
+        "EU "+eu+" = US رجالي "+r[1]+" / UK "+r[3]+" / "+r[0]+" سم");
+    }
+    onInput(el, calc);
+  }
+});
+
+TOOLS.push({
+  id:"color", icon:"color", cat:"نصوص وأدوات", isNew:true,
+  title:"محول ألوان HEX و RGB و HSL",
+  desc:"اختار أي لون وانسخ الكود بتاعه بصيغة HEX أو RGB أو HSL لتصميمك أو موقعك.",
+  keywords:"ألوان لون hex rgb hsl كود لون تصميم",
+  howto:"<p>اختار اللون من عجلة الألوان أو اكتب كوده بصيغة HEX زي <span dir=\"ltr\">#0b6e5d</span>، وهتلاقي مقابله RGB وHSL جاهزين للنسخ في CSS أو أي برنامج تصميم.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      '<div class="field"><label for="clPick">اختار اللون</label>'+
+      '<input id="clPick" type="color" value="#0b6e5d" style="height:56px;padding:4px"></div>'+
+      '<div class="field"><label for="clHex">أو اكتب كود HEX</label>'+
+      '<input id="clHex" type="text" value="#0b6e5d" dir="ltr" style="text-align:left"></div>'+
+      '</div><div id="clSwatch" style="height:90px;border-radius:14px;margin-top:16px;border:1px solid var(--line)"></div>'+
+      resultBox("clRes");
+    var res = $("#clRes", el);
+    function calc(fromHex){
+      var hex = $("#clPick",el).value;
+      if(fromHex){
+        var v = $("#clHex",el).value.trim();
+        if(!/^#?[0-9a-fA-F]{6}$/.test(v)) return;
+        hex = (v[0]==="#"?v:"#"+v).toLowerCase();
+        $("#clPick",el).value = hex;
+      } else {
+        $("#clHex",el).value = hex;
+      }
+      var r=parseInt(hex.slice(1,3),16), g=parseInt(hex.slice(3,5),16), b=parseInt(hex.slice(5,7),16);
+      var mx=Math.max(r,g,b)/255, mn=Math.min(r,g,b)/255, l=(mx+mn)/2, h=0, s=0;
+      if(mx!==mn){
+        var d=mx-mn; s = l>0.5 ? d/(2-mx-mn) : d/(mx+mn);
+        var rr=r/255, gg=g/255, bb=b/255;
+        if(mx===rr) h=((gg-bb)/d+(gg<bb?6:0)); else if(mx===gg) h=(bb-rr)/d+2; else h=(rr-gg)/d+4;
+        h*=60;
+      }
+      var rgb="rgb("+r+", "+g+", "+b+")",
+          hsl="hsl("+Math.round(h)+", "+Math.round(s*100)+"%, "+Math.round(l*100)+"%)";
+      $("#clSwatch",el).style.background = hex;
+      renderResult(res,"كود اللون",'<span dir="ltr">'+hex.toUpperCase()+'</span>',
+        [["RGB",'<span dir="ltr">'+rgb+'</span>'],["HSL",'<span dir="ltr">'+hsl+'</span>']],
+        "","HEX: "+hex.toUpperCase()+" | "+rgb+" | "+hsl);
+    }
+    $("#clPick",el).addEventListener("input", function(){ calc(false); });
+    $("#clHex",el).addEventListener("input", function(){ calc(true); });
+    calc(false);
+  }
+});
+
+TOOLS.push({
+  id:"countdown", icon:"countdown", cat:"حياة يومية", isNew:true,
+  title:"عد تنازلي لأي تاريخ",
+  desc:"كام يوم فاضل على رمضان أو عيد ميلادك أو الامتحان أو السفر؟ عد تنازلي حي باليوم والساعة والدقيقة.",
+  keywords:"عد تنازلي كم يوم باقي تاريخ مناسبة امتحان سفر",
+  howto:"<p>اختار التاريخ اللي مستنيه واكتب اسمه، والعداد هيحسب اللي فاضل بالظبط ويتحدث كل ثانية. لو التاريخ عدى، هيقولك عدى عليه قد ايه.</p>",
+  render:function(el){
+    el.innerHTML = '<div class="fields">'+
+      field("cdName","اسم المناسبة","",{type:"text",ph:"مثال: الامتحان، السفر، عيد ميلادي"})+
+      field("cdDate","التاريخ","",{type:"date"})+
+      '</div>'+resultBox("cdRes");
+    var res = $("#cdRes", el), dateIn = $("#cdDate",el);
+    var d = new Date(); d.setDate(d.getDate()+30);
+    dateIn.value = d.toISOString().slice(0,10);
+    var intv = null;
+    function calc(){
+      if(!dateIn.value){ renderResult(res,"اللي فاضل","—",[],"اختار التاريخ."); return; }
+      var target = new Date(dateIn.value+"T00:00:00");
+      var diff = target - new Date();
+      var name = $("#cdName",el).value.trim() || "المناسبة";
+      var past = diff < 0; diff = Math.abs(diff);
+      var days=Math.floor(diff/86400000), hrs=Math.floor(diff%86400000/3600000),
+          min=Math.floor(diff%3600000/60000), sec=Math.floor(diff%60000/1000);
+      renderResult(res, past ? "عدى على "+name : "فاضل على "+name,
+        fmt(days,0)+" يوم و"+fmt(hrs,0)+" ساعة",
+        [["الدقايق",fmt(min,0)],["الثواني",fmt(sec,0)],
+         ["التاريخ",target.toLocaleDateString("ar-EG",{weekday:"long",day:"numeric",month:"long",year:"numeric"})],
+         ["بالأسابيع تقريبًا",fmt(days/7,1)+" أسبوع"]],
+        "",(past?"عدى على ":"فاضل على ")+name+": "+fmt(days,0)+" يوم");
+    }
+    onInput(el, function(){ calc(); });
+    intv = setInterval(calc, 1000);
+    toolCleanup = function(){ clearInterval(intv); };
+  }
+});
+
+
+/* ---------- app ---------- */
+var state = { cat:"الكل", q:"" };
+var toolCleanup = null;
+function runCleanup(){ if(toolCleanup){ try{toolCleanup();}catch(e){} toolCleanup=null; } }
+$("#toolCount").textContent = TOOLS.length;
+
+function cardHTML(t){
+  return '<button class="card" type="button" data-tool="'+t.id+'">'+
+    (t.isNew ? '<span class="badge-new">جديد</span>' : '')+
+    '<span class="ic">'+icon(t.icon)+'</span>'+
+    '<h3>'+t.title+'</h3><p>'+t.desc+'</p>'+
+    '<span class="cat">'+t.cat+'</span></button>';
+}
+function bindCards(root){
+  $$("[data-tool]", root).forEach(function(b){
+    b.addEventListener("click", function(){ openTool(b.getAttribute("data-tool")); });
+  });
+}
+function renderGrid(){
+  var list = TOOLS.filter(function(t){
+    var catOk = state.cat==="الكل" || t.cat===state.cat;
+    var q = state.q.trim();
+    var qOk = !q || (t.title+" "+t.desc+" "+t.keywords+" "+t.cat).indexOf(q) !== -1;
+    return catOk && qOk;
+  });
+  $("#toolGrid").innerHTML = list.map(cardHTML).join("");
+  $("#emptyMsg").style.display = list.length ? "none" : "block";
+  bindCards($("#toolGrid"));
+}
+(function renderChips(){
+  var wrap = $("#catChips");
+  CATS.forEach(function(c){
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "chip"; b.textContent = c;
+    b.setAttribute("aria-pressed", c==="الكل" ? "true" : "false");
+    b.addEventListener("click", function(){
+      state.cat = c;
+      $$(".chip", wrap).forEach(function(x){ x.setAttribute("aria-pressed","false"); });
+      b.setAttribute("aria-pressed","true");
+      renderGrid();
+    });
+    wrap.appendChild(b);
+  });
+})();
+$("#searchInput").addEventListener("input", function(e){
+  state.q = e.target.value; renderGrid();
+});
+
+function showHome(scrollTo){
+  runCleanup();
+  $("#toolView").style.display = "none";
+  $("#homeView").style.display = "block";
+  document.title = "أدوات وحاسبات مجانية عربي";
+  if(scrollTo){
+    var el = document.getElementById(scrollTo);
+    if(el){ el.scrollIntoView({behavior:"smooth"}); return; }
+  }
+  window.scrollTo({top:0,behavior:"instant"});
+}
+function openTool(id, skipHash){
+  var t = TOOLS.filter(function(x){ return x.id===id; })[0];
+  if(!t){ showHome(); return; }
+  runCleanup();
+  $("#homeView").style.display = "none";
+  $("#toolView").style.display = "block";
+  $("#toolIcon").innerHTML = icon(t.icon, 30);
+  $("#toolTitle").textContent = t.title;
+  $("#toolDesc").textContent = t.desc;
+  document.title = t.title + " — أدوات عربي";
+  var body = $("#toolBody"); body.innerHTML = "";
+  t.render(body);
+  $("#toolHowto").innerHTML = "<h2>إزاي تستخدم الأداة؟</h2>" + t.howto;
+  var others = TOOLS.filter(function(x){ return x.id!==id; });
+  var sideList = others.filter(function(x){ return x.cat===t.cat; })
+    .concat(others.filter(function(x){ return x.cat!==t.cat; }));
+  $("#sideLinks").innerHTML = sideList.slice(0,6).map(function(x){
+    return '<li><button type="button" data-tool="'+x.id+'" style="background:none;border:0;padding:8px 0;font-weight:600;color:var(--brand);min-height:38px;text-align:start">'+x.title+'</button></li>';
+  }).join("");
+  bindCards($("#sideLinks"));
+  var related = others.filter(function(x){ return x.cat===t.cat; });
+  if(related.length < 3) related = related.concat(others.filter(function(x){ return x.cat!==t.cat; }));
+  $("#relatedGrid").innerHTML = related.slice(0,3).map(cardHTML).join("");
+  bindCards($("#relatedGrid"));
+  if(!skipHash){
+    try{ history.replaceState(null,"","#"+id); }catch(e){}
+  }
+  window.scrollTo({top:0,behavior:"instant"});
+}
+$("#backBtn").addEventListener("click", function(){
+  try{ history.replaceState(null,"","#"); }catch(e){}
+  showHome("catChips");
+});
+$$("[data-nav]").forEach(function(b){
+  b.addEventListener("click", function(){
+    var target = b.getAttribute("data-nav");
+    try{ history.replaceState(null,"","#"); }catch(e){}
+    if(target==="home") showHome();
+    else if(target==="tools") showHome("catChips");
+    else showHome(target);
+  });
+});
+window.addEventListener("hashchange", function(){
+  var id = location.hash.replace("#","");
+  if(id) openTool(id, true); else showHome();
+});
+
+bindCards($(".pop-links"));
+bindCards($(".whats-new"));
+$("#themeBtn").addEventListener("click", function(){
+  var cur = document.documentElement.getAttribute("data-theme");
+  var isDark = cur ? cur==="dark" :
+    window.matchMedia("(prefers-color-scheme: dark)").matches;
+  document.documentElement.setAttribute("data-theme", isDark ? "light" : "dark");
+  toast(isDark ? "الوضع النهاري" : "الوضع الليلي");
+});
+document.addEventListener("keydown", function(e){
+  if(e.key==="/" && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){
+    e.preventDefault(); showHome(); $("#searchInput").focus();
+  }
+});
+$$(".guide-link").forEach(function(b){
+  b.addEventListener("click", function(){ openTool(b.getAttribute("data-tool")); });
+});
+renderGrid();
+var startId = location.hash.replace("#","");
+if(startId && TOOLS.some(function(t){ return t.id===startId; })) openTool(startId, true);
+</script>
+<section dir="rtl" style="max-width:820px;margin:32px auto;padding:0 16px;line-height:1.9">
+<h1>عد تنازلي لأي تاريخ</h1>
+<p>كام يوم فاضل على رمضان أو عيد ميلادك أو الامتحان أو السفر؟ عد تنازلي حي باليوم والساعة والدقيقة.</p>
+<p>اختار التاريخ اللي مستنيه واكتب اسمه، والعداد هيحسب اللي فاضل بالظبط ويتحدث كل ثانية. لو التاريخ عدى، هيقولك عدى عليه قد ايه.</p>
+<h2>أدوات تانية ممكن تفيدك</h2>
+<ul><li><a href="/tools/loan.html">حاسبة القرض والتقسيط</a></li><li><a href="/tools/zakat.html">حاسبة زكاة المال والذهب</a></li><li><a href="/tools/discount.html">حاسبة الخصم والضريبة</a></li><li><a href="/tools/profit.html">حاسبة هامش الربح والتسعير</a></li><li><a href="/tools/currency.html">محول العملات</a></li><li><a href="/tools/tafqeet.html">تفقيط الأرقام بالحروف</a></li><li><a href="/tools/percent.html">حاسبة النسبة المئوية</a></li><li><a href="/tools/age.html">حاسبة العمر</a></li><li><a href="/tools/date-diff.html">حاسبة الفرق بين تاريخين</a></li><li><a href="/tools/bill.html">حاسبة قسمة الفاتورة والبقشيش</a></li><li><a href="/tools/bmi.html">حاسبة مؤشر كتلة الجسم BMI</a></li><li><a href="/tools/calories.html">حاسبة السعرات الحرارية اليومية</a></li><li><a href="/tools/units.html">محول الوحدات</a></li><li><a href="/tools/words.html">عداد الكلمات والحروف</a></li><li><a href="/tools/password.html">مولد كلمات سر قوية</a></li><li><a href="/tools/qr.html">مولد رمز QR</a></li><li><a href="/tools/gold.html">حاسبة سعر الذهب والمصنعية</a></li><li><a href="/tools/savings.html">حاسبة الادخار والفائدة المركبة</a></li><li><a href="/tools/salary.html">حاسبة الراتب الصافي بعد الخصومات</a></li><li><a href="/tools/hijri.html">محول التاريخ الهجري والميلادي</a></li><li><a href="/tools/pregnancy.html">حاسبة الحمل وموعد الولادة</a></li><li><a href="/tools/sleep.html">حاسبة موعد النوم والاستيقاظ</a></li><li><a href="/tools/grades.html">حاسبة النسبة المئوية للدرجات والمعدل التراكمي</a></li><li><a href="/tools/fuel.html">حاسبة استهلاك البنزين وتكلفة الرحلة</a></li><li><a href="/tools/numbers.html">محول الأرقام العربية والإنجليزية وإزالة التشكيل</a></li><li><a href="/tools/geometry.html">حاسبة مساحة ومحيط الأشكال الهندسية</a></li><li><a href="/tools/vat.html">حاسبة ضريبة القيمة المضافة</a></li><li><a href="/tools/whatsapp.html">مولد رابط واتساب مباشر</a></li><li><a href="/tools/ovulation.html">حاسبة التبويض والدورة الشهرية</a></li><li><a href="/tools/ideal-weight.html">حاسبة الوزن المثالي والماء اليومي</a></li><li><a href="/tools/overtime.html">حاسبة الأوفر تايم وساعات العمل الإضافية</a></li><li><a href="/tools/end-service.html">حاسبة مكافأة نهاية الخدمة</a></li><li><a href="/tools/paint.html">حاسبة دهان الغرفة وكمية البوية</a></li><li><a href="/tools/electricity.html">حاسبة استهلاك الكهرباء للأجهزة</a></li><li><a href="/tools/random.html">مولد أرقام عشوائية وقرعة اختيار فائز</a></li><li><a href="/tools/timer.html">مؤقت بومودورو وساعة إيقاف</a></li><li><a href="/tools/fraction.html">حاسبة الكسور</a></li><li><a href="/tools/sizes.html">محول مقاسات الأحذية والملابس</a></li><li><a href="/tools/color.html">محول ألوان HEX و RGB و HSL</a></li><li><a href="/tools/countdown.html">عد تنازلي لأي تاريخ</a></li></ul>
+<p><a href="/">كل الأدوات والحاسبات المجانية — أدوات عربي</a></p>
+</section>
+<script>window.addEventListener("load",function(){if(typeof openTool==="function")openTool("countdown",true);});</script>
+</body>
+</html>
