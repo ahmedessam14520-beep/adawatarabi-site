@@ -28,8 +28,13 @@
 <meta property="og:title" content="أدوات وحاسبات مجانية عربي" />
 <meta property="og:description" content="مجموع الثانوية العامة، مواقيت الصلاة، التأمينات الاجتماعية، فاتورة كهرباء مصر، مواريث، رمضان، تكلفة عربية، ميزانية جواز، قروض وتقسيط، زكاة وذهب — حاسبات مجانية بالعربي من غير تسجيل، والنتيجة فورًا وقابلة للمشاركة كصورة." />
 <meta property="og:url" content="https://adawatarabi.dpdns.org/" />
+<meta property="og:image" content="https://adawatarabi.dpdns.org/og-image.jpg" />
 <meta name="twitter:card" content="summary" />
-<link rel="icon" href="data:," />
+<meta name="twitter:image" content="https://adawatarabi.dpdns.org/og-image.jpg" />
+<meta name="theme-color" content="#0b6e4f" />
+<link rel="icon" type="image/png" href="/icon-192.png" />
+<link rel="apple-touch-icon" href="/icon-192.png" />
+<link rel="manifest" href="/manifest.webmanifest" />
 <title>أدوات وحاسبات مجانية عربي — ثانوية عامة، مواقيت صلاة، كهرباء، مواريث</title>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -222,8 +227,9 @@ footer .tool-links{display:flex;gap:4px 16px;flex-wrap:wrap;max-width:520px}
 footer .tool-links a{color:var(--muted);font-weight:600;text-decoration:none;padding:6px 0}
 footer .tool-links a:hover{color:var(--brand)}
 footer .cols{display:flex;gap:26px;flex-wrap:wrap;justify-content:space-between}
-footer button{background:none;border:0;color:var(--muted);font-weight:600;padding:8px 4px;min-height:38px}
-footer button:hover{color:var(--brand)}
+footer button,footer .page-links a{background:none;border:0;color:var(--muted);font-weight:600;padding:8px 4px;min-height:38px}
+footer .page-links a{display:inline-flex;align-items:center;text-decoration:none}
+footer button:hover,footer .page-links a:hover{color:var(--brand)}
 .toast{position:fixed;bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
   inset-inline:0;margin:auto;width:fit-content;max-width:90vw;background:var(--ink);color:var(--bg);
   border-radius:12px;padding:11px 22px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .25s;z-index:99}
@@ -807,14 +813,15 @@ footer{content-visibility:auto;contain-intrinsic-size:auto 400px}
       <strong style="color:var(--ink)">أدوات عربي</strong><br>
       حاسبات وأدوات مجانية بالعربي، من غير تسجيل.
     </div>
-    <div>
+    <div class="page-links">
       <button data-nav="home">الرئيسية</button>
       <button data-nav="tools">كل الأدوات</button>
       <button data-nav="guides">أدلة ونصائح</button>
       <button data-nav="faq">أسئلة شائعة</button>
-      <button data-nav="contact">تواصل معنا</button>
-      <button data-nav="privacy">سياسة الخصوصية</button>
-      <button data-nav="terms">شروط الاستخدام</button>
+      <a href="/about.html">عن الموقع</a>
+      <a href="/privacy.html">سياسة الخصوصية</a>
+      <a href="/terms.html">شروط الاستخدام</a>
+      <a href="/contact.html">تواصل معنا</a>
     </div>
     <div class="tool-links">
       <a href="#loan">حاسبة القرض والتقسيط</a>
