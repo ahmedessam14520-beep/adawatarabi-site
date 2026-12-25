@@ -369,8 +369,9 @@ footer{content-visibility:auto;contain-intrinsic-size:auto 400px}
     </div>
 
     <div class="whats-new">
-      <strong>جديد:</strong> حاسبة تكلفة امتلاك عربية وحاسبة ميزانية الجواز، وبقى تقدر <strong>تشارك نتيجتك كصورة</strong> أو رابط فيه أرقامك، وتعلّم أدواتك المفضلة بالنجمة ★ عشان تلاقيها بسرعة.
+      <strong>جديد:</strong> أداة <strong>مقارنة السيناريوهين</strong> — قرض أ ضد قرض ب، وكاش ضد تقسيط، مع حكم واضح أنهي أوفر. وكمان حاسبة تكلفة امتلاك عربية وحاسبة ميزانية الجواز، وتقدر <strong>تشارك نتيجتك كصورة</strong> أو رابط فيه أرقامك، وتعلّم أدواتك المفضلة بالنجمة ★ عشان تلاقيها بسرعة.
       <div class="row">
+        <button class="pop-link" type="button" data-tool="compare">مقارنة السيناريوهين</button>
         <button class="pop-link" type="button" data-tool="car-cost">تكلفة امتلاك عربية</button>
         <button class="pop-link" type="button" data-tool="wedding-budget">ميزانية الجواز</button>
         <button class="pop-link" type="button" data-tool="thanaweya">مجموع الثانوية العامة</button>
@@ -862,6 +863,7 @@ footer{content-visibility:auto;contain-intrinsic-size:auto 400px}
       <a href="#coupon">حاسبة خصم الكوبونات</a>
       <a href="#car-cost">حاسبة تكلفة امتلاك عربية</a>
       <a href="#wedding-budget">حاسبة ميزانية الجواز</a>
+      <a href="#compare">مقارنة السيناريوهين</a>
     </div>
     <div>النتائج تقديرية للإرشاد العام،<br>وراجع الجهة المختصة في القرارات المالية والصحية.</div>
   </div>
@@ -3506,6 +3508,107 @@ TOOLS.push({
   }
 });
 
+TOOLS.push({
+  id:"compare", icon:"scale", cat:"فلوس وتجارة", isNew:true,
+  title:"مقارنة السيناريوهين",
+  desc:"قارن قرض أ بقرض ب، أو الكاش بالتقسيط، واعرف أنهي أوفر وإجمالي الفرق بالجنيه.",
+  keywords:"مقارنة قرضين كاش تقسيط أنهي أوفر مقارنة سيناريوهين قرض أ قرض ب",
+  howto:"<p>اختار نوع المقارنة من القائمة، وبعدين دخّل أرقام كل سيناريو زي ما هي معروضة عليك بالظبط، والنتيجة والحكم هيظهروا فورًا وانت بتكتب.</p><ul><li><strong>قرض أ ضد قرض ب:</strong> دخّل لكل سيناريو مبلغ القرض والفايدة السنوية والمدة بالشهور والمصاريف الإدارية، وهتعرف القسط الشهري وإجمالي المدفوع وإجمالي الفايدة لكل واحد، والفرق بينهم، وأنهي أوفر وبكام.</li><li><strong>كاش ضد تقسيط:</strong> دخّل سعر الكاش والمقدم والقسط الشهري وعدد الشهور، وهتعرف إجمالي اللي هتدفعه بالتقسيط والزيادة عن سعر الكاش ونسبتها.</li></ul><p>مثال: قرض 100,000 جنيه بفايدة 22% على 60 شهر ومصاريف إدارية 1,000 جنيه قسطه حوالي 2,762 جنيه وإجماليه حوالي 166,713 جنيه، ونفس المبلغ بفايدة 24% على 48 شهر من غير مصاريف قسطه حوالي 3,260 جنيه وإجماليه حوالي 156,489 جنيه — يعني السيناريو ب أوفر بحوالي 10,225 جنيه رغم إن قسطه الشهري أكبر، لأن مدته أقصر. القسط الأصغر مش دايمًا الأوفر.</p><p><strong>تنبيه:</strong> الحساب تقديري بفايدة متناقصة (نظام البنوك المعتاد)، والمصاريف الإدارية اللي تدخلها بتتضاف على إجمالي المدفوع. اسأل عن التأمين على الحياة وغرامة السداد المبكر والتأخير قبل التوقيع، لأنهم ممكن يغيروا الحكم.</p>",
+  render:function(el){
+    el.innerHTML =
+      '<div class="fields"><div class="field full"><label for="cmpMode">نوع المقارنة</label>'+
+      '<select id="cmpMode"><option value="loans">قرض أ ضد قرض ب</option>'+
+      '<option value="cash">كاش ضد تقسيط</option></select></div></div>'+
+      '<div id="cmpLoans"><div class="fields">'+
+      '<div class="field full" style="font-weight:700;color:var(--brand)">السيناريو أ</div>'+
+      field("cmpAAmt","مبلغ القرض أ (جنيه)",100000,{min:0})+
+      field("cmpARate","الفايدة السنوية أ %",22,{step:"0.1",min:0})+
+      field("cmpAMonths","المدة أ (شهور)",60,{step:"1",min:1})+
+      field("cmpAFees","المصاريف الإدارية أ (جنيه)",1000,{min:0})+
+      '<div class="field full" style="font-weight:700;color:var(--brand)">السيناريو ب</div>'+
+      field("cmpBAmt","مبلغ القرض ب (جنيه)",100000,{min:0})+
+      field("cmpBRate","الفايدة السنوية ب %",24,{step:"0.1",min:0})+
+      field("cmpBMonths","المدة ب (شهور)",48,{step:"1",min:1})+
+      field("cmpBFees","المصاريف الإدارية ب (جنيه)",0,{min:0})+
+      '</div></div>'+
+      '<div id="cmpCash" style="display:none"><div class="fields">'+
+      field("cmpCashPrice","سعر الكاش (جنيه)",30000,{min:0})+
+      field("cmpDown","المقدم (جنيه)",5000,{min:0})+
+      field("cmpMonthly","القسط الشهري (جنيه)",2500,{min:0})+
+      field("cmpMonths","عدد الشهور",12,{step:"1",min:1})+
+      '</div></div>'+
+      resultBox("cmpRes");
+    var res = $("#cmpRes", el);
+    function loan(P, rate, n, fees){
+      var r = rate/100/12;
+      var pmt = r>0 ? P*r/(1-Math.pow(1+r,-n)) : P/n;
+      return { pmt:pmt, total:pmt*n+fees, interest:pmt*n-P };
+    }
+    function calc(){
+      var mode = $("#cmpMode",el).value;
+      $("#cmpLoans",el).style.display = mode==="loans" ? "block" : "none";
+      $("#cmpCash",el).style.display = mode==="cash" ? "block" : "none";
+      if(mode==="cash"){
+        var cash = Math.max(0, num($("#cmpCashPrice",el).value));
+        var down = Math.max(0, num($("#cmpDown",el).value));
+        var monthly = Math.max(0, num($("#cmpMonthly",el).value));
+        var months = Math.round(num($("#cmpMonths",el).value));
+        if(cash<=0 || months<=0 || monthly<=0){
+          renderResult(res,"الحكم: أنهي أوفر؟","—",[],
+            "دخّل سعر الكاش والقسط الشهري وعدد الشهور عشان نقارن.");
+          return;
+        }
+        var total = down + monthly*months;
+        var extra = total - cash;
+        var pct = extra/cash*100;
+        var verdict = Math.abs(extra)<0.5 ? "الكاش والتقسيط متساويين" :
+          extra>0 ? "الكاش أوفر بمقدار "+fmt(extra)+" جنيه" :
+                    "التقسيط أوفر بمقدار "+fmt(-extra)+" جنيه";
+        renderResult(res,"الحكم: أنهي أوفر؟",verdict,[
+          ["سعر الكاش",fmt(cash)+" جنيه"],
+          ["إجمالي التقسيط (مقدم + أقساط)",fmt(total)+" جنيه"],
+          ["الزيادة عن الكاش",fmt(extra)+" جنيه"],
+          ["نسبة الزيادة عن الكاش",fmt(pct,2)+"%"]
+        ], extra>0.5 ? "الزيادة دي هي تكلفة التقسيط الحقيقية، حتى لو العرض مكتوب عليه «بدون فوائد». لو الكاش معاك من غير ما يضغط سيولتك أو صندوق طوارئك، الكاش أوفر؛ ولو هتقسط، قارن الزيادة دي بأي عرض تاني." :
+          Math.abs(extra)<0.5 ? "إجمالي التقسيط قد سعر الكاش بالظبط حسب أرقامك. اتأكد من الرسوم وغرامة التأخير قبل التوقيع." :
+          "إجمالي التقسيط أقل من سعر الكاش حسب أرقامك، وده بيحصل أحيانًا مع عروض وخصومات. اتأكد إن سعر الكاش اللي دخلته هو السعر الفعلي ومفيش رسوم مستخبية.",
+          verdict+" — الكاش "+fmt(cash)+" جنيه، وإجمالي التقسيط "+fmt(total)+" جنيه، والزيادة "+fmt(extra)+" جنيه ("+fmt(pct,2)+"%)");
+        return;
+      }
+      var aAmt = Math.max(0, num($("#cmpAAmt",el).value));
+      var bAmt = Math.max(0, num($("#cmpBAmt",el).value));
+      var aMonths = Math.round(num($("#cmpAMonths",el).value));
+      var bMonths = Math.round(num($("#cmpBMonths",el).value));
+      if(aAmt<=0 || bAmt<=0 || aMonths<=0 || bMonths<=0){
+        renderResult(res,"الحكم: أنهي أوفر؟","—",[],
+          "دخّل مبلغ ومدة كل سيناريو عشان نقارن بينهم.");
+        return;
+      }
+      var a = loan(aAmt, Math.max(0,num($("#cmpARate",el).value)), aMonths,
+                   Math.max(0,num($("#cmpAFees",el).value)));
+      var b = loan(bAmt, Math.max(0,num($("#cmpBRate",el).value)), bMonths,
+                   Math.max(0,num($("#cmpBFees",el).value)));
+      var diff = a.total - b.total;
+      var verdict2 = Math.abs(diff)<0.5 ? "السيناريوهين متساويين في الإجمالي" :
+        diff>0 ? "السيناريو ب أوفر بمقدار "+fmt(diff)+" جنيه" :
+                 "السيناريو أ أوفر بمقدار "+fmt(-diff)+" جنيه";
+      var note = "الحكم على إجمالي المدفوع (الأقساط + المصاريف الإدارية)، مش على القسط الشهري لوحده: مدة أطول بتقلل القسط لكنها غالبًا بتزود إجمالي الفايدة. الحساب تقديري بفايدة متناقصة، واسأل عن التأمين وغرامة السداد المبكر قبل التوقيع.";
+      if(aAmt!==bAmt) note = "خلي بالك: مبلغين القرض مختلفين، فالحكم ده على إجمالي المدفوع بس ومش مقارنة عادلة لنفس المبلغ. "+note;
+      renderResult(res,"الحكم: أنهي أوفر؟",verdict2,[
+        ["القسط الشهري أ",fmt(a.pmt)+" جنيه"],
+        ["إجمالي المدفوع أ",fmt(a.total)+" جنيه"],
+        ["إجمالي الفايدة أ",fmt(a.interest)+" جنيه"],
+        ["القسط الشهري ب",fmt(b.pmt)+" جنيه"],
+        ["إجمالي المدفوع ب",fmt(b.total)+" جنيه"],
+        ["إجمالي الفايدة ب",fmt(b.interest)+" جنيه"],
+        ["الفرق في الإجمالي",fmt(Math.abs(diff))+" جنيه"]
+      ], note,
+        verdict2+" — إجمالي أ "+fmt(a.total)+" جنيه (قسط "+fmt(a.pmt)+")، وإجمالي ب "+fmt(b.total)+" جنيه (قسط "+fmt(b.pmt)+")");
+    }
+    onInput(el, calc);
+  }
+});
+
 
 /* ---------- personal memory + share ---------- */
 var currentTool = null;
@@ -3912,7 +4015,7 @@ if("serviceWorker" in navigator && location.protocol === "https:"){
 <h2>أسئلة شائعة</h2><h3>هل بدون فوائد تعني أن الإجمالي يساوي سعر الكاش؟</h3><p>ليس بالضرورة، فقد يكون سعر التقسيط أعلى أصلًا أو توجد رسوم إدارية. قارن الإجمالي النهائي في العرضين.</p><h3>ماذا يحدث عند تأخير قسط؟</h3><p>قد تُفرض غرامة أو رسوم تأخير حسب العقد، وقد يؤثر ذلك على تقييمك الائتماني. راجع الشروط ولا تعتمد على كلام البائع فقط.</p><h3>هل المقدم الأكبر أفضل دائمًا؟</h3><p>يقلل القسط الشهري، لكنه يستهلك سيولة قد تحتاجها للطوارئ. وازن بين راحة القسط والاحتفاظ باحتياطي نقدي.</p>
 <p>دخّل سعر المنتج والمقدم وعدد الأقساط، وأي رسوم إدارية (نسبة من المبلغ الممول) أو مصاريف ثابتة. القسط = (السعر − المقدم + الرسوم) ÷ عدد الأقساط.</p><ul><li>قارن «إجمالي المدفوع» بسعر الكاش: الفرق هو تكلفة التقسيط الحقيقية حتى لو العرض مكتوب عليه 0% فوائد.</li><li>اسأل عن غرامة التأخير قبل التوقيع، لأنها ممكن تلغي ميزة العرض.</li></ul>
 <h2>أدوات تانية ممكن تفيدك</h2>
-<ul><li><a href="/tools/loan.html">حاسبة القرض والتقسيط</a></li><li><a href="/tools/zakat.html">حاسبة زكاة المال والذهب</a></li><li><a href="/tools/discount.html">حاسبة الخصم والضريبة</a></li><li><a href="/tools/profit.html">حاسبة هامش الربح والتسعير</a></li><li><a href="/tools/currency.html">محول العملات</a></li><li><a href="/tools/tafqeet.html">تفقيط الأرقام بالحروف</a></li><li><a href="/tools/percent.html">حاسبة النسبة المئوية</a></li><li><a href="/tools/age.html">حاسبة العمر</a></li><li><a href="/tools/date-diff.html">حاسبة الفرق بين تاريخين</a></li><li><a href="/tools/bill.html">حاسبة قسمة الفاتورة والبقشيش</a></li><li><a href="/tools/bmi.html">حاسبة مؤشر كتلة الجسم BMI</a></li><li><a href="/tools/calories.html">حاسبة السعرات الحرارية اليومية</a></li><li><a href="/tools/units.html">محول الوحدات</a></li><li><a href="/tools/words.html">عداد الكلمات والحروف</a></li><li><a href="/tools/password.html">مولد كلمات سر قوية</a></li><li><a href="/tools/qr.html">مولد رمز QR</a></li><li><a href="/tools/gold.html">حاسبة سعر الذهب والمصنعية</a></li><li><a href="/tools/savings.html">حاسبة الادخار والفائدة المركبة</a></li><li><a href="/tools/salary.html">حاسبة الراتب الصافي بعد الخصومات</a></li><li><a href="/tools/hijri.html">محول التاريخ الهجري والميلادي</a></li><li><a href="/tools/pregnancy.html">حاسبة الحمل وموعد الولادة</a></li><li><a href="/tools/sleep.html">حاسبة موعد النوم والاستيقاظ</a></li><li><a href="/tools/grades.html">حاسبة النسبة المئوية للدرجات والمعدل التراكمي</a></li><li><a href="/tools/fuel.html">حاسبة استهلاك البنزين وتكلفة الرحلة</a></li><li><a href="/tools/numbers.html">محول الأرقام العربية والإنجليزية وإزالة التشكيل</a></li><li><a href="/tools/geometry.html">حاسبة مساحة ومحيط الأشكال الهندسية</a></li><li><a href="/tools/vat.html">حاسبة ضريبة القيمة المضافة</a></li><li><a href="/tools/whatsapp.html">مولد رابط واتساب مباشر</a></li><li><a href="/tools/ovulation.html">حاسبة التبويض والدورة الشهرية</a></li><li><a href="/tools/ideal-weight.html">حاسبة الوزن المثالي والماء اليومي</a></li><li><a href="/tools/overtime.html">حاسبة الأوفر تايم وساعات العمل الإضافية</a></li><li><a href="/tools/end-service.html">حاسبة مكافأة نهاية الخدمة</a></li><li><a href="/tools/paint.html">حاسبة دهان الغرفة وكمية البوية</a></li><li><a href="/tools/electricity.html">حاسبة استهلاك الكهرباء للأجهزة</a></li><li><a href="/tools/random.html">مولد أرقام عشوائية وقرعة اختيار فائز</a></li><li><a href="/tools/timer.html">مؤقت بومودورو وساعة إيقاف</a></li><li><a href="/tools/fraction.html">حاسبة الكسور</a></li><li><a href="/tools/sizes.html">محول مقاسات الأحذية والملابس</a></li><li><a href="/tools/color.html">محول ألوان HEX و RGB و HSL</a></li><li><a href="/tools/countdown.html">عد تنازلي لأي تاريخ</a></li><li><a href="/tools/electricity-bill.html">حاسبة فاتورة كهرباء مصر بالشرائح</a></li><li><a href="/tools/gas-water-bill.html">حاسبة فاتورة الغاز والمياه</a></li><li><a href="/tools/inheritance.html">حاسبة المواريث الشرعية المبسطة</a></li><li><a href="/tools/ramadan.html">عدّاد رمضان وإمساكية تقريبية</a></li><li><a href="/tools/thanaweya.html">حاسبة مجموع الثانوية العامة</a></li><li><a href="/tools/social-insurance.html">حاسبة التأمينات الاجتماعية مصر</a></li><li><a href="/tools/prayer-times.html">حاسبة مواقيت الصلاة التقريبية</a></li><li><a href="/tools/installments.html">حاسبة القسط بدون فوائد</a></li><li><a href="/tools/coupon.html">حاسبة خصم الكوبونات المتتالية</a></li><li><a href="/tools/car-cost.html">حاسبة تكلفة امتلاك عربية</a></li><li><a href="/tools/wedding-budget.html">حاسبة ميزانية الجواز</a></li></ul>
+<ul><li><a href="/tools/loan.html">حاسبة القرض والتقسيط</a></li><li><a href="/tools/zakat.html">حاسبة زكاة المال والذهب</a></li><li><a href="/tools/discount.html">حاسبة الخصم والضريبة</a></li><li><a href="/tools/profit.html">حاسبة هامش الربح والتسعير</a></li><li><a href="/tools/currency.html">محول العملات</a></li><li><a href="/tools/tafqeet.html">تفقيط الأرقام بالحروف</a></li><li><a href="/tools/percent.html">حاسبة النسبة المئوية</a></li><li><a href="/tools/age.html">حاسبة العمر</a></li><li><a href="/tools/date-diff.html">حاسبة الفرق بين تاريخين</a></li><li><a href="/tools/bill.html">حاسبة قسمة الفاتورة والبقشيش</a></li><li><a href="/tools/bmi.html">حاسبة مؤشر كتلة الجسم BMI</a></li><li><a href="/tools/calories.html">حاسبة السعرات الحرارية اليومية</a></li><li><a href="/tools/units.html">محول الوحدات</a></li><li><a href="/tools/words.html">عداد الكلمات والحروف</a></li><li><a href="/tools/password.html">مولد كلمات سر قوية</a></li><li><a href="/tools/qr.html">مولد رمز QR</a></li><li><a href="/tools/gold.html">حاسبة سعر الذهب والمصنعية</a></li><li><a href="/tools/savings.html">حاسبة الادخار والفائدة المركبة</a></li><li><a href="/tools/salary.html">حاسبة الراتب الصافي بعد الخصومات</a></li><li><a href="/tools/hijri.html">محول التاريخ الهجري والميلادي</a></li><li><a href="/tools/pregnancy.html">حاسبة الحمل وموعد الولادة</a></li><li><a href="/tools/sleep.html">حاسبة موعد النوم والاستيقاظ</a></li><li><a href="/tools/grades.html">حاسبة النسبة المئوية للدرجات والمعدل التراكمي</a></li><li><a href="/tools/fuel.html">حاسبة استهلاك البنزين وتكلفة الرحلة</a></li><li><a href="/tools/numbers.html">محول الأرقام العربية والإنجليزية وإزالة التشكيل</a></li><li><a href="/tools/geometry.html">حاسبة مساحة ومحيط الأشكال الهندسية</a></li><li><a href="/tools/vat.html">حاسبة ضريبة القيمة المضافة</a></li><li><a href="/tools/whatsapp.html">مولد رابط واتساب مباشر</a></li><li><a href="/tools/ovulation.html">حاسبة التبويض والدورة الشهرية</a></li><li><a href="/tools/ideal-weight.html">حاسبة الوزن المثالي والماء اليومي</a></li><li><a href="/tools/overtime.html">حاسبة الأوفر تايم وساعات العمل الإضافية</a></li><li><a href="/tools/end-service.html">حاسبة مكافأة نهاية الخدمة</a></li><li><a href="/tools/paint.html">حاسبة دهان الغرفة وكمية البوية</a></li><li><a href="/tools/electricity.html">حاسبة استهلاك الكهرباء للأجهزة</a></li><li><a href="/tools/random.html">مولد أرقام عشوائية وقرعة اختيار فائز</a></li><li><a href="/tools/timer.html">مؤقت بومودورو وساعة إيقاف</a></li><li><a href="/tools/fraction.html">حاسبة الكسور</a></li><li><a href="/tools/sizes.html">محول مقاسات الأحذية والملابس</a></li><li><a href="/tools/color.html">محول ألوان HEX و RGB و HSL</a></li><li><a href="/tools/countdown.html">عد تنازلي لأي تاريخ</a></li><li><a href="/tools/electricity-bill.html">حاسبة فاتورة كهرباء مصر بالشرائح</a></li><li><a href="/tools/gas-water-bill.html">حاسبة فاتورة الغاز والمياه</a></li><li><a href="/tools/inheritance.html">حاسبة المواريث الشرعية المبسطة</a></li><li><a href="/tools/ramadan.html">عدّاد رمضان وإمساكية تقريبية</a></li><li><a href="/tools/thanaweya.html">حاسبة مجموع الثانوية العامة</a></li><li><a href="/tools/social-insurance.html">حاسبة التأمينات الاجتماعية مصر</a></li><li><a href="/tools/prayer-times.html">حاسبة مواقيت الصلاة التقريبية</a></li><li><a href="/tools/installments.html">حاسبة القسط بدون فوائد</a></li><li><a href="/tools/coupon.html">حاسبة خصم الكوبونات المتتالية</a></li><li><a href="/tools/car-cost.html">حاسبة تكلفة امتلاك عربية</a></li><li><a href="/tools/wedding-budget.html">حاسبة ميزانية الجواز</a></li><li><a href="/tools/compare.html">مقارنة السيناريوهين</a></li></ul>
 <p><a href="/">كل الأدوات والحاسبات المجانية — أدوات عربي</a> · <a href="/about.html">عن الموقع</a> · <a href="/privacy.html">سياسة الخصوصية</a> · <a href="/terms.html">شروط الاستخدام</a> · <a href="/contact.html">تواصل معنا</a> · <a href="/copyright.html">حقوق النشر</a></p>
 </section>
 <script>window.addEventListener("load",function(){if(typeof openTool==="function")openTool("installments",true);});</script>
